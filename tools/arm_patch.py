@@ -368,6 +368,7 @@ class Patcher:
         bss = BLOCK + len(self.data)
         names, texts = bss, bss + BACKLOG_SLOTS * BACKLOG_NAME
         end = (texts + BACKLOG_SLOTS * BACKLOG_TEXT + 31) & ~31
+        assert end <= 0x023E0000, f"resident block overflows arenaHi: {end:#x}"
         for lit in BACKLOG_NAME_LITS:
             self.put_words(lit, [names], [0x02248714], "backlog names")
         for lit in BACKLOG_TEXT_LITS:

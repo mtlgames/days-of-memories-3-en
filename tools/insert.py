@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 import arm_patch
@@ -19,7 +20,7 @@ SCRIPT = ROOT / "script"
 FRAME = re.compile(r"((?:\{(?:spk:..|c1B|c15|c16)\})*)(.*?)((?:\{(?:nl|cr)\})*\{page\}\{nl\})", re.S)
 TOKEN = re.compile(r"\{[^{}]*\}")
 
-DEFAULT_NAMES = {"surname": "Kousaka", "given": "Atsushi"}  # the widest defaults
+DEFAULT_NAMES = {"surname": "W" * arm_patch.NAME_MAX, "given": "W" * arm_patch.NAME_MAX}  # widest 7-letter names (56 px)
 NICK_WIDEST = "Misato Kamisagi"  # game 7; check_arm9 holds every nickname to 16 bytes
 DIALOGUE_W = arm_patch.WRAP_RIGHT - arm_patch.TEXT_X
 DIALOGUE_ROWS = 3
@@ -57,7 +58,7 @@ def sbd_text(entry: dict, en: str) -> str:
 
 
 def as_drawn(text: str) -> str:
-    """Codes resolved the way the screen shows them: names at their widest default, newlines real."""
+    """Codes resolved the way the screen shows them: names at their widest 7-letter value, newlines real."""
     for k, v in DEFAULT_NAMES.items():
         text = text.replace("{%s}" % k, v)
     text = re.sub(r"\{nick:..\}", NICK_WIDEST, text)
@@ -77,6 +78,7 @@ def insert_all(rom, docs: dict[str, dict], arm9: dict[str, dict], text_of) -> ar
         for i, e in enumerate(doc["entries"]):
             en = text_of(e)
             if en:
+                assert e["status"] != "data", f"{e['id']}: data entry has text to insert"
                 try:
                     raw = t_sbd.encode(sbd_text(e, en))
                     # {surname} {given} {nick:xx} are 1-2 bytes that the parser expands
@@ -86,6 +88,8 @@ def insert_all(rom, docs: dict[str, dict], arm9: dict[str, dict], text_of) -> ar
                     repl[i] = raw
                 except ValueError as err:
                     raise ValueError(f"{e['id']}: {err}") from None
+        expected_sbd = sum(1 for e in doc["entries"] if e.get("en"))
+        assert len(repl) == expected_sbd, f"{path}: sbd write count mismatch: {len(repl)} != {expected_sbd}"
         if repl:
             fid = rom.filenames.idOf(path)
             try:
@@ -95,16 +99,17 @@ def insert_all(rom, docs: dict[str, dict], arm9: dict[str, dict], text_of) -> ar
 
     p = arm_patch.Patcher(bytes(rom.arm9), advances)
     p.apply_hooks()
-    written = 0
+    written: Counter[tuple[str, str]] = Counter()
     for eid, e in arm9.items():
         en = text_of(e)
-        if en and e["status"] != "data":
+        if en:
+            assert e["status"] != "data", f"{eid}: data entry has text to insert"
             raw = t_arm9.encode(en)
             check_arm9(e, raw)
             p.repoint(e["ptr"], int(e["off"], 16), raw, eid)
-            written += 1
-    expected = sum(1 for e in arm9.values() if e["status"] != "data" and text_of(e))
-    assert written == expected, f"arm9 write count mismatch: {written} != {expected}"
+            written[(e["group"], eid.split("/", 1)[0])] += 1
+    expected = Counter((e["group"], eid.split("/", 1)[0]) for eid, e in arm9.items() if e.get("en"))
+    assert written == expected, f"arm9 write count mismatch: {dict(written)} != {dict(expected)}"
     rom.arm9 = p.finish()
     return p
 

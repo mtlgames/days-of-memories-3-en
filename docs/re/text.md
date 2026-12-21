@@ -64,21 +64,21 @@ Note: ARM7 contains **0** Japanese strings. All non-`.sbd` text lives in ARM9 `.
 | `0x0203BB08..0x0203BB5C` | 4 strings | Complete / Special Scenario unlock message (`コンプリート`, `おめでとうございます！`, `「スペシャルシナリオ」`, `が追加されました！`) | |
 | `0x0203BC58..0x0203BC68` | 4 ptrs -> `0x0203BC68..0x0203BD80` | Save/backup errors & init prompts | Corrupt, initializing, read error, write error |
 | `0x0203BD90` | 1 string | `初期化` (Initialize button label) | Drawn on `7/sys/subbg_03` confirm dialog |
-| `0x0203CEA4..0x0203D008` | 89 ptrs -> `0x0203CB64..0x0203CEA4` | Game 7 speaker names | Index 0=`名字`, 1=`名前`, 2=`アテナ`, ..., 88=`""` (NULL at `0x0203D008`) |
-| `0x0203D1FC..0x0203D2D8` | 55 ptrs -> `0x0203D00C..0x0203D1FC` | Game 8 speaker names | Index 0=`名字`, 1=`名前`, ..., 54=`""` |
+| `0x0203D1FC..0x0203D2D8` | 55 ptrs -> `0x0203D00C..0x0203D1FC` | Game 7 speaker names | Index 0=`名字`, 1=`名前`, 2=`アテナ`, ..., 54=`""` |
+| `0x0203CEA4..0x0203D008` | 89 ptrs -> `0x0203CB64..0x0203CEA4` | Game 8 speaker names | Index 0=`名字`, 1=`名前`, 2=`アテナ`, ..., 88=`""` (NULL at `0x0203D008`) |
 | `0x0204113C..0x02041274` | 78 ptrs -> `0x02040E70..0x0204113C` | Game 9 speaker names | Index 0=`名字`, 1=`名前`, ..., 77=`""` |
-| `0x0203D5A8..0x0203D5C8` | 8 ptrs (6 non-empty + 2 `""`) | Game 7 heroine profiles | Separate table from titles (ref `0x0201BDB0`) |
-| `0x0203D5C8..0x0203D62C` | 25 ptrs | Game 7 ending + sound track titles | Ref `0x0201BE7C`; NULL at `0x0203D62C` |
-| `0x0203D8D0..0x0203D8F0` | 8 ptrs (7 non-empty + 1 `""`) | Game 8 heroine profiles | Ref `0x0201BF20` |
-| `0x0203D8F0..0x0203D954` | 25 ptrs | Game 8 ending + sound track titles | Ref `0x0201BFB0`; NULL at `0x0203D954` |
+| `0x0203D8D0..0x0203D8F0` | 8 ptrs (7 non-empty + 1 `""`) | Game 7 heroine profiles | Ref `0x0201BF20` |
+| `0x0203D8F0..0x0203D954` | 25 ptrs | Game 7 ending + sound track titles | Ref `0x0201BFB0`; NULL at `0x0203D954` |
+| `0x0203D5A8..0x0203D5C8` | 8 ptrs (6 non-empty + 2 `""`) | Game 8 heroine profiles | Separate table from titles (ref `0x0201BDB0`) |
+| `0x0203D5C8..0x0203D62C` | 25 ptrs | Game 8 ending + sound track titles | Ref `0x0201BE7C`; NULL at `0x0203D62C` |
 | `0x020408A8..0x020408D0` | 10 ptrs (9 non-empty + 1 `""`) | Game 9 heroine profiles | Ref `0x0202C680` |
 | `0x020408D0..0x0204093C` | 27 ptrs | Game 9 ending + sound track titles | Ref `0x0202C71C`; NULL at `0x0204093C` |
 | `0x0203DA5C..0x0203DAD0` | 4 strings | `？？？？？？？？` (×2), ending prompt (`見たいエンディングを選んでください。`), sound prompt (`聴きたいサウンドを選んでください。`) | |
 | `0x0203DDD8..0x0203DE98` | 48 ptrs | Name-entry kana/kanji picker tables (`あいうえお...`, `ＡＢＣＤＥ...`, kanji rows) | Marked `data` in `data_tables.json`; ref `0x02038518` |
 | `0x0203DEA0..0x0203DEBC` | 7 ptrs | **NDS Staff Credits** (`$c\x0e` / `$c\x0f` color codes) | Translate per D3; ref `0x02029F3C` |
 | `0x0203DEBC..0x0203DF04` | 18 ptrs | Kinsoku (line-break prohibited) characters | Marked `data` in `data_tables.json`; ref `0x0202A488` |
-| `0x0203FE10..0x0203FE34` | 9 ptrs | **Game 7 Original Staff Credits** | Translate per D3; ref `0x0202ADA4` |
-| `0x0204010C..0x02040130` | 9 ptrs | **Game 8 Original Staff Credits** | Translate per D3; ref `0x0202B5FC` |
+| `0x0204010C..0x02040130` | 9 ptrs | **Game 7 Original Staff Credits** | Translate per D3; ref `0x0202B5FC` |
+| `0x0203FE10..0x0203FE34` | 9 ptrs | **Game 8 Original Staff Credits** | Translate per D3; ref `0x0202ADA4` |
 | `0x02040348..0x0204036C` | 9 ptrs | **Game 9 Original Staff Credits** | Translate per D3; ref `0x0202BE00` |
 | `0x0203FBD8` | 1 string | `移動先を選んでください。` (map move prompt) | |
 | `0x0203FC2C..0x0203FC64` | 2 strings | `メニューからエキストラが` / `選択できるようになりました。` (Extra unlocked) | |
