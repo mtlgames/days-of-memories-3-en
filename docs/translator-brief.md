@@ -41,6 +41,8 @@ branches after a choice (then two answers to the same question follow each other
   wordplay so the joke still lands (no translator notes).
 - Natural spoken English, as a teenager or teacher would say it. Read each exchange aloud: an answer must fit its question. Japanese
   leaves out subjects: work out who does what from the scene before writing.
+- The cast are school pupils. Body, bath and "perv" gags stay slapstick and non-sexual, never stronger than the Japanese and
+  milder where it lingers; Akari (13) is a kid sister, nothing else. Report such a line as `TONE: id - what you changed`.
 - Keep the speaker audible. Register markers carry voice and must become English devices: rough ぜ/ねぇ/テメェ ("ya", "dammit",
   clipped grammar), feminine かしら/わよ/のね ("I wonder...", "you know"), childish speech, the tics fixed in the
   voice table. A line any speaker could have said is a mistake.

@@ -13,3 +13,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-12-21 | Graphics text left in Japanese | none (default), list | Translate all (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version. |
 | D6 | 2026-12-21 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through checkpoints. |
 | D7 | 2026-12-21 | Existing saves / review agent | user saves; review agent | No saves provided: build the debug tool. Review agent `antigravity:gemini-4-neon-high` (harness setting). |
+| D8 | 2026-12-21 | Tone of body gags with a school-age cast (controller's ruling, not asked; the user may change it) | as written, softened | Slapstick and non-sexual, never stronger than the Japanese, milder where it lingers. Akari (13): big-brother comedy only. |
