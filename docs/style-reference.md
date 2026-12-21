@@ -13,7 +13,7 @@ Read your game's part only: the voice table, then the example pairs. Terms and f
 | Kula | クーラ for "I"; ～もん, ～だもん, キライ, つまんない, ワーイ, stretched ～ | Says "Kula" for "I" (me/my allowed). Short childish claims, "'cause", "Boring!", "Yaaay!", "No fair!". Bare {given}. Never sly |
 | Leona | ワタシ; ‥‥; ～わ, ～ええ; military words 了解, 任務完了 | Few words, starts with "..." where the JP does, no fillers, contractions only "I'm / don't / it's". "Understood.", "Mission complete." |
 | Misato (and Haruka) | はわわ, ほえ, stutter ななななな, ～だよぅ, words cut in kana (びゅーてぃー) | はわ = "Hawah!", はわわ = "Hawawa!", はう = "Hauh!", ほえ/ほへ = "Hoeh?", stutters by repeated first letter ("W-w-w-what?!", about 4-5 times, not 14), "!!" allowed, runs on with "and, and". {surname}-kun, Kusanagi-kun. Gets quiet, short and stutter-free when hurt. As Misato's Sister: same voice, calmer |
-| Angel | アタシ; ～にゃ, ～のにゃ, にゃはは, イヤン☆, ～よん, だにゃ～ | Cat tic at the end of a sentence where the JP has にゃ: ", nya!" / ", nya~". にゃはは = "Nyahaha!". ☆ and ♪ become "~". Teasing slang: "C'mon", "Aw", "gonna". No nya when she is serious (EV227, EV230 fight) if the JP has none. {given}-chan |
+| Angel | アタシ; ～にゃ, ～のにゃ, にゃはは, イヤン☆, ～よん, だにゃ～ | Cat tic at the end of a sentence where the JP has にゃ: ", nya!" / ", nya~". にゃはは = "Nyahaha!". ☆ becomes "~", ♪ stays. Teasing slang: "C'mon", "Aw", "gonna". No nya when she is serious (EV227, EV230 fight) if the JP has none. {given}-chan |
 | Whip | 私; ～わ, ～なさい, ～わよ, ～かしら; ビシィッ | Crisp teacher: imperatives, "Settle down.", "Understood?", military nouns ("mission", "tactics"). Contractions yes. Flustered: broken off starts "W-well,". {surname}-kun |
 | Rimururu | リムルル / わたし; ～だよ, ～もん, えへへ, もー | Lively kid: "Hey, hey!", "Geez!", "Ehehe!", keeps "Rimururu" where she names herself. Onii-san; Big Sister for 姉様 |
 | Nakoruru | わたし; ～ですね, ～ください, ふふ | Polite innkeeper: whole sentences, "Please", "I'm afraid", "Oh my". Firm to Rimururu. {given}-san |
@@ -73,7 +73,7 @@ Read your game's part only: the voice table, then the example pairs. Terms and f
 | Rock | オレ, ～だろ, 別に, 興味ない | Clipped, dry: "Not really.", "Not interested.", "Whatever." One short sentence at a time. Warm by saying little. |
 | Iori (tag 八神) | 俺, 貴様, くだらん, フン, 殺す | "You." "Pointless." "Hmph." No exclamation unless shouting for Kyo ("KYOOO!"). No contractions in threats. |
 | Geese | 私, 貴様, 惰弱, ～がいい, 力 | Grand and cruel: full sentences, imperatives, "Fool!", "weakling", "power". No contractions. |
-| Kojiroh | 拙者, ～ぬ, かたじけない, 参る | Formal samurai, no contractions, "I must apologise", "Have at you!". No thee/thou. Say "I" for 拙者. |
+| Kojiroh | 拙者, ～ぬ, かたじけない, 参る | Formal samurai, no contractions, "I must apologize", "Have at you!". No thee/thou. Say "I" for 拙者. |
 | Kaori | 私, ～ます, ～かしら | Quiet, elegant woman; polite "I", gentle distance; blunt advice in EV186. |
 | Haohmaru | 俺, おめぇ, ～ねぇ, ～ぜ, がはは | Hearty: "pal", "lad", "'round", "Hah!", "Now that's the spirit!" Full -ing. |
 | Genjuro | 俺, 貴様, 殺ス, 阿呆ゥ, フン | Terse contempt: "Out of my way.", "Fool.", "Die." 殺ス in katakana = "I'll KILL you." |
@@ -95,7 +95,7 @@ Read your game's part only: the voice table, then the example pairs. Terms and f
 | 8/EV078/0004 | Mai | あたりまえじゃない。日本一の大和撫子こと、不知火舞よ | Of course I do. You're looking at Mai Shiranui, Japan's number one Yamato Nadeshiko! |
 | 8/EV002/0006 | Xiao Lon | 私に近づいた者は、みな不幸が訪れるのです | Misfortune comes to everyone who draws near to me. |
 | 8/EV186/0087 | Xiao Lon | 私ごとき、{given}さまの三歩斜め後ろで十分です | For someone like me, three steps behind you is close enough, {given}-sama. |
-| 8/EV206/0036 | "Haruka" | わわ、私は‥‥庵君の隣に座りたい！！ | I-I-I... I wanna sit next to Iori-kun!! |
+| 8/EV206/0036 | "Haruka" | わわ、私は‥‥庵君の隣に座りたい！！ | I-I-I... I want to sit next to Iori-kun!! |
 | 8/EV196/0036 | Misato | メロンたんって呼んで欲しい | I want you to call me Melon-tan. |
 | 8/EV188/0126 | Mina | みんながわたしを嫌ってるの | It is everyone who hates me. |
 | 8/EV197/0028 | Mina | だって、一番して欲しい約束はわたしより先に死なないでってことだもの | Because the promise I want most is that you will not die before me. |

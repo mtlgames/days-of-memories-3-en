@@ -18,6 +18,8 @@ Read files over ~4 KB in parts (Read with offset/limit).
    file-write tool (never a script, sed or heredoc).
 3. `python -X utf8 tools/batches.py fix work/qa/story/fixes/<chapter>.tsv --dry`, fix any problem it reports
    (width, codes, glossary), then run it without `--dry`. It writes script/.
+   It also copies a changed line to every same-JP line of the game that had the old English: when "merged: N" is
+   more than your rows, find the extra ids (`git diff -U0 script/`) and restore any that no longer fit their scene.
 4. Ignore Minor findings. Do not edit tools/, glossary.md, the report or verdicts.
 
 ## Final message

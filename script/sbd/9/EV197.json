@@ -364,7 +364,7 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:11}{c1B}「しかし、ここまでだ。いぬるがよい」{page}{nl}",
-   "en": "But this is where it ends. Begone.",
+   "en": "But this is where it ends. Return whence you came.",
    "status": "done",
    "notes": ""
   },
@@ -1666,8 +1666,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「{given}」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{given}.",
+   "status": "done",
    "notes": ""
   },
   {

@@ -126,7 +126,7 @@ Kyo cheers him on ("兄さんが応援してるからな", then panics "ただ�
 5. He carries Rimururu off: "リムルルは俺が守る". A dark thing from "the gate" (門) hits him; she destroys it. Head wound, clumsy bandage.
 6. The sky clears; Nakoruru has won. Rimururu keeps the rest secret "until you come to Kyoto again". Their shared secret: his wound.
 7. Letters (weak) or a visit (good): "俺は、{surname}{given}。{given}おにーさんだ".
-- **EV241**: farewell; a kiss on the forehead or cheek (チュッ, "くちびるじゃないの？"), "when you're grown up". Keep it innocent.
+- **EV241**: farewell; a kiss on the forehead or cheek (チュッ, "くちびるじゃないの？"). In English she asks "Just on the forehead?" and gets "You're still a kid" (D8): no promise for later. Keep it innocent.
 
 #### Other endings
 - **EV242** Tsunami and Iroha fight over the last maiko costume; the player ends up wearing it.

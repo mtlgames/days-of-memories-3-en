@@ -476,8 +476,8 @@
    "op": "dialogue",
    "group": "dialogue_8",
    "jp": "{spk:16}{c1B}「{given}」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{given}.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,7 +672,7 @@
    "op": "dialogue",
    "group": "dialogue_8",
    "jp": "{spk:01}{c1B}『そう。たとえミナにでも俺の彼女をバカにされたくねえからさ』{page}{nl}",
-   "en": "Yup. I don't want anybody putting down my girlfriend, not even you, Mina.",
+   "en": "Yup. I don't want anybody calling my girlfriend a fool, not even you, Mina.",
    "status": "done",
    "notes": ""
   },
@@ -700,7 +700,7 @@
    "op": "dialogue",
    "group": "dialogue_8",
    "jp": "{spk:01}{c1B}『ぐっ。いいよ。その代わり俺のことはバカにしても』{page}{nl}",
-   "en": "Ngh. That's fine. You can put me down instead, all you want.",
+   "en": "Ngh. That's fine. You can call me a fool instead, all you want.",
    "status": "done",
    "notes": ""
   },

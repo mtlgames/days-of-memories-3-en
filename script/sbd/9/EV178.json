@@ -42,8 +42,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:12}{c1B}「{given}」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{given}.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2786,7 +2786,7 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「なんだか、{given}にそう言われるとやらしい感じ」{page}{nl}",
-   "en": "When you say it, {given}, it sounds like a cheesy line.",
+   "en": "When you say it, {given}, it sounds kind of flirty.",
    "status": "done",
    "notes": ""
   },
@@ -2870,7 +2870,7 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「やっぱり、やらしい」{page}{nl}",
-   "en": "It still sounds like a cheesy line.",
+   "en": "It still sounds flirty.",
    "status": "done",
    "notes": ""
   },
