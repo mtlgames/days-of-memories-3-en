@@ -1,0 +1,316 @@
+{
+ "file": "7/snr/EV040.sbd",
+ "size": 1141,
+ "code_end": "0x0105",
+ "pool_size": 880,
+ "entries": [
+  {
+   "id": "7/EV040/0000",
+   "off": "0x0105",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「あ、{given}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0001",
+   "off": "0x0118",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『麻宮。‥‥ずいぶん変わった色の飲み物だな、それ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0002",
+   "off": "0x0150",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『もしかして、おいしいのか？　‥‥意外と』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0003",
+   "off": "0x0180",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「うーん‥‥おいしいわけじゃないけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0004",
+   "off": "0x01B0",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 105,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「もうすぐツアーが始まるから、体調管理のために健康ジュース飲んでるの。体もしぼらなくちゃいけないし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0005",
+   "off": "0x021A",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "つらくないのか？#プロだな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0006",
+   "off": "0x0234",
+   "ptr": [
+    "0x0080"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『つらくないのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0007",
+   "off": "0x024E",
+   "ptr": [
+    "0x0086"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「もうずっとこうだから、慣れちゃった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0008",
+   "off": "0x027A",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうか‥‥。大変なんだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0009",
+   "off": "0x029C",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ううん。大変だって意識もしなくなってるから、自然なことなの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0010",
+   "off": "0x02E0",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そういうところは、俺も見習わないとな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0011",
+   "off": "0x0312",
+   "ptr": [
+    "0x00B4"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『さすがプロだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0012",
+   "off": "0x032A",
+   "ptr": [
+    "0x00BA"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「え？　そんなコトないよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0013",
+   "off": "0x034A",
+   "ptr": [
+    "0x00C0"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、なかなかできることじゃないと思う。尊敬するよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0014",
+   "off": "0x0386",
+   "ptr": [
+    "0x00CF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ア、アリガト‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0015",
+   "off": "0x03A0",
+   "ptr": [
+    "0x00DE"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「そうだ、{given}君もちょっと飲んでみる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0016",
+   "off": "0x03CB",
+   "ptr": [
+    "0x00E4"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ。それじゃ、一口だけ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0017",
+   "off": "0x03F1",
+   "ptr": [
+    "0x00EA"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ゴクッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0018",
+   "off": "0x03FB",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥こ、ここまで苦いとは‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0019",
+   "off": "0x0421",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「どう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0020",
+   "off": "0x0431",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『プロになるのは、大変なことだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV040/0021",
+   "off": "0x045D",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「フフッ、そうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

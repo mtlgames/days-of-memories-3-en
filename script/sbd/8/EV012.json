@@ -1,0 +1,358 @@
+{
+ "file": "8/snr/EV012.sbd",
+ "size": 1307,
+ "code_end": "0x0159",
+ "pool_size": 962,
+ "entries": [
+  {
+   "id": "8/EV012/0000",
+   "off": "0x0159",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あれ？　シャオロンのノートが落ちてるぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0001",
+   "off": "0x0189",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ヒョイッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0002",
+   "off": "0x0195",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おーいシャオロン』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0003",
+   "off": "0x01AF",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0004",
+   "off": "0x01BD",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}シュッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0005",
+   "off": "0x01C9",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『イテッ！　紙で指切ってしまった‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0006",
+   "off": "0x01F5",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「もう、{given}ってばドジなんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0007",
+   "off": "0x021C",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「いえ‥‥{given}さまがドジなのではありません。私が‥‥悪いんです‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0008",
+   "off": "0x0263",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私に関わった人は‥‥みんな不幸になる‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0009",
+   "off": "0x0295",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 39,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "シャオロンは悪くない#不幸なんかじゃない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0010",
+   "off": "0x02BD",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『シャオロンは悪くないって！　はるかの言う通り。俺がドジなだけだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0011",
+   "off": "0x0307",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0012",
+   "off": "0x0319",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「大丈夫大丈夫！　{given}のドジは私が保証する！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0013",
+   "off": "0x034A",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥ありがとうございます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0014",
+   "off": "0x036C",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「{given}、やるね～！　女の子かばうなんてさ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0015",
+   "off": "0x0399",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そ、そうか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0016",
+   "off": "0x03AF",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺は不幸なんかじゃないぞ、シャオロン』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0017",
+   "off": "0x03DD",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ノートを拾ったおかげで、シャオロンと話せた！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0018",
+   "off": "0x0413",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「え！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0019",
+   "off": "0x0423",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんてのはサムすぎだけどさ。シャオロンは大事なクラスメートなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0020",
+   "off": "0x046D",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『自分に関わる人は不幸だ、なんて言うなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0021",
+   "off": "0x049D",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0022",
+   "off": "0x04AF",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「ありがとうございます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0023",
+   "off": "0x04CD",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お？　おう‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV012/0024",
+   "off": "0x04E5",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（シャオロン‥‥笑ってたほうがずっといいな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

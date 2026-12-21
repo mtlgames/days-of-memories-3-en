@@ -1,0 +1,470 @@
+{
+ "file": "7/snr/EV025.sbd",
+ "size": 1989,
+ "code_end": "0x01B0",
+ "pool_size": 1557,
+ "entries": [
+  {
+   "id": "7/EV025/0000",
+   "off": "0x01B0",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}もぐもぐ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0001",
+   "off": "0x01C0",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（食堂のあんみつ、結構イケるな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0002",
+   "off": "0x01EA",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「あれ～、{given}！　キミもデザートタイムかい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0003",
+   "off": "0x021B",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アッシュ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0004",
+   "off": "0x022D",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 101,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ウチの食堂はなかなか美味だからネ♪　ボクは今からザッハトルテを頂くところサ。おいしそうだろ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0005",
+   "off": "0x0293",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0006",
+   "off": "0x02A5",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「アッシュ君！　{given}君！　私も一緒にブレイクタイムしていい！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0007",
+   "off": "0x02E8",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0008",
+   "off": "0x02F6",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「別に構わないケド‥‥キミもしかして、カツ丼でブレイクタイムなのかい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0009",
+   "off": "0x0344",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「この時間になるとオナカすいちゃって‥‥お、おおおおかしいかな！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0010",
+   "off": "0x038E",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「おかしくはないケド‥‥クスッ。ねえ、{given}？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0011",
+   "off": "0x03BF",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（そこで俺に振るなって‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0012",
+   "off": "0x03E1",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ええと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0013",
+   "off": "0x03F5",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 35,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "笑ったら失礼だろ#俺もカツ丼は好きだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0014",
+   "off": "0x0419",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『笑うなんて失礼だろ、アッシュ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0015",
+   "off": "0x043F",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「べ、ベツにボクはそんなつもりじゃ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0016",
+   "off": "0x046D",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺は人一倍動くから、人一倍食欲があるんだろう。カツ丼を食っても、不自然なことじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0017",
+   "off": "0x04CD",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ううううう、たしかにそうなんだけど‥‥{given}君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0018",
+   "off": "0x0504",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0019",
+   "off": "0x0516",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あっ、友だちが来たみたいだからそっち行くね！　じゃあ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0020",
+   "off": "0x0556",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}たたたっ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0021",
+   "off": "0x0562",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「友だちが持ってるのは天丼だヨ！　類は友を呼ぶとはこのコトだネ♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0022",
+   "off": "0x05AA",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お前‥‥そんなこと言ってると友だちなくすぞ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0023",
+   "off": "0x05E2",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「キミも人のこと言えないんじゃない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0024",
+   "off": "0x060E",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥俺が？　何か失礼なことを言ったかな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0025",
+   "off": "0x0642",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺もカツ丼は好きだぞ。いつ食ったって、別に不思議はないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0026",
+   "off": "0x0686",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そうだよね！　おいしいよね、カツ丼！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0027",
+   "off": "0x06B4",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あとね、天丼と親子丼と海鮮丼と‥‥全部好き～！　えへへ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0028",
+   "off": "0x06F8",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「そんな庶民的なモノ、ボクはちょっと遠慮したいケドね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0029",
+   "off": "0x0734",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そんなコト言わず！！　今度一緒に丼制覇しようよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0030",
+   "off": "0x076E",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「え‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0031",
+   "off": "0x077E",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{given}君もね！　楽しみ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV025/0032",
+   "off": "0x079D",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（神鷺の胃袋と食欲は宇宙だな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

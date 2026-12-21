@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV021.sbd",
+ "size": 208,
+ "code_end": "0x0034",
+ "pool_size": 156,
+ "entries": [
+  {
+   "id": "9/EV021/0000",
+   "off": "0x0034",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『星翔学園の一員として、僕も新しい取り柄を作ろうかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV021/0001",
+   "off": "0x0070",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ちょうどスタジオも使われていないことだし、一曲歌ってみるか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV021/0002",
+   "off": "0x00B4",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ボエ～～～～♪』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

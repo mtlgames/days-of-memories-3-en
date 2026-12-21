@@ -1,0 +1,540 @@
+{
+ "file": "9/snr/EV189.sbd",
+ "size": 1984,
+ "code_end": "0x016E",
+ "pool_size": 1618,
+ "entries": [
+  {
+   "id": "9/EV189/0000",
+   "off": "0x016E",
+   "ptr": [
+    "0x002F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}「京都、京都でございます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0001",
+   "off": "0x018C",
+   "ptr": [
+    "0x0035"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}プシュー{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0002",
+   "off": "0x0198",
+   "ptr": [
+    "0x003B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もう来てるかな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0003",
+   "off": "0x01B4",
+   "ptr": [
+    "0x0041"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『久々だから、ちょっと緊張しちゃうな。元気かな、ナコルルは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0004",
+   "off": "0x01F6",
+   "ptr": [
+    "0x0047"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『またなにか危ないことに首を突っ込んでなきゃいいけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0005",
+   "off": "0x0232",
+   "ptr": [
+    "0x004D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「心配なのはこっちよ、もう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0006",
+   "off": "0x0254",
+   "ptr": [
+    "0x0053"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ‥‥！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0007",
+   "off": "0x0266",
+   "ptr": [
+    "0x0059"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「ふふ、お久しぶり」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0008",
+   "off": "0x0280",
+   "ptr": [
+    "0x006E"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「あなたって、危ないことでも平気でやっちゃいそうだから怖いわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0009",
+   "off": "0x02C4",
+   "ptr": [
+    "0x0074"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そっちこそ、シクルゥに乗って高速道路を走った話を聞いたときは寿命が縮んだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0010",
+   "off": "0x0318",
+   "ptr": [
+    "0x007A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いつかナコルルが車にぶつかるんじゃないかって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0011",
+   "off": "0x034E",
+   "ptr": [
+    "0x0080"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「シクルゥは賢い子よ。あなたよりも、ずっとね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0012",
+   "off": "0x0382",
+   "ptr": [
+    "0x0086"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ひどい‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0013",
+   "off": "0x0396",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「まあまあ。だから定期的に近況を書いた手紙を送ってるでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0014",
+   "off": "0x03DC",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あのラブレターね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0015",
+   "off": "0x03F6",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「て・が・み」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0016",
+   "off": "0x040A",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はいはい。‥‥それにしても、ナコルル』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0017",
+   "off": "0x0438",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「なあに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0018",
+   "off": "0x044A",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今日はいつもよりかわいく見えるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0019",
+   "off": "0x0474",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「そ、そりゃ‥‥お洒落してきたから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0020",
+   "off": "0x049E",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（顔赤いー！　かわいいー！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0021",
+   "off": "0x04C0",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「せっかくあなたに、京都まで来てもらったんだから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0022",
+   "off": "0x04FC",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「今日はいっぱい喜んでもらいたいもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0023",
+   "off": "0x0528",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥っ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0024",
+   "off": "0x053A",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「あら？　顔が赤いわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0025",
+   "off": "0x0558",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『やり返したな、こいつ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0026",
+   "off": "0x0578",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「ふふっ。調子に乗ったらおしおきなんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0027",
+   "off": "0x05AA",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「じゃ、京都案内と参りましょうか。最初は私のそっくりさんがいるって言う、あの旅館からどう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0028",
+   "off": "0x060C",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0029",
+   "off": "0x061E",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ピンポーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0030",
+   "off": "0x062C",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}「国際郵便でーす」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0031",
+   "off": "0x0642",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はいはーい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0032",
+   "off": "0x0656",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ペラ‥‥ペラ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0033",
+   "off": "0x066A",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルル‥‥次はインドに行くのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0034",
+   "off": "0x0694",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『この前は中国で、次がフィリピン。だんだん日本から遠ざかってないか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0035",
+   "off": "0x06E0",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『大自然の味方、か。世界中の自然を守っているとは予想外だったな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0036",
+   "off": "0x0726",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『近況を送ってくれるのはうれしいけど、この調子だとデートできるのは世界一周してからだろうね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV189/0037",
+   "off": "0x0788",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『フゥ。僕の学園生活には間に合いそうにないな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

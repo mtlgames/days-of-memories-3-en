@@ -1,0 +1,386 @@
+{
+ "file": "9/snr/EV031.sbd",
+ "size": 1527,
+ "code_end": "0x014A",
+ "pool_size": 1197,
+ "entries": [
+  {
+   "id": "9/EV031/0000",
+   "off": "0x014A",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（うわっ、八神庵だ！　こんなところで出くわすなんてツイてないな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0001",
+   "off": "0x0194",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あいつ、楽器屋の前でなにをしてるんだ‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0002",
+   "off": "0x01C8",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「なにしてるの、{given}くん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0003",
+   "off": "0x01E7",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『わあっ！　驚かさないでよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0004",
+   "off": "0x020B",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「どうしたのよ、そんなにあわてて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0005",
+   "off": "0x0233",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、八神を見つけたんでちょっと隠れてたんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0006",
+   "off": "0x0269",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「だらしないわねえ。八神くんはそんなに怖い人じゃないわよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0007",
+   "off": "0x02AB",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 31,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "そうなの？#そんなことないだろう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0008",
+   "off": "0x02CB",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうなの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0009",
+   "off": "0x02DF",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そうよ？　こわもてだけど、話してみたら意外と普通よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0010",
+   "off": "0x031B",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「‥‥機嫌のいいときは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0011",
+   "off": "0x0339",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（機嫌が悪いとどうなんだ‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0012",
+   "off": "0x035F",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『舞さん、八神とも話をしたりするんだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0013",
+   "off": "0x038D",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「当たり前じゃない。普通に会話するわよ、クラスメートなんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0014",
+   "off": "0x03D3",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（舞さんって本当に分け隔てない性格なんだな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0015",
+   "off": "0x0409",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「‥‥機嫌のいいときは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0016",
+   "off": "0x0427",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『機嫌のいいときだけか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0017",
+   "off": "0x0445",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええっ、そんなことないでしょう？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0018",
+   "off": "0x046F",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「じゃあちょっと話しかけてみようか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0019",
+   "off": "0x049B",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ど、度胸あるね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0020",
+   "off": "0x04B3",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「こんにちは、八神くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0021",
+   "off": "0x04D1",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「今話しかけるな。殺すぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0022",
+   "off": "0x04F1",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「リッケンバッカーのベース？　高いわねえ。買うかどうか迷ってるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0023",
+   "off": "0x053B",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「うるさい。そのまま死ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0024",
+   "off": "0x055B",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「じっくり考えたほうがいいわよね。高校生のお小遣いって限られてるから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0025",
+   "off": "0x05A7",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「血の海に沈められたいのか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV031/0026",
+   "off": "0x05C9",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥見事なまでに会話が成立してないな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

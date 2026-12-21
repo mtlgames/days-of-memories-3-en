@@ -1,0 +1,1604 @@
+{
+ "file": "9/snr/EV074.sbd",
+ "size": 6087,
+ "code_end": "0x0607",
+ "pool_size": 4544,
+ "entries": [
+  {
+   "id": "9/EV074/0000",
+   "off": "0x0607",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（今日の課題はうちの牙刀先生が出題するって話だけど、どうなるんだろう？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0001",
+   "off": "0x0655",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（覇天の生徒も集まって来てるな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0002",
+   "off": "0x067B",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さん、どうしたの？　難しい顔して』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0003",
+   "off": "0x06A9",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「それが、昨日、変なものを見たのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0004",
+   "off": "0x06D3",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『変なものって？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0005",
+   "off": "0x06EB",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「タヌキ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0006",
+   "off": "0x06FB",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それ、僕も見た。夢かと思ってた。だって、あかりちゃんが一緒だったし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0007",
+   "off": "0x0747",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私も小さい子を一緒に見たの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0008",
+   "off": "0x076B",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「私は狼に乗るナコルルさんを見たわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0009",
+   "off": "0x0795",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それはシュールな絵だね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0010",
+   "off": "0x07B5",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「声をかけたんだけど、颯爽と走り去られてしまったの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0011",
+   "off": "0x07F3",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「それなら俺も見た」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0012",
+   "off": "0x080D",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『タヌキを？　それとも狼？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0013",
+   "off": "0x082F",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「白いワニが下水管に‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0014",
+   "off": "0x084F",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、それたぶん夢だわ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0015",
+   "off": "0x086F",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『その後にワニを唐揚げにしたでしょ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0016",
+   "off": "0x089B",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「たしかに！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0017",
+   "off": "0x08AF",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「貴様ら、静かにしろ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0018",
+   "off": "0x08CD",
+   "ptr": [
+    "0x00F4"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「課題を発表する。心して聞け」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0019",
+   "off": "0x08F1",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「最近巷を妖が跋扈しているらしい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0020",
+   "off": "0x0919",
+   "ptr": [
+    "0x0100"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「タヌキの妖怪や狼の暴走も報告されている」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0021",
+   "off": "0x0949",
+   "ptr": [
+    "0x0106"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「その妖を鎮めよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0022",
+   "off": "0x0963",
+   "ptr": [
+    "0x0139"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どうしよっか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0023",
+   "off": "0x097B",
+   "ptr": [
+    "0x0148"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「やっぱり話し合いじゃないかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0024",
+   "off": "0x09A3",
+   "ptr": [
+    "0x0157"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「オッシャー！　それで行こうぜ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0025",
+   "off": "0x09CB",
+   "ptr": [
+    "0x0166"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも、どうやって集める？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0026",
+   "off": "0x09ED",
+   "ptr": [
+    "0x016C"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私の無料オンステージをやるっていうのはどうかしら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0027",
+   "off": "0x0A29",
+   "ptr": [
+    "0x0172"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕は行きたいけど、ナコルルさんはどうかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0028",
+   "off": "0x0A5D",
+   "ptr": [
+    "0x0181"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そうよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0029",
+   "off": "0x0A6F",
+   "ptr": [
+    "0x019F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「アンディ先生でおびきよせるというのは？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0030",
+   "off": "0x0A9F",
+   "ptr": [
+    "0x01A5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『舞さんしか引っかからないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0031",
+   "off": "0x0AC3",
+   "ptr": [
+    "0x01AB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「トーナメント大会を開けば来るんじゃないか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0032",
+   "off": "0x0AF7",
+   "ptr": [
+    "0x01B1"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『基本的に争いごとは好きじゃないと思うな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0033",
+   "off": "0x0B27",
+   "ptr": [
+    "0x01B7"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「じゃあ、おまえになにかアイディアがあるのか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0034",
+   "off": "0x0B5D",
+   "ptr": [
+    "0x01BD"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うーん。たしかあかりちゃんはナコルルさんを探していたから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0035",
+   "off": "0x0B9F",
+   "ptr": [
+    "0x01C3"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『少なくともナコルルさんがいればあかりちゃんは来ると思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0036",
+   "off": "0x0BDF",
+   "ptr": [
+    "0x01D2"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「じゃあ、ナコルルさんのコスプレをするっていうのはどうかしら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0037",
+   "off": "0x0C25",
+   "ptr": [
+    "0x01F0"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「それいいかも。紫色のかつらならあったはずよ。舞台小道具の中に」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0038",
+   "off": "0x0C6B",
+   "ptr": [
+    "0x0205"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「じゃあ、俺でもできるな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0039",
+   "off": "0x0C8B",
+   "ptr": [
+    "0x020B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それはお願いだからやめてくれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0040",
+   "off": "0x0CB1",
+   "ptr": [
+    "0x021A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『舞さんか麻宮さんのどちらかでいいんじゃない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0041",
+   "off": "0x0CE7",
+   "ptr": [
+    "0x0229"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「じゃあ、ふたりともかつらをかぶれば二手に分かれられるな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0042",
+   "off": "0x0D27",
+   "ptr": [
+    "0x022F"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "アテナと組む#舞と組む",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0043",
+   "off": "0x0D3D",
+   "ptr": [
+    "0x026F"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さん、紫色のカツラ持ってきた？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0044",
+   "off": "0x0D69",
+   "ptr": [
+    "0x027E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ええ。ほら。マネージャーさんに借りてきたの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0045",
+   "off": "0x0D9D",
+   "ptr": [
+    "0x02A5"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「見つけたでー！　ナコルル！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0046",
+   "off": "0x0DC3",
+   "ptr": [
+    "0x02AB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0047",
+   "off": "0x0DD9",
+   "ptr": [
+    "0x02B1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「コスプレするまでもなく、あっさり出てきたわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0048",
+   "off": "0x0E0F",
+   "ptr": [
+    "0x02B7"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『きっと紫に反応するようになっているんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0049",
+   "off": "0x0E41",
+   "ptr": [
+    "0x02C6"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なんや、うちをだましたんかいな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0050",
+   "off": "0x0E6B",
+   "ptr": [
+    "0x02D5"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「おしおきやで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0051",
+   "off": "0x0E83",
+   "ptr": [
+    "0x02DB"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「しゃぼん飛ばし！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0052",
+   "off": "0x0E9D",
+   "ptr": [
+    "0x02F3"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}グワンン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0053",
+   "off": "0x0EAB",
+   "ptr": [
+    "0x0329"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さん、大丈夫？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0054",
+   "off": "0x0EC7",
+   "ptr": [
+    "0x032F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「平気。ナコルルさんがかばってくれたから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0055",
+   "off": "0x0EF7",
+   "ptr": [
+    "0x0335"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルルさん！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0056",
+   "off": "0x0F0F",
+   "ptr": [
+    "0x0353"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「妖術の気配に来てみれば」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0057",
+   "off": "0x0F2F",
+   "ptr": [
+    "0x0359"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ここで会うたら百年目や。勝負やで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0058",
+   "off": "0x0F59",
+   "ptr": [
+    "0x035F"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ちょ、ちょっと待ってくれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0059",
+   "off": "0x0F7D",
+   "ptr": [
+    "0x0374"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そうです。こんな町中での戦いは迷惑です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0060",
+   "off": "0x0FAD",
+   "ptr": [
+    "0x037A"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『狼だのタヌキだのの妖怪が跋扈してるってもうウワサなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0061",
+   "off": "0x0FED",
+   "ptr": [
+    "0x0380"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『治安が悪いって苦情になってる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0062",
+   "off": "0x1013",
+   "ptr": [
+    "0x0386"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「事情はあるでしょうけど、抑えてくれませんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0063",
+   "off": "0x1049",
+   "ptr": [
+    "0x03A4"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「わかったわ。私も迷惑をかけたいわけじゃない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0064",
+   "off": "0x107D",
+   "ptr": [
+    "0x03AA"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「しゃあないなあ。ほな、気をつけるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0065",
+   "off": "0x10A9",
+   "ptr": [
+    "0x03B0"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「じゃあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0066",
+   "off": "0x10B9",
+   "ptr": [
+    "0x03C5"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「わ、ナコルル、待ちや。まだ話があるんやで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0067",
+   "off": "0x10EB",
+   "ptr": [
+    "0x03E3"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「一応、約束はとりつけたわよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0068",
+   "off": "0x1111",
+   "ptr": [
+    "0x03E9"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ。課題クリアだと思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0069",
+   "off": "0x1133",
+   "ptr": [
+    "0x03F8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「よかった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0070",
+   "off": "0x1145",
+   "ptr": [
+    "0x03FE"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さんが話し合えばわかるって言ったからね。うまくいった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0071",
+   "off": "0x1187",
+   "ptr": [
+    "0x040D"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「別に。たまたまよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0072",
+   "off": "0x11A1",
+   "ptr": [
+    "0x0413"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいや。麻宮さんと組めてよかったよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0073",
+   "off": "0x11CD",
+   "ptr": [
+    "0x0419"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥私も」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0074",
+   "off": "0x11DF",
+   "ptr": [
+    "0x041F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0075",
+   "off": "0x11ED",
+   "ptr": [
+    "0x042E"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「なんでもない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0076",
+   "off": "0x1203",
+   "ptr": [
+    "0x043D"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「さ、舞さんたちにも報告に行きましょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0077",
+   "off": "0x1231",
+   "ptr": [
+    "0x0443"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0078",
+   "off": "0x1243",
+   "ptr": [
+    "0x0486"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『舞さん、紫のカツラはあった？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0079",
+   "off": "0x1269",
+   "ptr": [
+    "0x048C"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「なかったから、紫色の風呂敷にしてみたの。かぶればごまかせるかと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0080",
+   "off": "0x12B7",
+   "ptr": [
+    "0x0492"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ダメ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0081",
+   "off": "0x12C7",
+   "ptr": [
+    "0x0498"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うーん。ビミョウ～。それで釣れるんだったら、かなりの単細胞だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0082",
+   "off": "0x130F",
+   "ptr": [
+    "0x04A7"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そっか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0083",
+   "off": "0x131F",
+   "ptr": [
+    "0x04C5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「そこの紫！　ナコルルやな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0084",
+   "off": "0x1343",
+   "ptr": [
+    "0x04CB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「釣れたみたい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0085",
+   "off": "0x1359",
+   "ptr": [
+    "0x04D1"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0086",
+   "off": "0x136F",
+   "ptr": [
+    "0x04D7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（紫ってだけで反応してるよ。この子は）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0087",
+   "off": "0x139B",
+   "ptr": [
+    "0x04DD"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なんや、その哀れむような目は！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0088",
+   "off": "0x13C3",
+   "ptr": [
+    "0x04E3"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ほれ、そこにナコルルがおるやないか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0089",
+   "off": "0x13F1",
+   "ptr": [
+    "0x04E9"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0090",
+   "off": "0x13FF",
+   "ptr": [
+    "0x04EF"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ナコルルさん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0091",
+   "off": "0x1415",
+   "ptr": [
+    "0x0516"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「私を追ってる陰陽師ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0092",
+   "off": "0x1433",
+   "ptr": [
+    "0x051C"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「そや。ようやく出てきおったな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0093",
+   "off": "0x1459",
+   "ptr": [
+    "0x052B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「あなたは間違っているわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0094",
+   "off": "0x1479",
+   "ptr": [
+    "0x053A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「間違っているかどうかは、うちが決める！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0095",
+   "off": "0x14A9",
+   "ptr": [
+    "0x0540"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ごちゃごちゃ言ってるようなら攻撃するで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0096",
+   "off": "0x14DB",
+   "ptr": [
+    "0x0546"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ストップストップストーーップ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0097",
+   "off": "0x1503",
+   "ptr": [
+    "0x054C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なんや！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0098",
+   "off": "0x1515",
+   "ptr": [
+    "0x0561"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「最近、タヌキや狼や妖怪が跋扈してるってウワサになってるの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0099",
+   "off": "0x1557",
+   "ptr": [
+    "0x0567"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「治安が悪くなったって人もいるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0100",
+   "off": "0x157F",
+   "ptr": [
+    "0x056D"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ムダな争いごとをするために京都から来たわけじゃないんでしょ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0101",
+   "off": "0x15C3",
+   "ptr": [
+    "0x058B"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「わかったわ。私も迷惑をかけたいわけじゃない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0102",
+   "off": "0x15F7",
+   "ptr": [
+    "0x0591"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「しゃあないなあ。ほな、気をつけるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0103",
+   "off": "0x1623",
+   "ptr": [
+    "0x0597"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「じゃあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0104",
+   "off": "0x1633",
+   "ptr": [
+    "0x05AC"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「わ、ナコルル、待ちや。まだ話があるんやで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0105",
+   "off": "0x1665",
+   "ptr": [
+    "0x05CA"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「行っちゃった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0106",
+   "off": "0x167B",
+   "ptr": [
+    "0x05D0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも、一応約束はとりつけたし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0107",
+   "off": "0x16A1",
+   "ptr": [
+    "0x05D6"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「課題クリアよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0108",
+   "off": "0x16B9",
+   "ptr": [
+    "0x05DC"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうだと思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0109",
+   "off": "0x16CF",
+   "ptr": [
+    "0x05E2"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「なんだか、偶然って感じだったけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0110",
+   "off": "0x16F9",
+   "ptr": [
+    "0x05E8"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『コスプレアイディアよかったと思うよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0111",
+   "off": "0x1725",
+   "ptr": [
+    "0x05EE"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今度個人的に巫女コスプレを見せてくれるとうれしいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0112",
+   "off": "0x1761",
+   "ptr": [
+    "0x05FD"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「本当に軽口なんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV074/0113",
+   "off": "0x177F",
+   "ptr": [
+    "0x0603"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（本気で見たいんだけどなあ。今みたいに照れてる顔で巫女姿。萌える）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

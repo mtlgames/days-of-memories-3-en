@@ -1,0 +1,274 @@
+{
+ "file": "7/snr/EV182.sbd",
+ "size": 1088,
+ "code_end": "0x0153",
+ "pool_size": 749,
+ "entries": [
+  {
+   "id": "7/EV182/0000",
+   "off": "0x0153",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『えっと、俺の部屋は‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0001",
+   "off": "0x0173",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「こっちよ。もう、ちゃんと地図を渡されたでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0002",
+   "off": "0x01AB",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんなの、いちいち見てない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0003",
+   "off": "0x01CF",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「{given}くんはマジメそうで、けっこう抜けてるんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0004",
+   "off": "0x0206",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『麻宮がいたら、なんとかなるだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0005",
+   "off": "0x022E",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「もう、わたしに頼らないでよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0006",
+   "off": "0x0254",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「仲がいいんですね、おふたり」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0007",
+   "off": "0x0278",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、ナコルルさん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0008",
+   "off": "0x0292",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「明日は、おふたりで京都をまわられるんですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0009",
+   "off": "0x02C8",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "そうです#違います",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0010",
+   "off": "0x02DA",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうですね、できれば』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0011",
+   "off": "0x02F8",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ちょっと、{given}くん‥‥観光は班行動でしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0012",
+   "off": "0x0329",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「ふふ。そちらの男性は、ふたりで回りたいみたいですね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0013",
+   "off": "0x0365",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「もう‥‥からかわないでよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0014",
+   "off": "0x0387",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『違いますよ、回るのは班行動で３人ですから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0015",
+   "off": "0x03B9",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだ、よかったら一緒に回ります？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0016",
+   "off": "0x03E5",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ちょっと、{given}くん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0017",
+   "off": "0x0400",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、やっぱりダメか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV182/0018",
+   "off": "0x041C",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「フフ。ありがとうございます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

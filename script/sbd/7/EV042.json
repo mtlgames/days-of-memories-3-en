@@ -1,0 +1,792 @@
+{
+ "file": "7/snr/EV042.sbd",
+ "size": 2405,
+ "code_end": "0x0249",
+ "pool_size": 1820,
+ "entries": [
+  {
+   "id": "7/EV042/0000",
+   "off": "0x0249",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『レオナ、ひとり？　考え事か』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0001",
+   "off": "0x026D",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥ええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0002",
+   "off": "0x027F",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『元気ないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0003",
+   "off": "0x0293",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0004",
+   "off": "0x02A5",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥なにか悩んでる‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0005",
+   "off": "0x02C5",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（が、言いたくないわけだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0006",
+   "off": "0x02E5",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まさか、まだ修学旅行に行くか迷っているのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0007",
+   "off": "0x0319",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0008",
+   "off": "0x032B",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（図星か？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0009",
+   "off": "0x033D",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 55,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "旅行に行くように説得する#一緒に行くのが楽しみだと伝える",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0010",
+   "off": "0x0375",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『一応、学校行事でも最大のイベントだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0011",
+   "off": "0x03A3",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『行かないと、大人になって後悔するぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0012",
+   "off": "0x03CF",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0013",
+   "off": "0x03E1",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アテナやウィップ先生も残念がると思うし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0014",
+   "off": "0x0411",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「大丈夫。迷ってたけど、行くつもりだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0015",
+   "off": "0x0441",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0016",
+   "off": "0x0451",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「おせっかいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0017",
+   "off": "0x0467",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今回は一応、修学旅行役員だからな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0018",
+   "off": "0x0491",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥責任感？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0019",
+   "off": "0x04A7",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『みんなと一緒に行きたいとは思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0020",
+   "off": "0x04CF",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それは強制されたわけじゃなく』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0021",
+   "off": "0x04F5",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「そう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0022",
+   "off": "0x0503",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0023",
+   "off": "0x050B",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（修学旅行で少しは元気が出るといいけどな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0024",
+   "off": "0x053B",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『一緒に行くのが楽しみなんだが』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0025",
+   "off": "0x0561",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥楽しみ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0026",
+   "off": "0x0577",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『委員だからってわけじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0027",
+   "off": "0x059B",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0028",
+   "off": "0x05AD",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『きっと楽しめると思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0029",
+   "off": "0x05CB",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それで元気が出てくれるとうれしい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0030",
+   "off": "0x05F5",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥そんなに元気ないかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0031",
+   "off": "0x0619",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『去年の水泳大会のこと覚えてるか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0032",
+   "off": "0x0643",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「ええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0033",
+   "off": "0x0651",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0034",
+   "off": "0x0663",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『試合にのぞむレオナは、正直かっこよかったぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0035",
+   "off": "0x0697",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああいう真剣な顔で歌いたいって思ったくらいだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0036",
+   "off": "0x06CD",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥ワタシも戻りたい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0037",
+   "off": "0x06EB",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今年はまだ水泳の練習、始めてないのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0038",
+   "off": "0x0719",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「自信がないから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0039",
+   "off": "0x0731",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いろいろあるんだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0040",
+   "off": "0x074D",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0041",
+   "off": "0x075F",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、なおさら修学旅行には行ったほうがいい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0042",
+   "off": "0x0795",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『気分転換になる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0043",
+   "off": "0x07AD",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「麻宮さんからも、そう言われた」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0044",
+   "off": "0x07D3",
+   "ptr": [
+    "0x01EC"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あいつも委員だからって理由だけで言ってるんじゃないと思うぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0045",
+   "off": "0x0817",
+   "ptr": [
+    "0x01F2"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「そうね。だから行くって伝えてある」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0046",
+   "off": "0x0841",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうか。よかった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0047",
+   "off": "0x085B",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「本当はまだ迷っていたけれど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0048",
+   "off": "0x0883",
+   "ptr": [
+    "0x020D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥レオナ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0049",
+   "off": "0x0897",
+   "ptr": [
+    "0x0213"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「大丈夫。もう行くと決めたから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0050",
+   "off": "0x08BD",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『よかった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0051",
+   "off": "0x08CF",
+   "ptr": [
+    "0x0228"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「ありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0052",
+   "off": "0x08E3",
+   "ptr": [
+    "0x022E"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『礼を言われることじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0053",
+   "off": "0x0905",
+   "ptr": [
+    "0x0234"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「違う。去年の私を覚えていてくれて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0054",
+   "off": "0x0933",
+   "ptr": [
+    "0x023A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV042/0055",
+   "off": "0x0945",
+   "ptr": [
+    "0x0246"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（肩、少し軽くなったかな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

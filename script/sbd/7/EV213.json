@@ -1,0 +1,512 @@
+{
+ "file": "7/snr/EV213.sbd",
+ "size": 1873,
+ "code_end": "0x01AA",
+ "pool_size": 1447,
+ "entries": [
+  {
+   "id": "7/EV213/0000",
+   "off": "0x01AA",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}君、まだ休まないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0001",
+   "off": "0x01C9",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『余興でやる手品がうまくいかなくて』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0002",
+   "off": "0x01F3",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ハンカチ手品をするのね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0003",
+   "off": "0x0213",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだけど、練習不足だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0004",
+   "off": "0x0235",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「じゃあ、練習でもいいから見せてみて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0005",
+   "off": "0x0261",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 15,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "ダメ#いいですよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0006",
+   "off": "0x0271",
+   "ptr": [
+    "0x0080"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ダメ。本番までの秘密だから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0007",
+   "off": "0x0295",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そうね。私にだけ特別っていうのも良くないわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0008",
+   "off": "0x02CB",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「じゃあ、練習頑張ってね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0009",
+   "off": "0x02EB",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんだろう。さみしそうだったような‥‥。気のせいか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0010",
+   "off": "0x032B",
+   "ptr": [
+    "0x00BD"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいですよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0011",
+   "off": "0x033F",
+   "ptr": [
+    "0x00CC"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それって、人に見せるのは初めてかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0012",
+   "off": "0x036D",
+   "ptr": [
+    "0x00D2"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだけど。それで、なんでうれしそうなの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0013",
+   "off": "0x03A1",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「別にいいでしょう。さあ、やってみて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0014",
+   "off": "0x03CD",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、これはなんでもないハンカチです』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0015",
+   "off": "0x03FD",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『でも、こうやってこうすると‥‥あれ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0016",
+   "off": "0x042B",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「大丈夫。できるまで見てるから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0017",
+   "off": "0x0451",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『さっきはもっとうまくいったのにな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0018",
+   "off": "0x047B",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（緊張してるのか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0019",
+   "off": "0x0495",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「本番はもっとたくさんの人が見てるんだから、しっかり」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0020",
+   "off": "0x04D1",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ハンカチをこうして、こうすると』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0021",
+   "off": "0x04F9",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（今度こそうまくいってくれ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0022",
+   "off": "0x051B",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『色が変わります』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0023",
+   "off": "0x0533",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0024",
+   "off": "0x053B",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「大成功ね。今のなら、拍手喝さい間違いなしよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0025",
+   "off": "0x056F",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「かなり練習したでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0026",
+   "off": "0x0591",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まあ、それなりには』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0027",
+   "off": "0x05AD",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「努力するって、なんでも大切だからきっと身になるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0028",
+   "off": "0x05E7",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『人をのせるのがうまいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0029",
+   "off": "0x0607",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「じゃあ、やる気が出たのかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0030",
+   "off": "0x062D",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ウィップ先生がよろこんでくれるなら‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0031",
+   "off": "0x065D",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「‥‥それって、私のためってこと？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0032",
+   "off": "0x0687",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「なーんて、ね。そんなわけないわよね。ごめんなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0033",
+   "off": "0x06C1",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「先生、変なことを口走ったかもしれないけど、疲れているだけだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0034",
+   "off": "0x0709",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「じゃ、おやすみなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV213/0035",
+   "off": "0x0727",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（うろたえてた。これっていい兆候？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

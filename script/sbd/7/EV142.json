@@ -1,0 +1,554 @@
+{
+ "file": "7/snr/EV142.sbd",
+ "size": 2136,
+ "code_end": "0x0225",
+ "pool_size": 1587,
+ "entries": [
+  {
+   "id": "7/EV142/0000",
+   "off": "0x0225",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『みごとに鳥居ばかりだな。どこにつながってるんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0001",
+   "off": "0x025D",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「先は神社みたい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0002",
+   "off": "0x0279",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「じゃ、とっととお参りすっかー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0003",
+   "off": "0x029F",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ふたりは神社で何をお願いするんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0004",
+   "off": "0x02CB",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥いわない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0005",
+   "off": "0x02E1",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そうか。願い事なんて、人にいうものじゃないしな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0006",
+   "off": "0x031D",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「世界一のキーパーになるから、見守っててねん☆　てお願いするにゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0007",
+   "off": "0x0365",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『世界一のキーパーになりたいじゃなくて、なるから、かよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0008",
+   "off": "0x03A3",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「もちろん！　夢は叶えてもらうものじゃなくて、かなえるもんだし！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0009",
+   "off": "0x03EB",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0010",
+   "off": "0x0401",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃんに早く彼女ができるようにってのも、お願いしとこーか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0011",
+   "off": "0x0446",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おおきなお世話だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0012",
+   "off": "0x0460",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}の願い事って何なのさ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0013",
+   "off": "0x0481",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "音楽のこと#アンヘルのこと",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0014",
+   "off": "0x049B",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥バンドのことかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0015",
+   "off": "0x04B9",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「売れますようにって？　いいぞ、バンドマン！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0016",
+   "off": "0x04ED",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんだよ、それ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0017",
+   "off": "0x0505",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「有名になるといいね‥‥{surname}くんのバンド」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0018",
+   "off": "0x0532",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、ありがとう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0019",
+   "off": "0x054A",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「っと‥‥その神社への道が、ふさがってるみたいだけど？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0020",
+   "off": "0x0588",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0021",
+   "off": "0x0596",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「‥‥どっちの道だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0022",
+   "off": "0x05B0",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（映画の撮影だ‥‥。京都中で撮ってるのか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0023",
+   "off": "0x05E2",
+   "ptr": [
+    "0x0170"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「イヤ～ン☆　カワイイ男！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0024",
+   "off": "0x0604",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あまり騒ぐと怒られるぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0025",
+   "off": "0x0624",
+   "ptr": [
+    "0x017C"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「こんなとこで出会うなんて、運命？　神様のお導き？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0026",
+   "off": "0x065E",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「今は何をいっても聞こえないみたい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0027",
+   "off": "0x0688",
+   "ptr": [
+    "0x0188"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そのようだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0028",
+   "off": "0x06A2",
+   "ptr": [
+    "0x019D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「疾空殺ッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0029",
+   "off": "0x06B6",
+   "ptr": [
+    "0x01BB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}チャキン、ズバッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0030",
+   "off": "0x06CC",
+   "ptr": [
+    "0x01C1"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「右か‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0031",
+   "off": "0x06DE",
+   "ptr": [
+    "0x01C7"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『うわ、鳥居を斬り倒した！　そんなもんで行き先決めるなよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0032",
+   "off": "0x0720",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なら、アンヘルがスポーツ界でトップになれるように、お願いしてやる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0033",
+   "off": "0x076A",
+   "ptr": [
+    "0x0204"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「イヤン☆　{given}ちゃんにそんなこといわれるなんて～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0034",
+   "off": "0x07A1",
+   "ptr": [
+    "0x020A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『勘違いするなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0035",
+   "off": "0x07B9",
+   "ptr": [
+    "0x0210"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「{surname}くんは‥‥アンヘルが好きなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0036",
+   "off": "0x07E2",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥いや、だからそういうわけじゃ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0037",
+   "off": "0x0810",
+   "ptr": [
+    "0x021C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥そう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV142/0038",
+   "off": "0x0822",
+   "ptr": [
+    "0x0222"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ちょっと言葉をタメたところが、あやしいにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

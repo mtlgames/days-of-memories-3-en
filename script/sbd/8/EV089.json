@@ -1,0 +1,624 @@
+{
+ "file": "8/snr/EV089.sbd",
+ "size": 2685,
+ "code_end": "0x0270",
+ "pool_size": 2061,
+ "entries": [
+  {
+   "id": "8/EV089/0000",
+   "off": "0x0270",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「へー、本当に時代劇のまんまなんだ！　すごいね、{given}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0001",
+   "off": "0x02A9",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ああ。俺も土産に木刀でも買ってくとすっか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0002",
+   "off": "0x02DB",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ダメだよ。{given}が持ったら危ないでしょ。木刀禁止！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0003",
+   "off": "0x0312",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ひっでえな！　俺が無闇に木刀を振り回す野蛮な男に見えるか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0004",
+   "off": "0x0356",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「も・ち・ろ・ん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0005",
+   "off": "0x036E",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥チッ。みくびられたもんだぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0006",
+   "off": "0x0396",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「シャオロンちゃんもそう思うでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0007",
+   "off": "0x03C2",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私は‥‥そんな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0008",
+   "off": "0x03DE",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さまは、とても優しい方だと思います」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0009",
+   "off": "0x040B",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おお、さすがシャオロン！　わかってるぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0010",
+   "off": "0x043D",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「調子に乗らないの。そういって、いつもドジるの知ってるんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0011",
+   "off": "0x0483",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ユリは言いすぎだぞ！　少しはシャオロンのしとやかさを見習ったらどうだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0012",
+   "off": "0x04D1",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ム‥‥アタシにしとやかさがないってこと？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0013",
+   "off": "0x0503",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そんなこと‥‥ありません。サカザキさんも、とても優しくて美しい方です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0014",
+   "off": "0x0551",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ほらみなさいよ、{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0015",
+   "off": "0x056E",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『シャオロン、ムリに言わなくていいんだぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0016",
+   "off": "0x059E",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「本当です‥‥。おふたりとも、こんな私を同じ班にしてくださって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0017",
+   "off": "0x05E8",
+   "ptr": [
+    "0x00F4"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「シャオロンちゃん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0018",
+   "off": "0x0606",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "そのとおりだ#そんなことない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0019",
+   "off": "0x0622",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そのとおりだ！　俺もユリも、高校生の鑑だな。シャオロンは恵まれてるぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0020",
+   "off": "0x0670",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「バカなこと言わないの、{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0021",
+   "off": "0x0693",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「いえ、本当にそのとおりです。おふたりには、感謝してもしきれません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0022",
+   "off": "0x06DD",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「感謝なんかいいから、いっしょに映画村をまわりましょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0023",
+   "off": "0x071B",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥はい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0024",
+   "off": "0x072F",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（なんだ、いい感じの旅行になりそうじゃねぇか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0025",
+   "off": "0x0763",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ボトッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0026",
+   "off": "0x076D",
+   "ptr": [
+    "0x0173"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ひゃあああ！　鳥のフンが、肩に～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0027",
+   "off": "0x0799",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そんな‥‥これもまさか、私の呪い‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0028",
+   "off": "0x07C9",
+   "ptr": [
+    "0x0188"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥はあ。いつまでこんなことが続くんだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0029",
+   "off": "0x07FD",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『んなことねーよ！　これが普通だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0030",
+   "off": "0x0825",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『シャオロンが臆病だから、まわりの人間の優しさに気づかねーんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0031",
+   "off": "0x086D",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そ、そうでしょうか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0032",
+   "off": "0x088D",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おう。胸はってろって！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0033",
+   "off": "0x08AD",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥ありがとうございます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0034",
+   "off": "0x08CF",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「シャオロンちゃんも元気になったところで、映画村で遊びまくろう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0035",
+   "off": "0x0917",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おお！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0036",
+   "off": "0x0927",
+   "ptr": [
+    "0x0213"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ガチャン！　バキーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0037",
+   "off": "0x0941",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ななな、なんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0038",
+   "off": "0x095B",
+   "ptr": [
+    "0x0237"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「おい、いきなり斬りつけるのは台本になかったぞ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0039",
+   "off": "0x0993",
+   "ptr": [
+    "0x023D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「知るか！　俺とおまえの死合いに、筋書きなどいらん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0040",
+   "off": "0x09CF",
+   "ptr": [
+    "0x0243"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え、撮影？　いきなり？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0041",
+   "off": "0x09EF",
+   "ptr": [
+    "0x0261"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「わぁ。本物のチャンバラは迫力あるねー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0042",
+   "off": "0x0A1D",
+   "ptr": [
+    "0x0267"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥おケガは大丈夫でしょうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV089/0043",
+   "off": "0x0A43",
+   "ptr": [
+    "0x026D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うちの高校より危なかっしいトコロだな、ここは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

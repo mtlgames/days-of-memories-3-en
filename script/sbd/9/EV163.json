@@ -1,0 +1,582 @@
+{
+ "file": "9/snr/EV163.sbd",
+ "size": 2342,
+ "code_end": "0x01C8",
+ "pool_size": 1886,
+ "entries": [
+  {
+   "id": "9/EV163/0000",
+   "off": "0x01C8",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「むー。こっちに逃げて来たと思ったんやけどなあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0001",
+   "off": "0x01FE",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あかりちゃんだ。またナコルルを探してるんだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0002",
+   "off": "0x0234",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（どうもこの２人、会わせちゃいけないような気がするんだよなぁ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0003",
+   "off": "0x027C",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「おっ、{surname}はんやないか！　あんた、ここらへんで怪しいやつの姿を‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0004",
+   "off": "0x02C5",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0005",
+   "off": "0x02D7",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あやかし？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0006",
+   "off": "0x02EB",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、八神』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0007",
+   "off": "0x02FD",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「なんだいきなり。小娘、あやかしとは俺のことか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0008",
+   "off": "0x0333",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「都会のあやかしはド派手やなあ。えーっと、ろっくんろーるのあやかしか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0009",
+   "off": "0x0381",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「意味のわからんことを。俺を愚弄するなら、女子供だろうが容赦せんぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0010",
+   "off": "0x03CB",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（危険信号だ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0011",
+   "off": "0x03E3",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 33,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "八神をなだめる#あかりを連れていく",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0012",
+   "off": "0x0405",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『八神、この子の言うことなんか気にしないで、僕とカラオケでも行かない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0013",
+   "off": "0x0453",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「くだらん。貴様の下手くそな歌など耳に入れるとカンが狂う」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0014",
+   "off": "0x0493",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ、メシでも一緒に‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0015",
+   "off": "0x04B7",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「断る。食事は１人でとる主義だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0016",
+   "off": "0x04DD",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ、ボーリングとか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0017",
+   "off": "0x04FF",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ウチもぼうりんぐは得意やで！　連れてってや！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0018",
+   "off": "0x0535",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『話が進まない‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0019",
+   "off": "0x054F",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（くそっ、こうなったら奥の手だ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0020",
+   "off": "0x0577",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『八神、あんなところに草薙が！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0021",
+   "off": "0x059D",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「なにっ！　どこだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0022",
+   "off": "0x05B9",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほら、あの水平線のあたりに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0023",
+   "off": "0x05E1",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「そんなところから俺をあざ笑うのか、京ォォォォォ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0024",
+   "off": "0x061B",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0025",
+   "off": "0x0623",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うまくひっかかってくれたか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0026",
+   "off": "0x0647",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なんやあの兄ちゃん、叫びながら海に飛び込んでいったけど大丈夫か？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0027",
+   "off": "0x0691",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『きっとケロリとした顔で戻ってくるよ。そういう奴なんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0028",
+   "off": "0x06CF",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「‥‥なあ。あの兄ちゃん、やっぱりあやかしやろ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0029",
+   "off": "0x0707",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（まずはあかりちゃんを八神から引き離すのが先決だな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0030",
+   "off": "0x0745",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃん、海を見ながらお茶でもどう？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0031",
+   "off": "0x0777",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なんやそれ、口説いてるんか？　おにーさん、ろりこんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0032",
+   "off": "0x07B7",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『違う！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0033",
+   "off": "0x07C7",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「‥‥{surname}よ。貴様の趣味にどうこう言うつもりはないが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0034",
+   "off": "0x0804",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「そんな幼女を毒牙にかけようとするのは、感心せんな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0035",
+   "off": "0x083E",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だから、違うって！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0036",
+   "off": "0x085A",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ひゃあ、大声出して怖いわぁー。おにーさん、助けて！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0037",
+   "off": "0x0896",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「フン‥‥いいだろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0038",
+   "off": "0x08B2",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『い、嫌な予感が‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0039",
+   "off": "0x08CE",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「安心しろ。一瞬で消しズミにしてやる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV163/0040",
+   "off": "0x08FA",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うわー！　なんでこうなるんだよー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

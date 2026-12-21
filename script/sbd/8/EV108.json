@@ -1,0 +1,442 @@
+{
+ "file": "8/snr/EV108.sbd",
+ "size": 1541,
+ "code_end": "0x01B3",
+ "pool_size": 1106,
+ "entries": [
+  {
+   "id": "8/EV108/0000",
+   "off": "0x01B3",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うげ‥‥こんなに並んでたらこわいもんだな～、鳥居』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0001",
+   "off": "0x01ED",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「神秘的でいいじゃない？　まるで神様の国に通じてそう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0002",
+   "off": "0x0229",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おかしなこと言うなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0003",
+   "off": "0x0247",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君は悪いこといっぱいしてるから、地獄行きよね～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0004",
+   "off": "0x0280",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『決めつけるな！　俺はやんちゃだけど品行方正だぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0005",
+   "off": "0x02BA",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「どうする？　このまま参拝する？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0006",
+   "off": "0x02E2",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「かくれんぼしよう！　昔、神社でよくやったじゃない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0007",
+   "off": "0x031E",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんな、小学生じゃねーんだからよぉ～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0008",
+   "off": "0x034C",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「面白そうッチ！　やるやる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0009",
+   "off": "0x0370",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「じゃ、{given}君が鬼ね！　ちゃんと１０数えるのよ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0010",
+   "off": "0x03A5",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ピュンッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0011",
+   "off": "0x03B1",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥え、なにそれ。本当にやるのかよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0012",
+   "off": "0x03DF",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ちくしょー。どっちに行ったんだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0013",
+   "off": "0x0409",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 9,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "左へ#右へ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0014",
+   "off": "0x0413",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『よし、こっちだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0015",
+   "off": "0x042D",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0016",
+   "off": "0x0435",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:12}{c1B}「‥‥なんの真似だ、貴様」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0017",
+   "off": "0x0455",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『えええええ！　なんで八神がああああ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0018",
+   "off": "0x0483",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あはは！　{given}、面白い顔～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0019",
+   "off": "0x04A4",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『くそおおおおお』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0020",
+   "off": "0x04BC",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こっちか！　えい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0021",
+   "off": "0x04D8",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0022",
+   "off": "0x04E0",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:10}{c1B}「ハッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0023",
+   "off": "0x04F0",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ザシュッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0024",
+   "off": "0x04FE",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ズシーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0025",
+   "off": "0x050C",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぎょええええ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0026",
+   "off": "0x0524",
+   "ptr": [
+    "0x0180"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:10}{c1B}「‥‥こっちか！　今行くぞ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0027",
+   "off": "0x0548",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}タタタタタ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0028",
+   "off": "0x055A",
+   "ptr": [
+    "0x0192"
+   ],
+   "raw_len": 99,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ちょっと、おい！　鳥居を切り倒して逃げるのかよ！　てか、こっちは殺されそうになったんだぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0029",
+   "off": "0x05BE",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あははは！　{given}君って、見てて飽きないね～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV108/0030",
+   "off": "0x05EF",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うぐぐぐ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

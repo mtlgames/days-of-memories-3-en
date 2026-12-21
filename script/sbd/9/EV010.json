@@ -1,0 +1,428 @@
+{
+ "file": "9/snr/EV010.sbd",
+ "size": 2009,
+ "code_end": "0x017D",
+ "pool_size": 1628,
+ "entries": [
+  {
+   "id": "9/EV010/0000",
+   "off": "0x017D",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、麻宮さんだ。おーい‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0001",
+   "off": "0x01A1",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『って、ものすごい量の本に囲まれてる‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0002",
+   "off": "0x01D1",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「どうした。まだ半分も終わっていないぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0003",
+   "off": "0x01FF",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「すみません。もっとペースを上げます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0004",
+   "off": "0x022B",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『牙刀先生だ。じゃあ、あれは補習かなにかなのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0005",
+   "off": "0x0263",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それにしても、スパルタって言っても限度があるだろ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0006",
+   "off": "0x02A1",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 47,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "牙刀先生、やり過ぎです！#麻宮さん、休憩しない？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0007",
+   "off": "0x02D1",
+   "ptr": [
+    "0x0083"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『牙刀先生‥‥いくらなんでもその量はやり過ぎじゃないですか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0008",
+   "off": "0x0315",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「口を挟むな。雑魚は引っ込んでいろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0009",
+   "off": "0x033F",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『担任が生徒に向かって雑魚はないでしょ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0010",
+   "off": "0x036D",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「事情もわからず、表面的な物事だけを見て突っかかってくる愚か者を雑魚と呼んでなにが悪い」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0011",
+   "off": "0x03CB",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんだって‥‥！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0012",
+   "off": "0x03E5",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ありがとう、{surname}くん。でもこれは私が望んだことなの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0013",
+   "off": "0x041E",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　そうなの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0014",
+   "off": "0x0438",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「心配かけてごめんね。私は大丈夫だから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0015",
+   "off": "0x046A",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「そういうことだ。とっとと去れ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0016",
+   "off": "0x0490",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ちくしょう‥‥なんだかよくわからないけど、余計なことしちゃったみたいだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0017",
+   "off": "0x04E2",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『やあ、麻宮さん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0018",
+   "off": "0x04FA",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「あら、{surname}くん。あなたもお勉強？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0019",
+   "off": "0x0521",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なにをしてるのか知らないけど、根の詰めすぎは良くないよ。一緒に休憩しない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0020",
+   "off": "0x0575",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥だけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0021",
+   "off": "0x058D",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「行ってこい、麻宮。さっきから効率が落ちているからな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0022",
+   "off": "0x05C9",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「そんなことでは明日の大仕事も務まらぬ。勤勉は必ずしも美徳ではないぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0023",
+   "off": "0x0615",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥は、はい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0024",
+   "off": "0x062B",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あんなにたくさんの本に囲まれて、なにをしていたの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0025",
+   "off": "0x0667",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「明日、映画の撮影でカンフーの演舞をすることになったの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0026",
+   "off": "0x06A5",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「急なことだったから、牙刀先生に指導してもらいながら、資料をまとめていたのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0027",
+   "off": "0x06F9",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はあ‥‥僕はてっきり、牙刀先生が麻宮に勉強を強要しているのかと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0028",
+   "off": "0x0741",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「厳しいけど理不尽な人じゃないわよ、牙刀先生は。指導も熱心だし、優しいところもあるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV010/0029",
+   "off": "0x079D",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（生徒をクズ呼ばわりするこわーい人ではあるけどね‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

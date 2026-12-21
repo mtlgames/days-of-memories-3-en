@@ -1,0 +1,904 @@
+{
+ "file": "8/snr/EV206.sbd",
+ "size": 3824,
+ "code_end": "0x03F4",
+ "pool_size": 2812,
+ "entries": [
+  {
+   "id": "8/EV206/0000",
+   "off": "0x03F4",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ザワザワ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0001",
+   "off": "0x0404",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ヒャッホー！　いよいよ修学旅行だなー！　ロック、写真撮ろうぜ、写真！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0002",
+   "off": "0x0452",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「なんでだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0003",
+   "off": "0x0466",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんでもかんでもあるか！　記念だ、記念！　ホラ笑って！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0004",
+   "off": "0x04A6",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『だれかー！　イケメンズの写真撮ってくれー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0005",
+   "off": "0x04DA",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「イケメンズ‥‥図々しすぎるッチよ、{given}‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0006",
+   "off": "0x050B",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「私がお撮りしますよ、旦那様」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0007",
+   "off": "0x052F",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『サンキュ‥‥って、旦那様！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0008",
+   "off": "0x0555",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「初めまして。今日から一週間ガイドをさせて頂きます、メイドｂｙいろはです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0009",
+   "off": "0x05A5",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『メイドさんのバスガイド‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0010",
+   "off": "0x05C9",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「最近のサービスって進んでるね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0011",
+   "off": "0x05EF",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「申し訳ないですが、いろはさん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0012",
+   "off": "0x0615",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「まだ高校生の彼らに旦那様は刺激が強すぎますので、その呼び方だけはやめてもらえませんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0013",
+   "off": "0x0675",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「そうですか？　では学生様とお呼びしますね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0014",
+   "off": "0x06A7",
+   "ptr": [
+    "0x0112"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ちょっとアンディ！　刺激が強いってなに！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0015",
+   "off": "0x06DB",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わたしじゃ刺激が足りないっていうの‥‥？　胸なら、わたしだって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0016",
+   "off": "0x0727",
+   "ptr": [
+    "0x0130"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「あ、あのね、舞‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0017",
+   "off": "0x0743",
+   "ptr": [
+    "0x013F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「いいわけなんて、聞きたくないわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0018",
+   "off": "0x076D",
+   "ptr": [
+    "0x015D"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「おふたり様はご夫婦でいらっしゃるのですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0019",
+   "off": "0x07A1",
+   "ptr": [
+    "0x0178"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ふ、夫婦？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0020",
+   "off": "0x07B5",
+   "ptr": [
+    "0x017E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「はい。とってもお似合いに見えましたから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0021",
+   "off": "0x07E5",
+   "ptr": [
+    "0x019F"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そんな！　違いますよ！　わたしたちはまだ、そんなんじゃないんです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0022",
+   "off": "0x082F",
+   "ptr": [
+    "0x01A5"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まだ、ってオイ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0023",
+   "off": "0x0847",
+   "ptr": [
+    "0x01B4"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あ、そうだ。ガイドさんの挨拶がまだでしたよね。お願いします」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0024",
+   "off": "0x088B",
+   "ptr": [
+    "0x01C3"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「お気遣いありがとうございます、美しいお嬢様」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0025",
+   "off": "0x08BF",
+   "ptr": [
+    "0x01C9"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（あのガイドさん‥‥タダモノじゃねえな‥‥スピリッツを感じるぜ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0026",
+   "off": "0x0909",
+   "ptr": [
+    "0x01E7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「それでは少し皆様のお時間下さいませ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0027",
+   "off": "0x0935",
+   "ptr": [
+    "0x01ED"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「私はいろはと申します」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0028",
+   "off": "0x0953",
+   "ptr": [
+    "0x01F3"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「これから一週間、旦那様‥‥いえ、学生様、お嬢様の旅のお供をさせて頂きます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0029",
+   "off": "0x09A5",
+   "ptr": [
+    "0x01F9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「お席は皆様の好きな場所に座って下さい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0030",
+   "off": "0x09D3",
+   "ptr": [
+    "0x01FF"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「旦那様‥‥いえ、学生様、お嬢様のために一生懸命がんばります」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0031",
+   "off": "0x0A17",
+   "ptr": [
+    "0x020E"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「旅行のあいだ、今日のような洗濯日和が続くといいですね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0032",
+   "off": "0x0A55",
+   "ptr": [
+    "0x021A"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『席が自由なら、ぜひ、いろはさんの隣でモテ日和を謳歌したいもんだが‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0033",
+   "off": "0x0AA3",
+   "ptr": [
+    "0x0220"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はるかはどこに座るんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0034",
+   "off": "0x0AC5",
+   "ptr": [
+    "0x0238"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「わ、わわわわわ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0035",
+   "off": "0x0AE1",
+   "ptr": [
+    "0x023E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はるか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0036",
+   "off": "0x0AF3",
+   "ptr": [
+    "0x0244"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「わわ、私は‥‥庵君の隣に座りたい！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0037",
+   "off": "0x0B21",
+   "ptr": [
+    "0x0262"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え、えええー！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0038",
+   "off": "0x0B3B",
+   "ptr": [
+    "0x0268"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「庵君、私と一緒に座って下さい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0039",
+   "off": "0x0B63",
+   "ptr": [
+    "0x026E"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0040",
+   "off": "0x0B6D",
+   "ptr": [
+    "0x0274"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あの八神を誘ったうえ‥‥握手を求めとる‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0041",
+   "off": "0x0BA1",
+   "ptr": [
+    "0x0289"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「神鷺さん‥‥かっこいい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0042",
+   "off": "0x0BC5",
+   "ptr": [
+    "0x02A7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:12}{c1B}「‥‥‥‥失せろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0043",
+   "off": "0x0BDD",
+   "ptr": [
+    "0x02BC"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0044",
+   "off": "0x0BE5",
+   "ptr": [
+    "0x02C2"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0045",
+   "off": "0x0BF7",
+   "ptr": [
+    "0x02C8"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まあ‥‥なんだ。お前の勇気は、クラス中が認めた奇跡だと誇りに思っていいぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0046",
+   "off": "0x0C49",
+   "ptr": [
+    "0x02E6"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そ、そうだよ！　偉いよ、はるか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0047",
+   "off": "0x0C73",
+   "ptr": [
+    "0x02EC"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0048",
+   "off": "0x0C85",
+   "ptr": [
+    "0x02FB"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「庵様と‥‥会話しちゃった～！　涙が出ちゃうよ～！　うう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0049",
+   "off": "0x0CC9",
+   "ptr": [
+    "0x030A"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「‥‥はるか‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0050",
+   "off": "0x0CE3",
+   "ptr": [
+    "0x0310"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『庵様ときたか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0051",
+   "off": "0x0CFD",
+   "ptr": [
+    "0x032E"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「恋は女を変えるもんね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0052",
+   "off": "0x0D1B",
+   "ptr": [
+    "0x0334"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「舞が言うと、ものすごい説得力ッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0053",
+   "off": "0x0D45",
+   "ptr": [
+    "0x033A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「‥‥そこ、通れない。ジャマ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0054",
+   "off": "0x0D6D",
+   "ptr": [
+    "0x0361"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あ、ごめん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0055",
+   "off": "0x0D85",
+   "ptr": [
+    "0x0367"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0056",
+   "off": "0x0D97",
+   "ptr": [
+    "0x036D"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0057",
+   "off": "0x0D9F",
+   "ptr": [
+    "0x038B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「‥‥相変わらずだね、真鏡名さん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0058",
+   "off": "0x0DC7",
+   "ptr": [
+    "0x039A"
+   ],
+   "raw_len": 76,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そうだ！　{given}、真鏡名さんの隣座って、真鏡名さんのテンション上げてよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0059",
+   "off": "0x0E14",
+   "ptr": [
+    "0x03A0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『東大の試験より難しそうだぞ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0060",
+   "off": "0x0E3C",
+   "ptr": [
+    "0x03BE"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「そろそろ出発やで！　みんな、はよ座りや！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0061",
+   "off": "0x0E6E",
+   "ptr": [
+    "0x03CD"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「ユリちゃんはワイのひざでもええで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0062",
+   "off": "0x0E9A",
+   "ptr": [
+    "0x03EB"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「バ、バカ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV206/0063",
+   "off": "0x0EAE",
+   "ptr": [
+    "0x03F1"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（さて、いつもの夫婦漫才も見たところで、どこに座るかな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

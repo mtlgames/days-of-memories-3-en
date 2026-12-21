@@ -1,0 +1,302 @@
+{
+ "file": "7/snr/EV236.sbd",
+ "size": 1247,
+ "code_end": "0x0131",
+ "pool_size": 942,
+ "entries": [
+  {
+   "id": "7/EV236/0000",
+   "off": "0x0131",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥修学旅行、これで終わりなんだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0001",
+   "off": "0x015D",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0002",
+   "off": "0x016F",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 84,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「考えたら、{given}とふたりっきりでまわったとこ、ぜんぜんナイ！　こんなのでいーの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0003",
+   "off": "0x01C4",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あまりいいことではないな。俺たちにとっては』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0004",
+   "off": "0x01F8",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥じゃあ、ふたりだけで明日も京都回ろう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0005",
+   "off": "0x022C",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ふたりで！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0006",
+   "off": "0x0242",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「イヤなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0007",
+   "off": "0x0256",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『イヤじゃないけど‥‥それ、校則違反だし、泊まりだろ？　俺たち、まだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0008",
+   "off": "0x02A6",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「セーラも、{surname}くんなら安心して任せられるっていってたよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0009",
+   "off": "0x02E5",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥俺は保護者扱いか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0010",
+   "off": "0x0303",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ふたりだけの思い出、ちゃんと作りに行こうよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0011",
+   "off": "0x0339",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ガタン、ゴトン‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0012",
+   "off": "0x034F",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ワァ、なんか、この前みたより景色がキレイ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0013",
+   "off": "0x0383",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥俺とふたりだからだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0014",
+   "off": "0x03A5",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥{given}って、そういうこというヒトだっけ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0015",
+   "off": "0x03D6",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいだろ。デートのときぐらい、かっこつけても』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0016",
+   "off": "0x040C",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「うん！　ずっとずっと、カッコつけていーよ？　クーラといっしょだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0017",
+   "off": "0x0458",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「夜も朝も、クーラが隣にいるからね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0018",
+   "off": "0x0482",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0019",
+   "off": "0x0494",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「全部のエンディングを見てくれたんだね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV236/0020",
+   "off": "0x04C4",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「Congratulations！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

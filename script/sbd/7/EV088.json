@@ -1,0 +1,596 @@
+{
+ "file": "7/snr/EV088.sbd",
+ "size": 2240,
+ "code_end": "0x0258",
+ "pool_size": 1640,
+ "entries": [
+  {
+   "id": "7/EV088/0000",
+   "off": "0x0258",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『１日目は寺か‥‥。オーソドックスだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0001",
+   "off": "0x0286",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0002",
+   "off": "0x0298",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『レオナ、楽しんでるか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0003",
+   "off": "0x02B8",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥大丈夫」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0004",
+   "off": "0x02CC",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「これ、このお寺のパンフレットよ。あっちには有名な松と泉があるから、行ってみましょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0005",
+   "off": "0x0328",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「カメラもあるから、記念撮影もしなきゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0006",
+   "off": "0x0356",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「う、うん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0007",
+   "off": "0x036C",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「どこか見たいところある？　なんでも遠慮しないでいってね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0008",
+   "off": "0x03AC",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「ここでいい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0009",
+   "off": "0x03C4",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『麻宮、ヘンに気を遣いすぎだ。それじゃ、レオナもやりにくい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0010",
+   "off": "0x0406",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「あ‥‥ごめんなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0011",
+   "off": "0x0422",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥大丈夫。十分、楽しいから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0012",
+   "off": "0x0448",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「本当？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0013",
+   "off": "0x0458",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「うん。こういう静かな場所、好き‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0014",
+   "off": "0x0484",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、静かに見てまわろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0015",
+   "off": "0x04A8",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（隣の部屋、ずいぶん人が集まってるな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0016",
+   "off": "0x04D8",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 37,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "静かな方へ行く#人が集まってる方へ行く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0017",
+   "off": "0x04FE",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『通りにくいから、人の少ない方へ行こう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0018",
+   "off": "0x052C",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「そうね。庭の方に行こうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0019",
+   "off": "0x054E",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「あ‥‥あの部屋」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0020",
+   "off": "0x0566",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ん？　あの小さい茶室？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0021",
+   "off": "0x0586",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「古いのに、かわいらしい茶室ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0022",
+   "off": "0x05AC",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥入ってみたいわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0023",
+   "off": "0x05C8",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それはいいけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0024",
+   "off": "0x05E4",
+   "ptr": [
+    "0x0155"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（女はこんな狭い部屋が好きなのか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0025",
+   "off": "0x060E",
+   "ptr": [
+    "0x015B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（俺には退屈なだけなんだが‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0026",
+   "off": "0x0634",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥ん？　なんだ、あれ。映画の撮影か？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0027",
+   "off": "0x0664",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『気になるな。行ってみよう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0028",
+   "off": "0x0686",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}てくてく‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0029",
+   "off": "0x0696",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『すごい。時代劇の撮影か？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0030",
+   "off": "0x06B8",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「君にすすむ、さらにつくせ、一杯の酒」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0031",
+   "off": "0x06E4",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「西のかた、陽関を出づれば故人なからん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0032",
+   "off": "0x0712",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『迫力あるな‥‥あれがプロの演技か』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0033",
+   "off": "0x073C",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0034",
+   "off": "0x074E",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「どうしたの、レオナ。気分が悪そうだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0035",
+   "off": "0x077E",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥寒気がする」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0036",
+   "off": "0x0796",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうか？　人が多いし、とくに寒くはないけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0037",
+   "off": "0x07CA",
+   "ptr": [
+    "0x0201"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「イヤな感じがするの‥‥あの人」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0038",
+   "off": "0x07F0",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あの人って、監督？　たしかに、ちょっと怖そうではあるけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0039",
+   "off": "0x0832",
+   "ptr": [
+    "0x022B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥離れましょう。早く」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0040",
+   "off": "0x0852",
+   "ptr": [
+    "0x0249"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「そうね。この部屋はあまり空気がよくないわ。移動しましょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV088/0041",
+   "off": "0x0894",
+   "ptr": [
+    "0x0255"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんだ？　面白そうな撮影なのに‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

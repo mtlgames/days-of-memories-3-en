@@ -1,0 +1,582 @@
+{
+ "file": "8/snr/EV004.sbd",
+ "size": 2124,
+ "code_end": "0x01E3",
+ "pool_size": 1641,
+ "entries": [
+  {
+   "id": "8/EV004/0000",
+   "off": "0x01E3",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『今日の体育はバトンリレーだな。誰も俺の前はまかりとおらせねえぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0001",
+   "off": "0x022B",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0002",
+   "off": "0x0239",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドドドドドッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0003",
+   "off": "0x0249",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「もう待つッチ！　ねえ、ミナちゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0004",
+   "off": "0x0275",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「私に近づかないで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0005",
+   "off": "0x0291",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そんなこと言ったってバトン渡さないといけないッチ。待つッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0006",
+   "off": "0x02D7",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「わたしに話しかけないで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0007",
+   "off": "0x02F9",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだありゃ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0008",
+   "off": "0x0311",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ユリがバトン振り回しながらミナを追っかけてやがる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0009",
+   "off": "0x034B",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そっちがその気なら、こっちだって死ぬ気で追いかけるッチよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0010",
+   "off": "0x038D",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「お願い‥‥もうやめて！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0011",
+   "off": "0x03AD",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ったく、これじゃあらちがあかねえな。俺様の登場ってわけだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0012",
+   "off": "0x03EF",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "ユリを止める#ミナを止める",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0013",
+   "off": "0x0409",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ズササササーッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0014",
+   "off": "0x041D",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ユリ！　これ以上はまかりとおさねえ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0015",
+   "off": "0x044B",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「わっ！　{given}、急に出てこないでよ。びっくりしたッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0016",
+   "off": "0x0484",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ミナが怖がってるのがわからねえのかよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0017",
+   "off": "0x04B2",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『見ろ、おまえが止まったらミナも止まったろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0018",
+   "off": "0x04E4",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「本当ッチ。すごく遠くにだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0019",
+   "off": "0x050A",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ミナ、もう怖くないぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0020",
+   "off": "0x0528",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0021",
+   "off": "0x053A",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（震えてるのか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0022",
+   "off": "0x0552",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『バトンはここに置くから取りに来いよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0023",
+   "off": "0x057E",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「う、うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0024",
+   "off": "0x0590",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あ、こっちがさがったらミナが来てくれたッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0025",
+   "off": "0x05C4",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「バトンひろったッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0026",
+   "off": "0x05E0",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（なんか人馴れしてない犬みたいだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0027",
+   "off": "0x060A",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『よし、ミナ。そのままゴールだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0028",
+   "off": "0x0632",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0029",
+   "off": "0x0644",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}タッタッタッタッタ。{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0030",
+   "off": "0x065C",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（なんだ、意外と素直じゃん。きっとユリが迫ってくるのが怖かったんだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0031",
+   "off": "0x06A8",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ズササササーッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0032",
+   "off": "0x06BC",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ミナ！　これ以上はまかりとおさねえ！　ユリが困ってるだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0033",
+   "off": "0x06FE",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「きゃああっ！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0034",
+   "off": "0x0716",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}キュキュキュキューーー！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0035",
+   "off": "0x0732",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「うわ。ミナちゃんったら見事な直角曲がりッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0036",
+   "off": "0x0766",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}「あ～あ、結局、俺までミナを怖がらせたってわけか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0037",
+   "off": "0x079E",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「アタシたち、友達になりたいだけなのにね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0038",
+   "off": "0x07CE",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『失敗したな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0039",
+   "off": "0x07E2",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぐわっ。反省、終わり。今度こそ友好ムードで行くぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV004/0040",
+   "off": "0x081C",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ユリちゃんもバビっとがんばっちゃうぞ☆」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

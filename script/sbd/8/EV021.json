@@ -1,0 +1,372 @@
+{
+ "file": "8/snr/EV021.sbd",
+ "size": 1369,
+ "code_end": "0x016E",
+ "pool_size": 1003,
+ "entries": [
+  {
+   "id": "8/EV021/0000",
+   "off": "0x016E",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:20}{c1B}「ケンカ100段の俺様にケンカを売るたぁ、いい度胸だ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0001",
+   "off": "0x01A9",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:21}{c1B}「オレは天才だぁ！　ショータイムのはじまりだぁ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0002",
+   "off": "0x01E1",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドカッ　バキッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0003",
+   "off": "0x01F3",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うぉっ、ケンカか？　ま、この学校じゃ日常茶飯事だな～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0004",
+   "off": "0x0231",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「みっともない争いはやめるッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0005",
+   "off": "0x0259",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}「ユリ？　あいつ、ほっとけばいいのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0006",
+   "off": "0x0285",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「バビッとやっつけちゃうぞ！　たぁ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0007",
+   "off": "0x02B3",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バッキーーーーン☆{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0008",
+   "off": "0x02C9",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:20}{c1B}「うごああああっ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0009",
+   "off": "0x02E1",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:21}{c1B}「‥‥すごい女だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0010",
+   "off": "0x02F9",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ゲッ、一発でおさめやがった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0011",
+   "off": "0x031D",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ちょっと、さっきからなに見てるのよ、{given}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0012",
+   "off": "0x034C",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 19,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "危ないぞ#頼もしいな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0013",
+   "off": "0x0360",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ケガしたらどーすんだよ。危ないだろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0014",
+   "off": "0x038E",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ん？　心配してくれるの？　うれしいッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0015",
+   "off": "0x03BE",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『アホ！　喜んでる場合か』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0016",
+   "off": "0x03DE",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あたしだって覇天高校の生徒だよ？　これぐらい、平気ッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0017",
+   "off": "0x041E",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}だってそうでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0018",
+   "off": "0x043B",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、おう！　あたりまえだぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0019",
+   "off": "0x0461",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『頼もしいな。俺が誰かにからまれたときも頼むぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0020",
+   "off": "0x0497",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「女の子に頼るなんて、最低ッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0021",
+   "off": "0x04BF",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『女の子？　どこに女の子がいるって？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0022",
+   "off": "0x04EB",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「もー、怒ったッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0023",
+   "off": "0x0507",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドッカーン☆{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0024",
+   "off": "0x0517",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぎゃああああああっ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV021/0025",
+   "off": "0x0533",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「女の子をバカにするからだよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "file": "9/snr/EV015.sbd",
+ "size": 1782,
+ "code_end": "0x0198",
+ "pool_size": 1374,
+ "entries": [
+  {
+   "id": "9/EV015/0000",
+   "off": "0x0198",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お、あったあった。この本、ずっと探してたんだよな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0001",
+   "off": "0x01D2",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ピタッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0002",
+   "off": "0x01DC",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あ‥‥誰かと手が重なっちゃった）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0003",
+   "off": "0x0204",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「あ‥‥すみません‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0004",
+   "off": "0x0222",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『高嶺さん？　どうしてここに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0005",
+   "off": "0x024A",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「覇天高校は小説の蔵書が少ないそうでな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0006",
+   "off": "0x0278",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「打ち合わせの後、我が校の図書室を見て行きたいという希望があったから、許可を出した」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0007",
+   "off": "0x02D2",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『へえ‥‥高嶺さん、読書家なんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0008",
+   "off": "0x02FA",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「そんなことありません‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0009",
+   "off": "0x031C",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 49,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "で、なんの本探してるの？#オススメの本を教えようか",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0010",
+   "off": "0x034E",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『で、なんの本探してるの？　良かったら一緒に探すよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0011",
+   "off": "0x0388",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「‥‥いえ、結構です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0012",
+   "off": "0x03A4",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕だったらいいんだよ。どうせヒマだし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0013",
+   "off": "0x03D2",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「腑抜けたあなたを、あまり見たくないんです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0014",
+   "off": "0x0404",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「失礼します」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0015",
+   "off": "0x0418",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0016",
+   "off": "0x0420",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0017",
+   "off": "0x0432",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「無様だな。言い返すこともできんのか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0018",
+   "off": "0x045E",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はは。まあ、彼女の言う通りですから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0019",
+   "off": "0x048A",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「男なら！　あそこまで言われたら、牙をむけ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0020",
+   "off": "0x04BE",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（いや‥‥女の子を相手に？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0021",
+   "off": "0x04E0",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「誇りを傷つけた相手を許すな、このクズが！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0022",
+   "off": "0x0512",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そっちのセリフの方が傷つくんだけど‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0023",
+   "off": "0x0542",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『オススメの本を教えるよ。この本なんか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0024",
+   "off": "0x0574",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「こ、これですか‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0025",
+   "off": "0x0592",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ピタッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0026",
+   "off": "0x059C",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「あ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0027",
+   "off": "0x05AC",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0028",
+   "off": "0x05BC",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（また手が重なっちゃった‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0029",
+   "off": "0x05E0",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「す、すみません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0030",
+   "off": "0x05F8",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『高嶺さんの手、柔らかいね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0031",
+   "off": "0x061A",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「！　あの、その、失礼します！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0032",
+   "off": "0x0640",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（逃げちゃった‥‥悪いことしたかな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0033",
+   "off": "0x066A",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥なんだ。けっきょく本は見て行かないのか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0034",
+   "off": "0x06A0",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「仕方あるまい。かわりに貴様でも案内するか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV015/0035",
+   "off": "0x06D2",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええっ！？　僕をですか！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

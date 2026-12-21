@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV023.sbd",
+ "size": 186,
+ "code_end": "0x0034",
+ "pool_size": 134,
+ "entries": [
+  {
+   "id": "9/EV023/0000",
+   "off": "0x0034",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『Ａ定食とＢ定食、どっちを選ぶべきか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV023/0001",
+   "off": "0x0064",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いっそのこと、パンにしてしまうべきか！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV023/0002",
+   "off": "0x0096",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『悩み多き年頃だなあ、僕って』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

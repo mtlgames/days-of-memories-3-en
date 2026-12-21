@@ -1,0 +1,414 @@
+{
+ "file": "8/snr/EV149.sbd",
+ "size": 1532,
+ "code_end": "0x0192",
+ "pool_size": 1130,
+ "entries": [
+  {
+   "id": "8/EV149/0000",
+   "off": "0x0192",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おーい、遊びに来たぞー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0001",
+   "off": "0x01B4",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あ、{given}だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0002",
+   "off": "0x01C5",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なにしてたんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0003",
+   "off": "0x01DF",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「シャオロンにメイクのこと聞こうと思って。目元が赤いの可愛いから気になってたんだ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0004",
+   "off": "0x0239",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "そのままがいい#俺にも教えて",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0005",
+   "off": "0x0255",
+   "ptr": [
+    "0x0083"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お前はメイクとかしないほうがいいんじゃねえの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0006",
+   "off": "0x028D",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「う‥‥やっぱり私がメイクするの、変かなあ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0007",
+   "off": "0x02C3",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『変とかじゃなくて、俺はそのままが好きってこと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0008",
+   "off": "0x02F9",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「えっええええええ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0009",
+   "off": "0x0317",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え！？　あの、別に深い意味は‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0010",
+   "off": "0x0341",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あ、そ、そうだよね‥‥うん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0011",
+   "off": "0x0369",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（ないわけでも‥‥ないけど‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0012",
+   "off": "0x038F",
+   "ptr": [
+    "0x00D5"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺にも教えて』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0013",
+   "off": "0x03A5",
+   "ptr": [
+    "0x00E4"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「えっ！？　ええっ！？　{given}、男なのに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0014",
+   "off": "0x03D4",
+   "ptr": [
+    "0x00EA"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いやー。なんか俺もシャオロンの目元、かっこいいと思ってたんだよな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0015",
+   "off": "0x0420",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『男だって飾り立てたいんだよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0016",
+   "off": "0x0446",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥私の兄も、男性ですが身なりにはうるさい方でした」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0017",
+   "off": "0x0482",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0018",
+   "off": "0x0496",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「これ、使いますか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0019",
+   "off": "0x04B2",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0020",
+   "off": "0x04BA",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ほう、これを目元にのせるのか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0021",
+   "off": "0x04E4",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぎゃっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0022",
+   "off": "0x04F6",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 14,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「{given}！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0023",
+   "off": "0x0505",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ってて‥‥指が滑って目に‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0024",
+   "off": "0x052B",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「やっぱり、私のせいでみんな不幸に‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0025",
+   "off": "0x0559",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いやいや、今のは俺が悪いから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0026",
+   "off": "0x057F",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0027",
+   "off": "0x0591",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いやいや。シャオロンのお兄さんの話を聞かせてもらえただけで十分ラッキーだったし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV149/0028",
+   "off": "0x05E9",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さま‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

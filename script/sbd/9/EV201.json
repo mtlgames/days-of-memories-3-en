@@ -1,0 +1,3200 @@
+{
+ "file": "9/snr/EV201.sbd",
+ "size": 13246,
+ "code_end": "0x0815",
+ "pool_size": 11177,
+ "entries": [
+  {
+   "id": "9/EV201/0000",
+   "off": "0x0815",
+   "ptr": [
+    "0x0028"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}タッタッタッ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0001",
+   "off": "0x0829",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥はぁ、どこにいるんだ、ローズ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0002",
+   "off": "0x0853",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あんなことで怒って飛び出すなんて、ローズらしくないな。腹が立つなら怒鳴ればいいのに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0003",
+   "off": "0x08AF",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥いや、あんな不誠実なことをした僕が悪いんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0004",
+   "off": "0x08E7",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ちゃんと謝らないと。ローズにも、アーデルハイドにも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0005",
+   "off": "0x0923",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ひっく‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0006",
+   "off": "0x0931",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『！　‥‥ローズ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0007",
+   "off": "0x0949",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥よく、わたくしの前に顔を出せたわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0008",
+   "off": "0x0979",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ごめん。ローズがそんなに傷つくと思わなくって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0009",
+   "off": "0x09B3",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ただ、アーデルハイドが勝てば、ローズの笑顔が見れるなと思って‥‥いや、言い訳だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0010",
+   "off": "0x0A0D",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『パーティーの余興とはいえ、しらけることした。反省してるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0011",
+   "off": "0x0A4F",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「しらけるですって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0012",
+   "off": "0x0A6B",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしの憤りが、あなたにわかって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0013",
+   "off": "0x0A99",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたみたいな粗末な男に、バーンシュタインは見下されたのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0014",
+   "off": "0x0ADD",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「この屈辱を、しらけるなんて言葉で片付けないで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0015",
+   "off": "0x0B15",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『見下したつもりなんてない！　‥‥でも、間違ったことをしたのはたしかだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0016",
+   "off": "0x0B63",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『とにかく、今の僕には謝るしかないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0017",
+   "off": "0x0B8F",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「本当に最低ですわね！　わたくしだけでなく、お兄様まで愚弄して！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0018",
+   "off": "0x0BD7",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ふたりをバカにするつもりも、傷つけるつもりもなかった。それは本心だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0019",
+   "off": "0x0C29",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ふたりのことは本当に好きだ。大事な友達だと思ってる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0020",
+   "off": "0x0C65",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたに‥‥あなたに友達だなどと思われたって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0021",
+   "off": "0x0C9F",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥そりゃ、ローズは僕みたいな庶民と親しくはなりたくないだろうけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0022",
+   "off": "0x0CEB",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしが憤ってるのは、それだけじゃありませんわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0023",
+   "off": "0x0D25",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0024",
+   "off": "0x0D33",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「どうして、どうしてわたくしが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0025",
+   "off": "0x0D5D",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしが、あなたの言葉などに、心を掻き乱されないといけないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0026",
+   "off": "0x0DA7",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0027",
+   "off": "0x0DB7",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥わたくし、心の奥では喜んでいたわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0028",
+   "off": "0x0DE5",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥あなたに、勝利したら付き合ってくれと言われたとき」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0029",
+   "off": "0x0E23",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えぇ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0030",
+   "off": "0x0E35",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「悔しい‥‥こんな下民に好意を寄せられたって、迷惑なだけなのに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0031",
+   "off": "0x0E7F",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わざと負けたと聞いて‥‥心の中が真っ暗になったわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0032",
+   "off": "0x0EB9",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「裏切られた‥‥絶望と屈辱に包まれて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0033",
+   "off": "0x0EE9",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「どうして？　なぜ、あなたにこんなみじめな思いにされないといけないの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0034",
+   "off": "0x0F39",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0035",
+   "off": "0x0F4D",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『付き合いたいと思ったのも本心だよ！たしかに負けちゃったけど‥‥気持ちはウソじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0036",
+   "off": "0x0FA9",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そんな言葉、今さらどう信じろと？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0037",
+   "off": "0x0FD3",
+   "ptr": [
+    "0x011B"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まさか、ローズが真剣に受け取ってくれるなんて思わなかったから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0038",
+   "off": "0x1019",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わ、わたくしだって本気にしたわけじゃありませんわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0039",
+   "off": "0x1055",
+   "ptr": [
+    "0x0127"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「でも‥‥何なんですの？　この気持ちは‥‥自分でもわからない、抑えられないなんて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0040",
+   "off": "0x10AD",
+   "ptr": [
+    "0x012D"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「感じたことのない感情がわたくしの中で渦巻いている‥‥こわいの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0041",
+   "off": "0x10F5",
+   "ptr": [
+    "0x013C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0042",
+   "off": "0x1109",
+   "ptr": [
+    "0x0142"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥正直、カワイイ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0043",
+   "off": "0x1125",
+   "ptr": [
+    "0x0148"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「は？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0044",
+   "off": "0x1133",
+   "ptr": [
+    "0x014E"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥まさか、自分がローズに意識されてるなんて思わなかったよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0045",
+   "off": "0x1177",
+   "ptr": [
+    "0x0154"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんな、混乱するほどに僕を気にしていたなんて』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0046",
+   "off": "0x11AD",
+   "ptr": [
+    "0x015A"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「違うわ！　わたくしがあなたなんかに心を奪われるわけ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0047",
+   "off": "0x11ED",
+   "ptr": [
+    "0x0160"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それが初恋だよ、ローズ。恥ずかしがることないんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0048",
+   "off": "0x1229",
+   "ptr": [
+    "0x0166"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『安心して僕に身をゆだねて――』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0049",
+   "off": "0x124F",
+   "ptr": [
+    "0x017E"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ボクゥッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0050",
+   "off": "0x125B",
+   "ptr": [
+    "0x0184"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ぐはっ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0051",
+   "off": "0x126B",
+   "ptr": [
+    "0x018A"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「人の話を聞きなさい！　好きじゃないと言ってるでしょう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0052",
+   "off": "0x12AB",
+   "ptr": [
+    "0x0190"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんな意地にならなくても‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0053",
+   "off": "0x12D1",
+   "ptr": [
+    "0x0196"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥たしかに、あなたの存在がわたくしの中で大きくなっているのは事実だわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0054",
+   "off": "0x1321",
+   "ptr": [
+    "0x019C"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「こんなにも無遠慮に話しかけてくる人間、これまで存在すらしなかった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0055",
+   "off": "0x136B",
+   "ptr": [
+    "0x01A2"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ずうずうしさに心が驚いているだけよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0056",
+   "off": "0x1399",
+   "ptr": [
+    "0x01A8"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ずうずうしいって‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0057",
+   "off": "0x13B7",
+   "ptr": [
+    "0x01AE"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『たしかにローズにとって馴れ馴れしい男だろう、僕は』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0058",
+   "off": "0x13F1",
+   "ptr": [
+    "0x01B4"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『好きだからこそ、怒鳴られても蔑まれても、いっしょにいるわけだし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0059",
+   "off": "0x1439",
+   "ptr": [
+    "0x01BA"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「やめて、そんな言い方！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0060",
+   "off": "0x1459",
+   "ptr": [
+    "0x01C0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズ‥‥素直になってくれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0061",
+   "off": "0x147F",
+   "ptr": [
+    "0x01C6"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕は、ローズにはいつも本音しか伝えてないつもりだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0062",
+   "off": "0x14B9",
+   "ptr": [
+    "0x01CC"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥ダメですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0063",
+   "off": "0x14D1",
+   "ptr": [
+    "0x01D2"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたのことは気になる存在ではあっても、お付き合いできるような存在じゃありません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0064",
+   "off": "0x152B",
+   "ptr": [
+    "0x01D8"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕が一般庶民だから？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0065",
+   "off": "0x1549",
+   "ptr": [
+    "0x01DE"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「それもあります」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0066",
+   "off": "0x1561",
+   "ptr": [
+    "0x01E4"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「でも、何よりも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0067",
+   "off": "0x157D",
+   "ptr": [
+    "0x01EA"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたはお兄様との試合に負けたのよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0068",
+   "off": "0x15AB",
+   "ptr": [
+    "0x01F0"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「お付き合いは勝利することが条件だったのじゃなくって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0069",
+   "off": "0x15E9",
+   "ptr": [
+    "0x01F6"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ぐっ‥‥たしかに、そうだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0070",
+   "off": "0x160B",
+   "ptr": [
+    "0x01FC"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そんな試合で、わざと負けるような方と、どうやって付き合えというの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0071",
+   "off": "0x1655",
+   "ptr": [
+    "0x0202"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたがわたくしを好きだなんて、所詮その程度なのでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0072",
+   "off": "0x1699",
+   "ptr": [
+    "0x0208"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ち、違う！　言い訳にしか聞こえないかもしれないけど、好きな気持ちは本当だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0073",
+   "off": "0x16ED",
+   "ptr": [
+    "0x020E"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥本気で好きだって気づいたのは、たった今なんだけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0074",
+   "off": "0x172B",
+   "ptr": [
+    "0x0214"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ふざけてるの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0075",
+   "off": "0x1745",
+   "ptr": [
+    "0x021A"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、ふざけてるわけでも、いきおいだけで言ったわけでもない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0076",
+   "off": "0x1789",
+   "ptr": [
+    "0x0220"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『自分でも突然すぎるとは思うけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0077",
+   "off": "0x17B1",
+   "ptr": [
+    "0x0226"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そんな適当な発言ができる方と、付き合えるわけないでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0078",
+   "off": "0x17F5",
+   "ptr": [
+    "0x022C"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥わかった。ローズが信じてくれないのも、当然だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0079",
+   "off": "0x182F",
+   "ptr": [
+    "0x0232"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕は、もう一度アーデルハイドに試合を申し込む』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0080",
+   "off": "0x1865",
+   "ptr": [
+    "0x0238"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「なんですって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0081",
+   "off": "0x187D",
+   "ptr": [
+    "0x023E"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今度は真剣勝負だ。ぜったいに負けたりしない。必ず勝つ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0082",
+   "off": "0x18BB",
+   "ptr": [
+    "0x0244"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥さっきの条件まだ有効だよな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0083",
+   "off": "0x18E5",
+   "ptr": [
+    "0x024A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥あなた、ずうずうしいにも程がありますわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0084",
+   "off": "0x191B",
+   "ptr": [
+    "0x0250"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ごもっともです』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0085",
+   "off": "0x1933",
+   "ptr": [
+    "0x0256"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お願いします！　もう一度、戦わせてください！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0086",
+   "off": "0x1969",
+   "ptr": [
+    "0x025C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「いくら頭を下げても、許しませんわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0087",
+   "off": "0x1993",
+   "ptr": [
+    "0x0262"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お願いです、どうか！　もう一度、もう一度チャンスを！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0088",
+   "off": "0x19D1",
+   "ptr": [
+    "0x0268"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥仕方ないですわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0089",
+   "off": "0x19EF",
+   "ptr": [
+    "0x026E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『！　意外とあっさり‥‥優しいな、ローズ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0090",
+   "off": "0x1A1F",
+   "ptr": [
+    "0x0274"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「か、勘違いしないでいただけます？　あなたにしつこくされるのが疎ましいだけですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0091",
+   "off": "0x1A79",
+   "ptr": [
+    "0x027A"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ありがとう、ローズ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0092",
+   "off": "0x1A95",
+   "ptr": [
+    "0x0280"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「でも‥‥お兄様が、もう一度戦ってくださるかどうか、わかりませんわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0093",
+   "off": "0x1AE1",
+   "ptr": [
+    "0x0286"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥誠心誠意謝って、お願いするよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0094",
+   "off": "0x1B0B",
+   "ptr": [
+    "0x028C"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そもそも‥‥もし、万が一にもありえないことですけど、もしも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0095",
+   "off": "0x1B53",
+   "ptr": [
+    "0x0292"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0096",
+   "off": "0x1B61",
+   "ptr": [
+    "0x0298"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥もし、本当にお兄様に勝って‥‥わた、わたくしと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0097",
+   "off": "0x1BA1",
+   "ptr": [
+    "0x029E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズと付き合えたら？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0098",
+   "off": "0x1BC1",
+   "ptr": [
+    "0x02A4"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥そしたらどうするつもりなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0099",
+   "off": "0x1BEB",
+   "ptr": [
+    "0x02AA"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしのような高貴な人間と付き合うなんて、無謀にも程がありますわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0100",
+   "off": "0x1C37",
+   "ptr": [
+    "0x02B0"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「バーンシュタイン家は、全力であなたを排除しようとするわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0101",
+   "off": "0x1C79",
+   "ptr": [
+    "0x02B6"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そ、そんなに？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0102",
+   "off": "0x1C91",
+   "ptr": [
+    "0x02BC"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「それがこわいのなら、わたくしに近づくべきじゃありませんわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0103",
+   "off": "0x1CD3",
+   "ptr": [
+    "0x02C2"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥でも、僕は――』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0104",
+   "off": "0x1CEF",
+   "ptr": [
+    "0x02C8"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "貴族になる#家族と戦う",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0105",
+   "off": "0x1D05",
+   "ptr": [
+    "0x02E1"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうなったら僕も、バーンシュタイン家の者になる！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0106",
+   "off": "0x1D3F",
+   "ptr": [
+    "0x0302"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「は？　どういう意味ですの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0107",
+   "off": "0x1D63",
+   "ptr": [
+    "0x0308"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だからその‥婿養子というか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0108",
+   "off": "0x1D8B",
+   "ptr": [
+    "0x030E"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥呆れましたわ。あなた、バーンシュタインの財産が目当てでしたの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0109",
+   "off": "0x1DD5",
+   "ptr": [
+    "0x0314"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『違うよ！！　ただ僕は身分なんていくら変わってもかまわないって――』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0110",
+   "off": "0x1E1F",
+   "ptr": [
+    "0x032C"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}バシッ　バチンッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0111",
+   "off": "0x1E35",
+   "ptr": [
+    "0x0332"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『う‥‥何も、往復ビンタしなくても』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0112",
+   "off": "0x1E5F",
+   "ptr": [
+    "0x0341"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「失望したわ。まったく、こんな卑しい男に心惑わされていたなんて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0113",
+   "off": "0x1EA9",
+   "ptr": [
+    "0x0347"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『誤解だ、僕はバーンシュタインなんかどうでもいい。ローズが好きなだけだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0114",
+   "off": "0x1EF7",
+   "ptr": [
+    "0x034D"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『高飛車でワガママで生意気で美人なローズが好きなんだよ。他は何もいらない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0115",
+   "off": "0x1F47",
+   "ptr": [
+    "0x0362"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥なんだか気にくわない言葉ですけど、本心ですの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0116",
+   "off": "0x1F83",
+   "ptr": [
+    "0x0368"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もちろん！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0117",
+   "off": "0x1F97",
+   "ptr": [
+    "0x0377"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「だったら、行動で示しなさい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0118",
+   "off": "0x1FBD",
+   "ptr": [
+    "0x037D"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『も、もちろん。僕の勝利の瞬間、ちゃんと見届けてくれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0119",
+   "off": "0x1FFB",
+   "ptr": [
+    "0x038C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥まったく、本当にどうしようもない人ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0120",
+   "off": "0x202D",
+   "ptr": [
+    "0x03A8"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ならば、君の親族と戦うまでだよ。駆け落ちって手もあるし、大丈夫』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0121",
+   "off": "0x2075",
+   "ptr": [
+    "0x03C9"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「バーンシュタイン家と戦う？　そんなことができるとお思い？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0122",
+   "off": "0x20B7",
+   "ptr": [
+    "0x03CF"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕が無力だとしても、戦う。愛はそんな抑圧には屈しないからね！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0123",
+   "off": "0x20FD",
+   "ptr": [
+    "0x03D5"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ふたりが愛し合ってたら無敵なんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0124",
+   "off": "0x2129",
+   "ptr": [
+    "0x03E4"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「よ、よくもそんな恥ずかしいことが言えるわね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0125",
+   "off": "0x215F",
+   "ptr": [
+    "0x03EA"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『恥ずかしくないよ。恥ずかしいのは、自分の愛を信じないヤツだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0126",
+   "off": "0x21A3",
+   "ptr": [
+    "0x03F9"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥あなたの言葉を聞いていると、怒るのもバカらしくなってきますわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0127",
+   "off": "0x21ED",
+   "ptr": [
+    "0x03FF"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『正論だからね。正論ってのはだいたい、恥ずかしいものなんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0128",
+   "off": "0x2231",
+   "ptr": [
+    "0x0405"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥今度こそ、本当にお兄様に勝つつもりですの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0129",
+   "off": "0x2269",
+   "ptr": [
+    "0x040B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もちろん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0130",
+   "off": "0x227B",
+   "ptr": [
+    "0x0411"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「それなら‥‥今度は‥‥‥‥しますわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0131",
+   "off": "0x22A7",
+   "ptr": [
+    "0x0417"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0132",
+   "off": "0x22B5",
+   "ptr": [
+    "0x041D"
+   ],
+   "raw_len": 20,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「{surname}の応援‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0133",
+   "off": "0x22CA",
+   "ptr": [
+    "0x0423"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほ、本当？　すごく‥‥嬉しいよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0134",
+   "off": "0x22F4",
+   "ptr": [
+    "0x0432"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしが応援するんですから、負けたら死をもって償いなさいよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0135",
+   "off": "0x233C",
+   "ptr": [
+    "0x0438"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『は、はい‥‥！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0136",
+   "off": "0x2354",
+   "ptr": [
+    "0x0450"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥アーデルハイド』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0137",
+   "off": "0x2370",
+   "ptr": [
+    "0x045F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「‥‥私と、もう一度勝負したいと？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0138",
+   "off": "0x239A",
+   "ptr": [
+    "0x0465"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ、頼む。この通りだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0139",
+   "off": "0x23BA",
+   "ptr": [
+    "0x046B"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}がばっ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0140",
+   "off": "0x23C4",
+   "ptr": [
+    "0x0471"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そんな風に頭を下げるのはやめてくれ。私は君に怒っているのではない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0141",
+   "off": "0x240E",
+   "ptr": [
+    "0x0477"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0142",
+   "off": "0x241C",
+   "ptr": [
+    "0x0486"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「‥‥私たち兄妹の挙動が、周囲の抑圧となることは度々あった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0143",
+   "off": "0x245E",
+   "ptr": [
+    "0x048C"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「友人である君に遠慮させた私たちが悪かったのだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0144",
+   "off": "0x2494",
+   "ptr": [
+    "0x0492"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0145",
+   "off": "0x24A8",
+   "ptr": [
+    "0x0498"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そもそも、兄である私が妹のワガママを止められなかった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0146",
+   "off": "0x24E6",
+   "ptr": [
+    "0x049E"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「茶番につき合わせて申し訳ない、{surname}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0147",
+   "off": "0x250F",
+   "ptr": [
+    "0x04BC"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「お兄様、そんな風に思ってらっしゃったの‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0148",
+   "off": "0x2545",
+   "ptr": [
+    "0x04C2"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あの試合を茶番にしたのは、他でもない僕だ。ふたりのせいじゃないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0149",
+   "off": "0x258F",
+   "ptr": [
+    "0x04C8"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「その試合を、もう一度？　ギャラリーもいないのに、必要ないんじゃないか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0150",
+   "off": "0x25DD",
+   "ptr": [
+    "0x04CE"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ギャラリーはいらない。この勝負は、僕の戦いなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0151",
+   "off": "0x2617",
+   "ptr": [
+    "0x04D4"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕の愛と、アーデルハイドとの友情のために、戦ってくれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0152",
+   "off": "0x2655",
+   "ptr": [
+    "0x04E3"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「フッ‥‥妹が好きなら、勝手に付き合えばいいものを。君も変わっているな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0153",
+   "off": "0x26A3",
+   "ptr": [
+    "0x04E9"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おまえたち兄妹も、そうとう変わってるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0154",
+   "off": "0x26D3",
+   "ptr": [
+    "0x04EF"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「‥‥フン、君が真剣に私に挑んでくるなら、私は受けて立つ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0155",
+   "off": "0x2713",
+   "ptr": [
+    "0x04F5"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、ありがとう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0156",
+   "off": "0x272D",
+   "ptr": [
+    "0x04FB"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「お兄様‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0157",
+   "off": "0x2741",
+   "ptr": [
+    "0x050A"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「どうした、ローズ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0158",
+   "off": "0x275B",
+   "ptr": [
+    "0x0510"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥ごめんなさい、いままでローズはワガママばかり言って、お兄様を困らせてきました」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0159",
+   "off": "0x27B5",
+   "ptr": [
+    "0x0516"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ずっと無視してきました。お兄様の感情を‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0160",
+   "off": "0x27E9",
+   "ptr": [
+    "0x0525"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「‥‥ローズの口から、そんな殊勝な言葉が出てくるとは思わなかったな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0161",
+   "off": "0x2833",
+   "ptr": [
+    "0x0534"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わ、わたくしだって反省ぐらい、しますわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0162",
+   "off": "0x2865",
+   "ptr": [
+    "0x053A"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「その心境の変化も、{surname}のおかげか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0163",
+   "off": "0x2890",
+   "ptr": [
+    "0x0540"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「違います！　どうしてわたくしが{surname}に‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0164",
+   "off": "0x28BF",
+   "ptr": [
+    "0x054F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「決着は、この場でつけていいのか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0165",
+   "off": "0x28E9",
+   "ptr": [
+    "0x0555"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0166",
+   "off": "0x28F7",
+   "ptr": [
+    "0x055B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「手加減はしないぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0167",
+   "off": "0x2911",
+   "ptr": [
+    "0x0561"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もちろん。負けても恨まないでくれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0168",
+   "off": "0x293D",
+   "ptr": [
+    "0x0567"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「ならば‥‥試合再開だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0169",
+   "off": "0x295B",
+   "ptr": [
+    "0x0588"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}カチンッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0170",
+   "off": "0x2969",
+   "ptr": [
+    "0x058E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥くっ、さっきより剣が重いな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0171",
+   "off": "0x2991",
+   "ptr": [
+    "0x059D"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「余興ではないからな。こちらをうかがっている暇はないぞ、{surname}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0172",
+   "off": "0x29D2",
+   "ptr": [
+    "0x05A3"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はじめっから飛ばすってことか。その方が面白い！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0173",
+   "off": "0x2A0A",
+   "ptr": [
+    "0x05BB"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}カン、シュッ、カキンッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0174",
+   "off": "0x2A24",
+   "ptr": [
+    "0x05C1"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「{surname}‥‥どこで剣術を習った？　この腕は伊達ではないぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0175",
+   "off": "0x2A5F",
+   "ptr": [
+    "0x05C7"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ちょっとワケありでやめててね‥‥こんなに真剣になるのは久しぶりだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0176",
+   "off": "0x2AA9",
+   "ptr": [
+    "0x05CD"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「それも愛の力というわけか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0177",
+   "off": "0x2ACD",
+   "ptr": [
+    "0x05D3"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんなにカッコイイものではないけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0178",
+   "off": "0x2AFD",
+   "ptr": [
+    "0x05D9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「しかし、気持ちだけでは私に勝てないぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0179",
+   "off": "0x2B2B",
+   "ptr": [
+    "0x05F1"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}キン、キンッ、キンッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0180",
+   "off": "0x2B43",
+   "ptr": [
+    "0x05F7"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『くっ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0181",
+   "off": "0x2B55",
+   "ptr": [
+    "0x0606"
+   ],
+   "raw_len": 12,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「{surname}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0182",
+   "off": "0x2B62",
+   "ptr": [
+    "0x060C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0183",
+   "off": "0x2B76",
+   "ptr": [
+    "0x061B"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「{surname}‥‥ま、負けたら承知しませんわよ！　死ぬ気で勝ちなさい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0184",
+   "off": "0x2BB9",
+   "ptr": [
+    "0x0621"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズ‥‥もう少しマシな応援はないのかよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0185",
+   "off": "0x2BEB",
+   "ptr": [
+    "0x0630"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「不器用な妹だな。私と同じように‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0186",
+   "off": "0x2C17",
+   "ptr": [
+    "0x0636"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アーデルハイド‥‥笑ってる余裕はないぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0187",
+   "off": "0x2C49",
+   "ptr": [
+    "0x0645"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0188",
+   "off": "0x2C55",
+   "ptr": [
+    "0x065D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}カキーーーッッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0189",
+   "off": "0x2C67",
+   "ptr": [
+    "0x0663"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「クッ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0190",
+   "off": "0x2C75",
+   "ptr": [
+    "0x0672"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}カランッ‥‥カラン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0191",
+   "off": "0x2C8B",
+   "ptr": [
+    "0x0678"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥はぁ、はぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0192",
+   "off": "0x2CA3",
+   "ptr": [
+    "0x0690"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ヤッタ！　お兄様に勝ちましたわ、{surname}！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0193",
+   "off": "0x2CD2",
+   "ptr": [
+    "0x0696"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥はぁ、勝った、のか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0194",
+   "off": "0x2CF2",
+   "ptr": [
+    "0x069C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ありがとう、ローズ。ローズが応援してくれたおかげだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0195",
+   "off": "0x2D30",
+   "ptr": [
+    "0x06AB"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「べ、別にあなたのために言ったんじゃありませんわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0196",
+   "off": "0x2D6A",
+   "ptr": [
+    "0x06B1"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まったく、天邪鬼だなぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0197",
+   "off": "0x2D8A",
+   "ptr": [
+    "0x06CF"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「おめでとう、{surname}。見事だったよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0198",
+   "off": "0x2DAF",
+   "ptr": [
+    "0x06D5"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アーデルハイド‥‥まさか、わざと負けたんじゃないよね？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0199",
+   "off": "0x2DEF",
+   "ptr": [
+    "0x06DB"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「まさか。たしかに君と妹の交際は祝福するが、私はそこまで優しくはない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0200",
+   "off": "0x2E3B",
+   "ptr": [
+    "0x06E1"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「君の実力だ。素直に喜べばいい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0201",
+   "off": "0x2E61",
+   "ptr": [
+    "0x06E7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ああ、ありがとう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0202",
+   "off": "0x2E7F",
+   "ptr": [
+    "0x06ED"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『これでローズと付き合えるんだね？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0203",
+   "off": "0x2EA9",
+   "ptr": [
+    "0x06F3"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「や‥‥約束は約束ですわ！　仕方ありませんもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0204",
+   "off": "0x2EDF",
+   "ptr": [
+    "0x0702"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「まったく、素直じゃない妹で申し訳ない。{surname}はこれから苦労するね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0205",
+   "off": "0x2F24",
+   "ptr": [
+    "0x0708"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「お兄様！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0206",
+   "off": "0x2F36",
+   "ptr": [
+    "0x070E"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「{surname}は、ローズのこの性格とどう付き合っていくつもりなんだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0207",
+   "off": "0x2F77",
+   "ptr": [
+    "0x0714"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　えーっと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0208",
+   "off": "0x2F93",
+   "ptr": [
+    "0x071A"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ワガママをなおす#なにもしない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0209",
+   "off": "0x2FB1",
+   "ptr": [
+    "0x0733"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もちろん、僕が真人間になおすよ。せめて常識ぐらいは持てる程度に』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0210",
+   "off": "0x2FF9",
+   "ptr": [
+    "0x074B"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「まぁ！　ありのままのわたくしを好きなんじゃないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0211",
+   "off": "0x3035",
+   "ptr": [
+    "0x0751"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズはさすがに度が過ぎるだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0212",
+   "off": "0x305F",
+   "ptr": [
+    "0x0757"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたなんかになおされたくなくってよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0213",
+   "off": "0x308F",
+   "ptr": [
+    "0x0766"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「落ち着け、ローズ。そんな話はあとでふたりですればいいだろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0214",
+   "off": "0x30D3",
+   "ptr": [
+    "0x076C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「もうイヤですわ！　やっぱり下民と交際なんて無理です！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0215",
+   "off": "0x3111",
+   "ptr": [
+    "0x0772"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ヒドイ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0216",
+   "off": "0x3125",
+   "ptr": [
+    "0x0781"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「だから苦労すると言っただろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0217",
+   "off": "0x314B",
+   "ptr": [
+    "0x079D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『別に、今までどおりだよ。僕は今のローズが好きなんだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0218",
+   "off": "0x318B",
+   "ptr": [
+    "0x07B5"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「と‥‥当然ですわ！　わたくしはすでに完成された人間ですもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0219",
+   "off": "0x31CF",
+   "ptr": [
+    "0x07BB"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「‥‥君までローズを甘やかせるつもりか。あまり感心はしないな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0220",
+   "off": "0x3213",
+   "ptr": [
+    "0x07C1"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今のローズが好きと言っても、僕はローズの言いなりになるわけじゃないし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0221",
+   "off": "0x3261",
+   "ptr": [
+    "0x07C7"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ふつうの恋人同士のように付き合えると思ってるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0222",
+   "off": "0x3299",
+   "ptr": [
+    "0x07D6"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「まぁ、わたくしにさからう気！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0223",
+   "off": "0x32C1",
+   "ptr": [
+    "0x07E5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「ローズ、恋人と召使は違うぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0224",
+   "off": "0x32E5",
+   "ptr": [
+    "0x07EB"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしを愛してるなら、わたくしの命令には従うべきですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0225",
+   "off": "0x3329",
+   "ptr": [
+    "0x07F1"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『これは‥‥対等に付き合うのは無理そうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0226",
+   "off": "0x335B",
+   "ptr": [
+    "0x07F7"
+   ],
+   "raw_len": 76,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「私と勝負をしてまで付き合うんだ。中途半端に逃げ出すのは許さないぞ、{surname}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV201/0227",
+   "off": "0x33A8",
+   "ptr": [
+    "0x07FD"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『は、はい‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

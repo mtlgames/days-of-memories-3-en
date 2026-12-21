@@ -1,0 +1,442 @@
+{
+ "file": "7/snr/EV029.sbd",
+ "size": 1749,
+ "code_end": "0x0165",
+ "pool_size": 1392,
+ "entries": [
+  {
+   "id": "7/EV029/0000",
+   "off": "0x0165",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「ヤダ！　こんな服なら着ない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0001",
+   "off": "0x018B",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『この声は‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0002",
+   "off": "0x01A1",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「もっとかわいい服じゃなきゃ、クーラ、モデルにならない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0003",
+   "off": "0x01E1",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0004",
+   "off": "0x01E9",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥あいかわらずだな、クーラ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0005",
+   "off": "0x020F",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あれ、{given}。クーラの撮影を見に来たの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0006",
+   "off": "0x023C",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥いや、偶然通りかかっただけ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0007",
+   "off": "0x0264",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「でも残念。今日の撮影は中止だよ。あんなダサい服、クーラ着れないもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0008",
+   "off": "0x02B0",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『人の話をちゃんと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0009",
+   "off": "0x02CE",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まぁいい。プロとして、今の態度はないんじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0010",
+   "off": "0x0308",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「プロだから、あの服はダメって言ってるの。撮る価値ないもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0011",
+   "off": "0x034A",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}はモデルじゃないから、わかんないよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0012",
+   "off": "0x0377",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『子どものワガママにしか聞こえないな。俺にも、スタッフたちにも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0013",
+   "off": "0x03BD",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ウソ！　みんな、クーラのこと子ども扱いなんてしてないよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0014",
+   "off": "0x03FF",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そう思ってるのは自分だけだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0015",
+   "off": "0x0423",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥{given}、イジワル。クーラのことキライなんでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0016",
+   "off": "0x045C",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 11,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "すき#キライ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0017",
+   "off": "0x0468",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、すきだけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0018",
+   "off": "0x0486",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「え‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0019",
+   "off": "0x0498",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ガキが無邪気にさわいでいるのを、遠くからながめるのは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0020",
+   "off": "0x04D6",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ヒドイ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0021",
+   "off": "0x04E8",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ガキ扱いされたくなかったら、任された仕事はまっとうしろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0022",
+   "off": "0x0528",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥{given}にいわれたくないもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0023",
+   "off": "0x054B",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『勝手に仕事を放棄するようなやつは嫌いだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0024",
+   "off": "0x057B",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥でも、あの服が」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0025",
+   "off": "0x0597",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『きれいな服じゃないときれいになれないなら、その程度のモデルってことだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0026",
+   "off": "0x05E7",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どんな服でも着こなすのがプロじゃないのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0027",
+   "off": "0x061B",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「う‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0028",
+   "off": "0x062B",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『クーラにそれは無理か』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0029",
+   "off": "0x0649",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「クーラだってできるもん！　わかった。そこでちゃんと見てて！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV029/0030",
+   "off": "0x068D",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥やれやれ。ちゃんと話せば聞くあたり、きちんとしてるんだがな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

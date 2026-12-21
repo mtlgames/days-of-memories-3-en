@@ -1,0 +1,568 @@
+{
+ "file": "7/snr/EV022.sbd",
+ "size": 2301,
+ "code_end": "0x0228",
+ "pool_size": 1749,
+ "entries": [
+  {
+   "id": "7/EV022/0000",
+   "off": "0x0228",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ハラ減ったな‥‥なんか食うか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0001",
+   "off": "0x024E",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「ねえねえアテナ！　ボクのショーに出る気になった？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0002",
+   "off": "0x0288",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「えーと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0003",
+   "off": "0x029C",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（あれ、アッシュと麻宮？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0004",
+   "off": "0x02BC",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「とりあえずデザインを見てヨ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0005",
+   "off": "0x02E2",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「清純派アイドル・麻宮アテナの大いなる脱皮のキッカケになると思うんだけどナ♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0006",
+   "off": "0x0336",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ペラッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0007",
+   "off": "0x0340",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「え！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0008",
+   "off": "0x034C",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}これはさすがに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0009",
+   "off": "0x0366",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「アテナは絶対これを着るべきだと思うけどネ♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0010",
+   "off": "0x039A",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「あ、{given}！　ちょうど良かった！　キミからもアテナを説得してヨ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0011",
+   "off": "0x03DF",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（面倒なことになったな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0012",
+   "off": "0x03FD",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「これがボクのスケッチなんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0013",
+   "off": "0x0429",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ペラッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0014",
+   "off": "0x0433",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『う、これはまた‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0015",
+   "off": "0x044F",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ぎりぎりの露出だな‥‥いや、ぎりぎりアウトじゃないか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0016",
+   "off": "0x048F",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「せっかくだけど‥‥これは、ファンの人たちが求めてる私じゃないと思うから。ゴメンネ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0017",
+   "off": "0x04E9",
+   "ptr": [
+    "0x00F4"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「なに言ってるんだヨ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0018",
+   "off": "0x0507",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ブリっ子よばわりするヤツラにも、麻宮アテナの激しさを見せつけるチャンスじゃないの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0019",
+   "off": "0x0565",
+   "ptr": [
+    "0x0112"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0020",
+   "off": "0x0575",
+   "ptr": [
+    "0x0118"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「ねえ{given}。{given}もそう思うだろ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0021",
+   "off": "0x0597",
+   "ptr": [
+    "0x011E"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんてところで話振るんだ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0022",
+   "off": "0x05BD",
+   "ptr": [
+    "0x0124"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ええと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0023",
+   "off": "0x05D1",
+   "ptr": [
+    "0x012A"
+   ],
+   "raw_len": 43,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "麻宮はブリっ子じゃない#ブリっ子でもいいだろ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0024",
+   "off": "0x05FD",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別に麻宮はブリっ子ってわけじゃないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0025",
+   "off": "0x062D",
+   "ptr": [
+    "0x015B"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0026",
+   "off": "0x0639",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「モ、モチロン、ボクだってそんなコト思ってないヨ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0027",
+   "off": "0x0673",
+   "ptr": [
+    "0x0179"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「だからこそ、外野を黙らせるためにこの衣装を来てイメージを‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0028",
+   "off": "0x06B9",
+   "ptr": [
+    "0x017F"
+   ],
+   "raw_len": 107,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『だから、そんなの必要ないって。言いたい奴らには言わせておけばいい。麻宮は麻宮のイメージを貫くべきだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0029",
+   "off": "0x0725",
+   "ptr": [
+    "0x0197"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ありがとう、{given}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0030",
+   "off": "0x0740",
+   "ptr": [
+    "0x01AF"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ボクはあきらめないよ‥‥いつかショーに出てもらうから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0031",
+   "off": "0x0780",
+   "ptr": [
+    "0x01BE"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「アテナはモチロン、{given}にもネ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0032",
+   "off": "0x07A5",
+   "ptr": [
+    "0x01C4"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「俺のことはあきらめてくれ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0033",
+   "off": "0x07C7",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別にブリっ子でもいいだろ。誰に迷惑かけてるわけでもないんだし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0034",
+   "off": "0x080D",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「それはそうだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0035",
+   "off": "0x082B",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「やっぱり私って、ブリっ子に見える？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0036",
+   "off": "0x0857",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？　いや、そういうわけじゃ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0037",
+   "off": "0x0881",
+   "ptr": [
+    "0x0213"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「いいのいいの。かばってくれてアリガト！　じゃ、私行くね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0038",
+   "off": "0x08C1",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「え、チョット待ってよ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV022/0039",
+   "off": "0x08E3",
+   "ptr": [
+    "0x0225"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥失言だったか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

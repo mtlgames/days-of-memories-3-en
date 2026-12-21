@@ -1,0 +1,400 @@
+{
+ "file": "9/snr/EV036.sbd",
+ "size": 1817,
+ "code_end": "0x0153",
+ "pool_size": 1478,
+ "entries": [
+  {
+   "id": "9/EV036/0000",
+   "off": "0x0153",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「またあなた？　よく会うわね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0001",
+   "off": "0x017B",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルルじゃないか。どうしたの、こんなところで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0002",
+   "off": "0x01B3",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「うん‥‥ウェンカムイの邪気を感じたんだけど、逃げられたようね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0003",
+   "off": "0x01F9",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『邪気ねえ‥‥なんなの、それ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0004",
+   "off": "0x021F",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「人間の内に秘められた、悪の心が脈打つ波動のことですよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0005",
+   "off": "0x025D",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「くわしいのね、あなた」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0006",
+   "off": "0x027B",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「私も武術家のはしくれです。幼い頃から、邪気を感知する力を鍛えられてきました」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0007",
+   "off": "0x02CF",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「私の家系もよ。こういったことに関しては専門家みたいなものね、私たち」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0008",
+   "off": "0x031B",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 47,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ナコルルの出身について聞く#響の出身について聞く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0009",
+   "off": "0x034B",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルルの家って、やっぱり特別な家系なの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0010",
+   "off": "0x037F",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「まあ、そうね。自然と会話し、共存をはかる巫女の家系だったわ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0011",
+   "off": "0x03C7",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「ウェンカムイ‥‥悪霊は、人に災いをなすもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0012",
+   "off": "0x03FB",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「私はそれを退治しに来たってわけ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0013",
+   "off": "0x0423",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なるほど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0014",
+   "off": "0x0435",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（なるほどとは言ってみたものの、そんなことが現実にあるっていうのか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0015",
+   "off": "0x0481",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（なんか、だまされてる気がするなあ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0016",
+   "off": "0x04AB",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「心配ないわよ。私が来たからには、ここに住む人たちに指一本触れさせはしない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0017",
+   "off": "0x04FD",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「だから、狼に乗ってるからって、警察に通報しちゃダメよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0018",
+   "off": "0x053D",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（やっぱりだまされてるような‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0019",
+   "off": "0x0565",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『高嶺さん、武術家の家の出身だったんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0020",
+   "off": "0x0593",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「いえ。私は刀鍛冶の生まれです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0021",
+   "off": "0x05B9",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「父の仕事を見ているうち、剣の道を修めたいと思うようになりました」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0022",
+   "off": "0x0601",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『へえ、刀鍛冶で生計を立てる人っていまだにいるんだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0023",
+   "off": "0x0641",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「あの、その刀鍛冶の名前って、もしかして‥‥高嶺源蔵？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0024",
+   "off": "0x067F",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「ええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0025",
+   "off": "0x068D",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「意外だわ。あのヘンクツな刀鍛冶にこんな美しい娘がいたとはね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0026",
+   "off": "0x06D1",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「美しいだなんて、そんな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV036/0027",
+   "off": "0x06F1",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ヘンクツなのは肯定するんだ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

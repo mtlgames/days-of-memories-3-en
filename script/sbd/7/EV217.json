@@ -1,0 +1,372 @@
+{
+ "file": "7/snr/EV217.sbd",
+ "size": 1485,
+ "code_end": "0x012F",
+ "pool_size": 1182,
+ "entries": [
+  {
+   "id": "7/EV217/0000",
+   "off": "0x012F",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ノドがかわいたな。自販機がそこにあったはず‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0001",
+   "off": "0x0167",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「おにーさん、ノドがかわいたなら、カキ氷はどう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0002",
+   "off": "0x019F",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥宿の人間がカキ氷を食べ歩いていいのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0003",
+   "off": "0x01D1",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「今は休憩中だもーん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0004",
+   "off": "0x01ED",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『しかし、ちょっと時期が違うんじゃないか。寒いだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0005",
+   "off": "0x0227",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「そんなことないよ。青い髪の女の子にあげたら、喜んで食べてたよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0006",
+   "off": "0x026D",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『クーラはお子様だからな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0007",
+   "off": "0x028D",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「おにーさんは、食べるの？　食べないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0008",
+   "off": "0x02BD",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 15,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "食べる#食べない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0009",
+   "off": "0x02CD",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥せっかくだ。タダならもらおう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0010",
+   "off": "0x02F7",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「あはは！　毎度あり～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0011",
+   "off": "0x0315",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥うん、これはこれで、やっぱりおいしいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0012",
+   "off": "0x0349",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「わたしが作ったんだから、おいしいに決まってるよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0013",
+   "off": "0x0381",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『カキ氷なんて、誰が作ってもいっしょだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0014",
+   "off": "0x03B1",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「ぶー、違いのわからない男だなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0015",
+   "off": "0x03D9",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はぁ‥‥ナコルルさんなら、おいしい料理でも作ってくれるだろうに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0016",
+   "off": "0x0421",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「食べながら文句いうなーー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0017",
+   "off": "0x0445",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『カキ氷は甘くてよけいにノドがかわきそうだ。いらん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0018",
+   "off": "0x047F",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「ヒドイ！　おいしいのにー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0019",
+   "off": "0x04A1",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まともに料理もできないんだろ。もっとお姉さんを見習った方がいいぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0020",
+   "off": "0x04EB",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「なによ、姉様が料理してるの、見たことあるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0021",
+   "off": "0x0521",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、ないけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0022",
+   "off": "0x0539",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「‥‥いいな、姉様は。イメージだけで料理うまそうだと思われて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0023",
+   "off": "0x057D",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥違うのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0024",
+   "off": "0x0595",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「いじわるな人には教えない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV217/0025",
+   "off": "0x05B9",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ‥‥そう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

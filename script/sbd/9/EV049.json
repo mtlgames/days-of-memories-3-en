@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV049.sbd",
+ "size": 237,
+ "code_end": "0x0031",
+ "pool_size": 188,
+ "entries": [
+  {
+   "id": "9/EV049/0000",
+   "off": "0x0031",
+   "ptr": [
+    "0x0022"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『覇天高校って、うちの学校に比べると活気があるように見えるなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV049/0001",
+   "off": "0x0077",
+   "ptr": [
+    "0x0028"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『生徒に元気があるっていうか‥‥にぎやかそうだよな、毎日が』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV049/0002",
+   "off": "0x00B9",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕、こっちの学校のほうが性に合ってたかも！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "file": "8/snr/EV065.sbd",
+ "size": 321,
+ "code_end": "0x0064",
+ "pool_size": 221,
+ "entries": [
+  {
+   "id": "8/EV065/0000",
+   "off": "0x0064",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「お嬢さまは、旅を満喫してらっしゃいますか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV065/0001",
+   "off": "0x0098",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「はい。まるで夢のような日々です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV065/0002",
+   "off": "0x00C0",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ずいぶんおおげさだな！　でも、楽しんでるならよかったぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV065/0003",
+   "off": "0x0100",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さまが、話しかけてくださるからです‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV065/0004",
+   "off": "0x0131",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "file": "8/snr/EV139.sbd",
+ "size": 1593,
+ "code_end": "0x0162",
+ "pool_size": 1239,
+ "entries": [
+  {
+   "id": "8/EV139/0000",
+   "off": "0x0162",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「ちょっと、どこに行くッチ、シャオロンちゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0001",
+   "off": "0x0198",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0002",
+   "off": "0x01AA",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そろそろ就寝時間ですから、布団を敷こうと思ったのですが」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0003",
+   "off": "0x01EA",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なんで廊下に敷く必要があるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0004",
+   "off": "0x0212",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「みなさまと同じ部屋で寝て、どのような災いが起こるかわかりません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0005",
+   "off": "0x025A",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私ごとき、廊下で十分ですので」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0006",
+   "off": "0x0280",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そんなこと、させられるわけないでしょ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0007",
+   "off": "0x02B0",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なにも起きないから、ちゃんと部屋で寝てよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0008",
+   "off": "0x02E4",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『またやっかいなことになってんな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0009",
+   "off": "0x030C",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 35,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "おとなしく部屋で寝ろ#俺の部屋で寝ろ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0010",
+   "off": "0x0330",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『シャオロン、ユリを困らせるなよ。早く布団を部屋になおそうぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0011",
+   "off": "0x0374",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0012",
+   "off": "0x0386",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『不幸が起こるっていうなら、同じ部屋で寝ることを拒まれたユリは不幸だぞ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0013",
+   "off": "0x03D6",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 14,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0014",
+   "off": "0x03E5",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ほら、布団持ってやるからよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0015",
+   "off": "0x0409",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「申し訳ございません‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0016",
+   "off": "0x0429",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「たまにはいいこと言うじゃない、{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0017",
+   "off": "0x0454",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『わかった。この問題を円満に解決するには、この方法しかないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0018",
+   "off": "0x0498",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0019",
+   "off": "0x04A8",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺の部屋で寝ろ、シャオロン。そうすればユリも安心だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0020",
+   "off": "0x04E4",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そんな！　それでは{given}さまに迷惑が‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0021",
+   "off": "0x0511",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺は気にしないから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0022",
+   "off": "0x052D",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥わかりました。それではお言葉に甘えて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0023",
+   "off": "0x0563",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「待てー！　そういう問題じゃない！　{given}はバカなこと言わないの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0024",
+   "off": "0x05A8",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いい案だと思ったんだがなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0025",
+   "off": "0x05CC",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 76,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「もう、さっさと部屋に戻って！　{given}がいると、さらにややこしくなるッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV139/0026",
+   "off": "0x0619",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ひどい言われようだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

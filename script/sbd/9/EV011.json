@@ -1,0 +1,596 @@
+{
+ "file": "9/snr/EV011.sbd",
+ "size": 2252,
+ "code_end": "0x01F2",
+ "pool_size": 1754,
+ "entries": [
+  {
+   "id": "9/EV011/0000",
+   "off": "0x01F2",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「きえええええええっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0001",
+   "off": "0x0210",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ビュン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0002",
+   "off": "0x021C",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥うっ、うわあっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0003",
+   "off": "0x023A",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「おりゃああああっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0004",
+   "off": "0x0256",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ブオン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0005",
+   "off": "0x0262",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「外角低めから、ボールへと抜けるシンカー‥‥！　まんまと振らされたわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0006",
+   "off": "0x02B0",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ツーストライクスリーボール‥‥次で決着ですね、牙刀先生」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0007",
+   "off": "0x02F0",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「フン、余興にしてはがんばったな。そろそろトドメを刺してやろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0008",
+   "off": "0x0336",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（く、草野球か‥‥それにしては迫力ありすぎだろ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0009",
+   "off": "0x036C",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「あ、{given}。ちょうど良かった、キャッチャーしていってよっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0010",
+   "off": "0x03AB",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『イヤだね。牙刀先生の剛速球を受けたら、手首が折れそうだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0011",
+   "off": "0x03EB",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「じゃあ審判でもいいからさ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0012",
+   "off": "0x040F",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まあ、そのくらいなら‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0013",
+   "off": "0x0431",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「では‥‥行くぞ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0014",
+   "off": "0x044B",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「来い！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0015",
+   "off": "0x045B",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「うおお、死ねえええええっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0016",
+   "off": "0x047F",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（死ねって言った？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0017",
+   "off": "0x0499",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ビュン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0018",
+   "off": "0x04A5",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0019",
+   "off": "0x04B3",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『見送った‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0020",
+   "off": "0x04C9",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「力みすぎですよ。ボールでしたね、今のは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0021",
+   "off": "0x04F9",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「なにを言う。ストライクゾーンぎりぎりいっぱいに入っただろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0022",
+   "off": "0x053D",
+   "ptr": [
+    "0x0112"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「そうですか？　じゃあ、審判に聞いてみましょうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0023",
+   "off": "0x0575",
+   "ptr": [
+    "0x0118"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（え‥‥よくわからなかったんだけど）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0024",
+   "off": "0x059F",
+   "ptr": [
+    "0x011E"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ストライク！#ボール！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0025",
+   "off": "0x05B5",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ス‥‥ストラーイクッ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0026",
+   "off": "0x05D5",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「うそっ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0027",
+   "off": "0x05E9",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「クックック‥‥これではっきりしたようだな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0028",
+   "off": "0x061B",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「では、没収物はこちらで処分させてもらう。さらばだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0029",
+   "off": "0x0655",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ああっ、そんなあー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0030",
+   "off": "0x0673",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ちょっと{given}！　本当にストライクだったわけ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0031",
+   "off": "0x06A8",
+   "ptr": [
+    "0x017C"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、どっちかわからなかったんだけど、牙刀先生が怖くて‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0032",
+   "off": "0x06EC",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「このドヘタレ！　ぜったい今のはボールだったのにー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0033",
+   "off": "0x0728",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ボ‥‥ボール。フォアボール』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0034",
+   "off": "0x074C",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「なんだとぉっ！　貴様の目はフシ穴か！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0035",
+   "off": "0x077A",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ひいっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0036",
+   "off": "0x078C",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「往生際が悪いですよ、先生！　審判の判定は絶対なんですから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0037",
+   "off": "0x07CE",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「ムウ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0038",
+   "off": "0x07E0",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「約束どおり、今日没収されたマンガは返してもらいますからね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0039",
+   "off": "0x0824",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥次から、こういうものは学校に持ってこないように」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0040",
+   "off": "0x0860",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ありがとねっ！　助かったよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV011/0041",
+   "off": "0x0884",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（なんだかよくわからないけど、玲奈が喜んでるならそれでいいか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

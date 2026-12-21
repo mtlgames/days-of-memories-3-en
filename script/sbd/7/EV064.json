@@ -1,0 +1,120 @@
+{
+ "file": "7/snr/EV064.sbd",
+ "size": 456,
+ "code_end": "0x00A0",
+ "pool_size": 296,
+ "entries": [
+  {
+   "id": "7/EV064/0000",
+   "off": "0x00A0",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV064/0001",
+   "off": "0x00B2",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今日はずいぶんおとなしいんだな、クーラ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV064/0002",
+   "off": "0x00E2",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV064/0003",
+   "off": "0x00F4",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥アンヘルが隣の席に来てるのか。そういえば、ケンカしてたっけ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV064/0004",
+   "off": "0x013C",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『せっかくの修学旅行なんだから、会話ぐらいしろよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV064/0005",
+   "off": "0x0174",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 22,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}に関係ない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV064/0006",
+   "off": "0x018B",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃんは、入ってこないで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV064/0007",
+   "off": "0x01B0",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥なんなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

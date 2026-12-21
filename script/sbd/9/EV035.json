@@ -1,0 +1,372 @@
+{
+ "file": "9/snr/EV035.sbd",
+ "size": 1583,
+ "code_end": "0x0162",
+ "pool_size": 1229,
+ "entries": [
+  {
+   "id": "9/EV035/0000",
+   "off": "0x0162",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「でね。その人、なんでも強引にまかり通そうとするの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0001",
+   "off": "0x019C",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「単純バカかー。そういうの、ウチの近くにもおるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0002",
+   "off": "0x01D4",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥なんでまた、この組み合わせがうちの高校の前に？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0003",
+   "off": "0x0210",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「あ、{given}。この子に町案内してたんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0004",
+   "off": "0x0239",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「どーも！　あんた、ここの学校に通ってんのかー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0005",
+   "off": "0x026F",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まあね。星翔学園っていうんだけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0006",
+   "off": "0x0299",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そういえばこの子、学校はどうしてるんだ‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0007",
+   "off": "0x02CF",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「次はどこ行こか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0008",
+   "off": "0x02E9",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「海のほうも行ってみる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0009",
+   "off": "0x0309",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『すっかり意気投合してるんだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0010",
+   "off": "0x0333",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 41,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "僕もついていこうかな#星翔学園になにか用？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0011",
+   "off": "0x035D",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕も一緒についていこうかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0012",
+   "off": "0x0383",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あかんあかん、今日は女の子でーやねん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0013",
+   "off": "0x03B1",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「同い年でこんなに気の合う子、珍しいもん。もうちょっとお話するねん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0014",
+   "off": "0x03FD",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、ほたるは高校３年生だぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0015",
+   "off": "0x0423",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「うそっ！　こんなにちっちゃいのに！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0016",
+   "off": "0x0451",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「ちっちゃくても高校生なの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0017",
+   "off": "0x0475",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ごめんなー。早とちりしてたわー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0018",
+   "off": "0x049D",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（笑って全部ごまかせちゃうんだから、トクな性格だよな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0019",
+   "off": "0x04D9",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それで、星翔学園になにか用だったの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0020",
+   "off": "0x0507",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ああ、ウチは別に。ほたるが案内してくれてん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0021",
+   "off": "0x053B",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ここは別に観光地じゃないぞ。なにか見せるものがあったのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0022",
+   "off": "0x057F",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「ううん、別にそういうわけじゃ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0023",
+   "off": "0x05A9",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あ、もしかして‥‥このにーちゃんが目当てかぁ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0024",
+   "off": "0x05E1",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「えっ‥‥違うよー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV035/0025",
+   "off": "0x05FD",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（もう十年来の友だちみたいになってるな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

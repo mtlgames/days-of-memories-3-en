@@ -1,0 +1,540 @@
+{
+ "file": "9/snr/EV005.sbd",
+ "size": 2159,
+ "code_end": "0x01F5",
+ "pool_size": 1658,
+ "entries": [
+  {
+   "id": "9/EV005/0000",
+   "off": "0x01F5",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}チリンチリン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0001",
+   "off": "0x0205",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「{given}！　今から帰るところ？　乗っけて乗っけて！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0002",
+   "off": "0x023A",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だから二人乗りはダメだって。牙刀先生に見つかったら‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0003",
+   "off": "0x027A",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「心配ないって！　今日はおとなしくしてるからさっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0004",
+   "off": "0x02B4",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}チリンチリン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0005",
+   "off": "0x02C4",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ひゅー！　楽ちん楽ちん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0006",
+   "off": "0x02E6",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいよね、後ろで座ってるだけの人は‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0007",
+   "off": "0x0316",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ねえ{given}。イブのパーティーは誰と行くか決めたの？　良かったら‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0008",
+   "off": "0x035D",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うーん。誰と一緒にっていうより、誰か一緒に来てくれる子はいないか探してる感じだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0009",
+   "off": "0x03B7",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ、どこかに尻軽なギャルでも落ちてないかなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0010",
+   "off": "0x03EF",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「‥‥サイテー。かわいい女の子なら誰でもいいわけ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0011",
+   "off": "0x0429",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『誰でもいいよ。この胸の空白が埋まるなら』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0012",
+   "off": "0x0459",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「‥‥え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0013",
+   "off": "0x046B",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんでもない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0014",
+   "off": "0x0481",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0015",
+   "off": "0x0493",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「このクズどもがッ！　自転車ごとスクラップにされたいかッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0016",
+   "off": "0x04D5",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うわああああっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0017",
+   "off": "0x04EF",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ピョーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0018",
+   "off": "0x04FB",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アタ、アタシ乗ってないもんね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0019",
+   "off": "0x0523",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うわっ、ズルイ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0020",
+   "off": "0x053D",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「おいおいお前ら、焦りすぎだろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0021",
+   "off": "0x0563",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あれ？　‥‥もしかしてさっきの声は、草薙が？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0022",
+   "off": "0x0599",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 35,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "玲奈の薄情者！#玲奈、京をシメよう！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0023",
+   "off": "0x05BD",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『玲奈！　僕を置いて逃げようとしただろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0024",
+   "off": "0x05ED",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ごめんなさーい。こんな若いみそらで死にたくないもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0025",
+   "off": "0x0629",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕だって死にたくないよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0026",
+   "off": "0x064B",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お詫びとしておっぱいのひとつでも揉ませろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0027",
+   "off": "0x067F",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「いやん、せめて人目のないところで‥‥って誰が揉ませるかー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0028",
+   "off": "0x06C3",
+   "ptr": [
+    "0x0170"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}バキッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0029",
+   "off": "0x06CF",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ぐふっ‥‥見事なニーソバット‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0030",
+   "off": "0x06F9",
+   "ptr": [
+    "0x0192"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アネさん。この男シメちまいやしょうぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0031",
+   "off": "0x0727",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「そうだね。アタイたちをコケにしたバツを受けてもらわないとねぇ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0032",
+   "off": "0x076D",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「どこのチンピラだよ。なんだ？　俺と戦う気か？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0033",
+   "off": "0x07A3",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「やだ、か弱い女の子に暴力をふるうわけ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0034",
+   "off": "0x07D3",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「う‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0035",
+   "off": "0x07E3",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「今だー！　こちょこちょこちょー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0036",
+   "off": "0x080D",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『こちょこちょこちょこちょー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV005/0037",
+   "off": "0x0833",
+   "ptr": [
+    "0x01F2"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「ぎゃははははははははははははははは！　やめろー！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

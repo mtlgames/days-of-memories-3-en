@@ -1,0 +1,64 @@
+{
+ "file": "9/snr/EV203.sbd",
+ "size": 282,
+ "code_end": "0x0056",
+ "pool_size": 196,
+ "entries": [
+  {
+   "id": "9/EV203/0000",
+   "off": "0x0056",
+   "ptr": [
+    "0x0035"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「すごいじゃない！　全部のエンディングを見てくれたんだね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV203/0001",
+   "off": "0x0098",
+   "ptr": [
+    "0x003B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「それじゃー、みんなからお祝いのプレゼントをしちゃおうかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV203/0002",
+   "off": "0x00DC",
+   "ptr": [
+    "0x0047"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「コンプリート、おめでとう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV203/0003",
+   "off": "0x0100",
+   "ptr": [
+    "0x004D"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「また会おうねっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

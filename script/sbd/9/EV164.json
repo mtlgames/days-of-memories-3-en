@@ -1,0 +1,568 @@
+{
+ "file": "9/snr/EV164.sbd",
+ "size": 2441,
+ "code_end": "0x01FE",
+ "pool_size": 1931,
+ "entries": [
+  {
+   "id": "9/EV164/0000",
+   "off": "0x01FE",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、アテナちゃん‥‥と麻宮さんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0001",
+   "off": "0x0228",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「あ、{given}くんだ。おいーっす！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0002",
+   "off": "0x024B",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「こんにちは、{surname}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0003",
+   "off": "0x0266",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「今、アテナちゃんとお話してたところなんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0004",
+   "off": "0x02A0",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「毎日いろんなことに首をつっこんでいるみたいで、危なっかしいの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0005",
+   "off": "0x02E6",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ちょっと気になってきて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0006",
+   "off": "0x0306",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「麻宮ちゃんは心配性なんだから～。私、こう見えてしっかり者なのよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0007",
+   "off": "0x0350",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そうかしら‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0008",
+   "off": "0x036A",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『しっかり者というより、ちゃっかり者だよね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0009",
+   "off": "0x039C",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ヒドイなあ、{given}くんは。私のことを信用してないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0010",
+   "off": "0x03D5",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『普段のおこないがモノを言うからね、こういうのは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0011",
+   "off": "0x040D",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ねえ、アテナちゃん。よかったらしばらく、私と一緒に行動する？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0012",
+   "off": "0x0453",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私が付き添えば、少しはトラブルを起こさないように見てあげられると思うから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0013",
+   "off": "0x04A5",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「いいよー、そんなの。麻宮ちゃんだってアイドル業、忙しいでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0014",
+   "off": "0x04ED",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「それはそうなんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0015",
+   "off": "0x050F",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 39,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ほっとけばいいよ#じゃあ僕が付き添おうか",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0016",
+   "off": "0x0537",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さんがそこまで気にすること、ないんじゃないかな。同い年なんだしさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0017",
+   "off": "0x0585",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほっとけばいいんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0018",
+   "off": "0x05A3",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そうかもしれないけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0019",
+   "off": "0x05C5",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕思うんだけど、麻宮さんはいろいろ背負いこみ過ぎてないかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0020",
+   "off": "0x060B",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もっとリラックスしてもいいと思うんだよね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0021",
+   "off": "0x063D",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「リラックス？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0022",
+   "off": "0x0653",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥そうだね。私、ちょっと気負ってたかもしれない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0023",
+   "off": "0x068D",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうだよ。もっとふだんから明るくしてなきゃ、眉間にシワの入ったアイドルになっちゃうよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0024",
+   "off": "0x06EB",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「そんなことじゃー、みんなに夢を与えられないぞ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0025",
+   "off": "0x0723",
+   "ptr": [
+    "0x015B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥そうだね。ありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0026",
+   "off": "0x0745",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「どういたしまして！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0027",
+   "off": "0x0761",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『元はと言えばアテナちゃんが原因なのに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0028",
+   "off": "0x0793",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さんが忙しいなら、僕が付き添うよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0029",
+   "off": "0x07C1",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そんな、悪いわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0030",
+   "off": "0x07D9",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいのいいの。アテナちゃんと一緒にいると退屈しないからさ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0031",
+   "off": "0x081B",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「でしょ？　でしょでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0032",
+   "off": "0x083D",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥私と一緒だったら退屈かしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0033",
+   "off": "0x0865",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『い、いや、そういうわけじゃなくてさ‥‥！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0034",
+   "off": "0x0897",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「もう、麻宮ちゃんのさびしがり屋！　じゃあさ、じゃあさ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0035",
+   "off": "0x08D9",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「３人で一緒に行動したら問題解決だよね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0036",
+   "off": "0x0909",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0037",
+   "off": "0x091B",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0038",
+   "off": "0x092D",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「あれ？　どうしたのー？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV164/0039",
+   "off": "0x094D",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（悪気はないんだろうけど、ひたすら無邪気だよなあ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

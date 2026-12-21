@@ -1,0 +1,358 @@
+{
+ "file": "8/snr/EV152.sbd",
+ "size": 1392,
+ "code_end": "0x0150",
+ "pool_size": 1056,
+ "entries": [
+  {
+   "id": "8/EV152/0000",
+   "off": "0x0150",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「シャオロンさんの髪は長くてキレイだね！　さわってもいい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0001",
+   "off": "0x0192",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「え？　いえ、これは‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0002",
+   "off": "0x01B2",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「ダメなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0003",
+   "off": "0x01C6",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「ダメというわけではありません！　ただ、わたしには触れないほうが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0004",
+   "off": "0x0212",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「どうして？　どうして触れちゃいけないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0005",
+   "off": "0x0244",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「その‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0006",
+   "off": "0x0256",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "触らせてやれ#やめとけ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0007",
+   "off": "0x026C",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『触らせてやれよ、シャオロン。減るもんでもねーし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0008",
+   "off": "0x02A4",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも、私に触れると‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0009",
+   "off": "0x02C4",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なにも起こんねーから！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0010",
+   "off": "0x02E4",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「で、では、どうぞ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0011",
+   "off": "0x0302",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「わーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0012",
+   "off": "0x0314",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}さわさわ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0013",
+   "off": "0x0320",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「姉様の髪みたいに、ツルツルだー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0014",
+   "off": "0x0348",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「ちょっとリムルル！　まだ食堂の片付け、終わってないでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0015",
+   "off": "0x038E",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「ひあっ！　ごめんなさい、姉様～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0016",
+   "off": "0x03B8",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「ああ、やはりわたしのせいで‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0017",
+   "off": "0x03E0",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『今のはシャオロンのせいじゃないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0018",
+   "off": "0x040C",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『やめとけ、リムルル。シャオロンは人に触られるのが嫌いなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0019",
+   "off": "0x0450",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「え‥‥そうなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0020",
+   "off": "0x046A",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「違います！　ただ、仲居さんを不幸にしたくないだけで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0021",
+   "off": "0x04A8",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「不幸？　どういうこと？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0022",
+   "off": "0x04C8",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『シャオロン、おまえのそういう態度のほうが、リムルルを不幸にしてるんだぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0023",
+   "off": "0x051A",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「ああっ、ごめんなさい！　でも、どうすれば‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV152/0024",
+   "off": "0x0550",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『やっかいなヤツだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

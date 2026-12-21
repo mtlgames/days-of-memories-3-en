@@ -1,0 +1,694 @@
+{
+ "file": "7/snr/EV017.sbd",
+ "size": 2633,
+ "code_end": "0x02F7",
+ "pool_size": 1874,
+ "entries": [
+  {
+   "id": "7/EV017/0000",
+   "off": "0x02F7",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「で、あなたはどうしたいの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0001",
+   "off": "0x031B",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「う～～～～～～～～～ん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0002",
+   "off": "0x033F",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ん‥‥先客か。誰だ、いったい）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0003",
+   "off": "0x0365",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「自分の進路のことなんだから、しっかり決めておかないと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0004",
+   "off": "0x03A3",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そうなんですけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0005",
+   "off": "0x03C1",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「あなたは優秀な選手よ。ゆくゆくは世界を狙えるほどのね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0006",
+   "off": "0x03FF",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわっ！　私はそんな、たいしたもんじゃないです‥‥っ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0007",
+   "off": "0x043D",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「でも周りはたいした選手だと思っているの。あなたはどうしたいの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0008",
+   "off": "0x0485",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「実は私、夢があって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0009",
+   "off": "0x04A5",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「夢？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0010",
+   "off": "0x04B3",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ははははははいっ！　私は‥‥ッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0011",
+   "off": "0x04DD",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ゴトッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0012",
+   "off": "0x04E7",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（しまった、携帯落としちまった‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0013",
+   "off": "0x0511",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}君、盗み聞きは良くないわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0014",
+   "off": "0x0536",
+   "ptr": [
+    "0x0100"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『すみません』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0015",
+   "off": "0x054A",
+   "ptr": [
+    "0x0118"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そうだ、いい機会だから{surname}君に聞いておこうかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0016",
+   "off": "0x0581",
+   "ptr": [
+    "0x011E"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥なんでしょう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0017",
+   "off": "0x059B",
+   "ptr": [
+    "0x0124"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「進路についてよ。{surname}君は将来なにになりたい？　夢は持ってる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0018",
+   "off": "0x05DE",
+   "ptr": [
+    "0x012A"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺の夢‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0019",
+   "off": "0x05F2",
+   "ptr": [
+    "0x0130"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "プロのバンドマン#お婿さん",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0020",
+   "off": "0x060C",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『プロのバンドマン、ですね‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0021",
+   "off": "0x0632",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そうなの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0022",
+   "off": "0x0648",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今のところは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0023",
+   "off": "0x065E",
+   "ptr": [
+    "0x017F"
+   ],
+   "raw_len": 76,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そう。思ったより{surname}君が真面目に音楽のことを考えていて、先生うれしいわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0024",
+   "off": "0x06AB",
+   "ptr": [
+    "0x0197"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほぇぇぇぇ‥‥{surname}君凄い～‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0025",
+   "off": "0x06D0",
+   "ptr": [
+    "0x01AF"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「あっと、ごめんなさい。神鷺さんの話だったわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0026",
+   "off": "0x0706",
+   "ptr": [
+    "0x01B5"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あっはい、そうでしたっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0027",
+   "off": "0x0728",
+   "ptr": [
+    "0x01BB"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（自分で忘れるなよ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0028",
+   "off": "0x0746",
+   "ptr": [
+    "0x01D3"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それじゃ{surname}君、今日はこれで。またゆっくり話しましょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0029",
+   "off": "0x0783",
+   "ptr": [
+    "0x01D9"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0030",
+   "off": "0x0791",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お婿さん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0031",
+   "off": "0x07A3",
+   "ptr": [
+    "0x020D"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0032",
+   "off": "0x07B1",
+   "ptr": [
+    "0x0213"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥冗談に決まって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0033",
+   "off": "0x07CD",
+   "ptr": [
+    "0x0234"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほええええっ！　{surname}君もなのぉぉっ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0034",
+   "off": "0x07FA",
+   "ptr": [
+    "0x023A"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0035",
+   "off": "0x0806",
+   "ptr": [
+    "0x0240"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「私も体操選手より、お嫁さんになりたいのっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0036",
+   "off": "0x083A",
+   "ptr": [
+    "0x0246"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「お嫁さん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0037",
+   "off": "0x0850",
+   "ptr": [
+    "0x024C"
+   ],
+   "raw_len": 99,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「たっくさんお友達呼んで、いろんな衣装着て、豪華な料理をいっぱい並べて‥‥あううう幸せ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0038",
+   "off": "0x08B4",
+   "ptr": [
+    "0x0252"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺、ヨダレ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0039",
+   "off": "0x08CA",
+   "ptr": [
+    "0x026A"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はうっ！　ごごごごめん！　思わずっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0040",
+   "off": "0x08F8",
+   "ptr": [
+    "0x0282"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「でも{surname}君のおかげで、将来の夢を堂々と言えそうだよっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0041",
+   "off": "0x0935",
+   "ptr": [
+    "0x0288"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ありがとう！　ウィップ先生もありがとうございますっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0042",
+   "off": "0x0973",
+   "ptr": [
+    "0x02A0"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「は、はあ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0043",
+   "off": "0x0989",
+   "ptr": [
+    "0x02A6"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「それじゃねっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0044",
+   "off": "0x09A1",
+   "ptr": [
+    "0x02BB"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「あれだけの才能があるのに、もったいない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0045",
+   "off": "0x09D1",
+   "ptr": [
+    "0x02C1"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥先生。さっきの俺の話、冗談ですからね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0046",
+   "off": "0x0A03",
+   "ptr": [
+    "0x02E8"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ビシィッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0047",
+   "off": "0x0A11",
+   "ptr": [
+    "0x02EE"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「笑えない冗談は禁じます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV017/0048",
+   "off": "0x0A31",
+   "ptr": [
+    "0x02F4"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（手厳しいな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

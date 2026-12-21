@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV020.sbd",
+ "size": 236,
+ "code_end": "0x0034",
+ "pool_size": 184,
+ "entries": [
+  {
+   "id": "9/EV020/0000",
+   "off": "0x0034",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ヒマだし、部活風景でも見物していくか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV020/0001",
+   "off": "0x0066",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥うわ、アメフト部がきりもみ回転しながら空中を飛んでる！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV020/0002",
+   "off": "0x00AA",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『エリートぞろいの星翔学園のすごさを、あらためて感じるなぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

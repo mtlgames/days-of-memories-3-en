@@ -1,0 +1,36 @@
+{
+ "file": "8/snr/EV191.sbd",
+ "size": 335,
+ "code_end": "0x00D3",
+ "pool_size": 124,
+ "entries": [
+  {
+   "id": "8/EV191/0000",
+   "off": "0x00D3",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『この宿、いいよなぁ。ヒノキの匂いがほのかにただよっていて‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV191/0001",
+   "off": "0x0119",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『将来はこんな家を建てよう、うん。そうしよう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

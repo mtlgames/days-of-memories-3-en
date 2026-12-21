@@ -1,0 +1,498 @@
+{
+ "file": "9/snr/EV204.sbd",
+ "size": 2363,
+ "code_end": "0x01ED",
+ "pool_size": 1870,
+ "entries": [
+  {
+   "id": "9/EV204/0000",
+   "off": "0x01ED",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「こんにちは、神鷺みさとです！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0001",
+   "off": "0x0213",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「こんにちは、神鷺はるかです！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0002",
+   "off": "0x0239",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「ここを見てるってことは、私たちの違いに気づいてくれたってことだよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0003",
+   "off": "0x0285",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「うれしいよね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0004",
+   "off": "0x029D",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「それにしても、今回は同じ時期を描いた２作品ならではのトリックだったね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0005",
+   "off": "0x02EB",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「うん。私たち双子の入れ替わり‥‥見破ってくれて、ありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0006",
+   "off": "0x032F",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「まあ、ヒントはあったもんね。私のほうが少し美人だから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0007",
+   "off": "0x036F",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「なに調子いいこと言ってるの！　私のほうが少し美人だもん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0008",
+   "off": "0x03B1",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「なーにーよー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0009",
+   "off": "0x03C9",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「そっ・ち・こそー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0010",
+   "off": "0x03E5",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「私とやりあう気！？　いいよ、受けて立つよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0011",
+   "off": "0x0419",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「‥‥やめとこうか。どうせ、引き分けだもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0012",
+   "off": "0x044B",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「それもそうだね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0013",
+   "off": "0x0467",
+   "ptr": [
+    "0x00EE"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「気を取り直して、と」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0014",
+   "off": "0x0483",
+   "ptr": [
+    "0x00F4"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「私たち２人が神社の巫女だってことは本編でも語られてたよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0015",
+   "off": "0x04C5",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「巫女姿をお見せできなかったのが残念だったけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0016",
+   "off": "0x04FB",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「あれ？　あったよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0017",
+   "off": "0x0517",
+   "ptr": [
+    "0x0118"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「あんな子ども時代のやつじゃ満足できなーい！　七五三みたいじゃない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0018",
+   "off": "0x0563",
+   "ptr": [
+    "0x0127"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「まあまあ。今から言っても仕方ないしさ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0019",
+   "off": "0x0591",
+   "ptr": [
+    "0x012D"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「ちょっと話がそれたけど、神鷺神社のことも少しだけ話に出てきたよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0020",
+   "off": "0x05DB",
+   "ptr": [
+    "0x013C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「うんうん。ちょっとだけ説明が出てきたよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0021",
+   "off": "0x060D",
+   "ptr": [
+    "0x014B"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「私たちの家系って、実は‥‥三種の神器の１人、神楽家に連なる家系なんだよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0022",
+   "off": "0x065F",
+   "ptr": [
+    "0x0151"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「そう。神楽家になにか災いが降りかかったときに、影武者的な役割をはたす存在」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0023",
+   "off": "0x06B1",
+   "ptr": [
+    "0x0157"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「現在のご当主、ちづる様の手となり足となって動くことが宿命づけられてるの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0024",
+   "off": "0x0701",
+   "ptr": [
+    "0x0166"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「けっこう危険な役割だよねー‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0025",
+   "off": "0x0729",
+   "ptr": [
+    "0x016C"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「みさとちゃんが神社の当主になることを重く受け止めてるのも、そういう事情からなんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0026",
+   "off": "0x0783",
+   "ptr": [
+    "0x017B"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「ま、本編では使われなかった設定なんだけどね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0027",
+   "off": "0x07B7",
+   "ptr": [
+    "0x018A"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「ね。そっち方面の話にならなくてよかったね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0028",
+   "off": "0x07EB",
+   "ptr": [
+    "0x0199"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「‥‥続編でちづる様が出たりしたら使われたりして」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0029",
+   "off": "0x0823",
+   "ptr": [
+    "0x01A8"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「うう。それはありえるかもー‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0030",
+   "off": "0x084B",
+   "ptr": [
+    "0x01B7"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「しかもそのときは確実に２人セットで脇役だよー‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0031",
+   "off": "0x0885",
+   "ptr": [
+    "0x01C6"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「でも、そのときも今回みたいにちゃんと私たちを見分けてね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0032",
+   "off": "0x08C7",
+   "ptr": [
+    "0x01CC"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:45}{c1B}「運動オンチですぐこけるのがはるかだからね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0033",
+   "off": "0x08FB",
+   "ptr": [
+    "0x01DB"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「あ、みさとちゃんヒドーイ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV204/0034",
+   "off": "0x091F",
+   "ptr": [
+    "0x01EA"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:44}{c1B}「それじゃ、またね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

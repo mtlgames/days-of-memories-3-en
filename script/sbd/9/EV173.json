@@ -1,0 +1,3158 @@
+{
+ "file": "9/snr/EV173.sbd",
+ "size": 13421,
+ "code_end": "0x0B38",
+ "pool_size": 10549,
+ "entries": [
+  {
+   "id": "9/EV173/0000",
+   "off": "0x0B38",
+   "ptr": [
+    "0x0022"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}ついにこの日が来たな。今日は頑張るぞ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0001",
+   "off": "0x0B64",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「おっ、にーちゃん！　ニヤけた顔ぶらさげてどないしたんや？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0002",
+   "off": "0x0BA6",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、ニヤけてた？　まいったなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0003",
+   "off": "0x0BCE",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いよいよクリスマスパーティーだからね。どの女の子を誘おうかなと思ってさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0004",
+   "off": "0x0C1E",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ぱーてぃーか。ええなあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0005",
+   "off": "0x0C3E",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ウチもちょうど予定が空いていて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0006",
+   "off": "0x0C6A",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『誰にしようかなー』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0007",
+   "off": "0x0C84",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「無視すんな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0008",
+   "off": "0x0C9A",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ、はいはい。候補に入れておくよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0009",
+   "off": "0x0CC6",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ま、せいぜい聖夜を楽しみや！　ほな、また！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0010",
+   "off": "0x0CFA",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃんか。あの子もお祭り騒ぎが好きそうだもんなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0011",
+   "off": "0x0D3A",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うう。ちょっと冷え込んできたな。はやく誰にするか決めて、誘いに行こうっと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0012",
+   "off": "0x0D8C",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あ‥‥ナコルルさんだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0013",
+   "off": "0x0DAA",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「たしかに、この辺りに気配を感じたわ‥‥近いわね。どこに身を潜めているのかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0014",
+   "off": "0x0E00",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルルさーん。僕と一緒にクリスマスを過ごさない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0015",
+   "off": "0x0E3C",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「え‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0016",
+   "off": "0x0E4E",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『この近くで、クリスマスパーティーをやるんだ。よかったら一緒に参加しない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0017",
+   "off": "0x0EA0",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『私服参加だし、生徒もたくさん来てるし。１人くらい増えても誰も気づかないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0018",
+   "off": "0x0EF2",
+   "ptr": [
+    "0x00EE"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「そんなことに関わってるヒマは‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0019",
+   "off": "0x0F1C",
+   "ptr": [
+    "0x00F4"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『２校合同でいっぱい集まって騒ぐし、きっと楽しいよ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0020",
+   "off": "0x0F58",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥たくさんの人間が集まる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0021",
+   "off": "0x0F7E",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「あいつは穢れのない魂を集めている。そこを狙うかもしれないわね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0022",
+   "off": "0x0FC8",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どうしたの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0023",
+   "off": "0x0FDE",
+   "ptr": [
+    "0x011E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「なんでもないの。いいわよ、気が向いたら誘ってちょうだい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0024",
+   "off": "0x101E",
+   "ptr": [
+    "0x0124"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥雪が降るわね。いい１日になるといいけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0025",
+   "off": "0x1052",
+   "ptr": [
+    "0x012A"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0026",
+   "off": "0x1060",
+   "ptr": [
+    "0x0130"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「行こう、シクルゥ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0027",
+   "off": "0x107A",
+   "ptr": [
+    "0x013C"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ワオオーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0028",
+   "off": "0x108A",
+   "ptr": [
+    "0x0151"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルルさんもＯＫか。うーん、選択肢が多くて困っちゃうなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0029",
+   "off": "0x10CE",
+   "ptr": [
+    "0x0157"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ‥‥本当に雪が降ってきた！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0030",
+   "off": "0x10F4",
+   "ptr": [
+    "0x015D"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『クリスマスに雪なんて出来すぎてるなあ。なんか燃えてきた！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0031",
+   "off": "0x1136",
+   "ptr": [
+    "0x0163"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}誰を誘いますか？{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0032",
+   "off": "0x114A",
+   "ptr": [
+    "0x0169"
+   ],
+   "raw_len": 31,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "麻宮アテナ#滝田玲奈#ローズ#次へ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0033",
+   "off": "0x116A",
+   "ptr": [
+    "0x0179"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥星翔学園のアイドル、麻宮アテナ。君に決めた！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0034",
+   "off": "0x11BA",
+   "ptr": [
+    "0x0194"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ねえ、麻宮さん。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0035",
+   "off": "0x1206",
+   "ptr": [
+    "0x019A"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0036",
+   "off": "0x1214",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥期待して、いいのかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0037",
+   "off": "0x1238",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もちろん！　楽しい夜を約束するよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0038",
+   "off": "0x1264",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「それじゃ、お願いします。思い出に残るイブにしようね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0039",
+   "off": "0x12A0",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お任せあれ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0040",
+   "off": "0x12B6",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（群集の注目の中、学園のマドンナを独り占め！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0041",
+   "off": "0x12EA",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（人生最高の１日になりそうだ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0042",
+   "off": "0x1310",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「どうして私なの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0043",
+   "off": "0x132A",
+   "ptr": [
+    "0x020D"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だって麻宮さん、かわいいし。一緒にいたらきっと楽しいと思って』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0044",
+   "off": "0x1370",
+   "ptr": [
+    "0x0213"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0045",
+   "off": "0x1382",
+   "ptr": [
+    "0x0222"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ごめんなさい、ほかの人を当たってもらえないかな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0046",
+   "off": "0x13BA",
+   "ptr": [
+    "0x0228"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　どうして！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0047",
+   "off": "0x13D6",
+   "ptr": [
+    "0x022E"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「{surname}くんはいい人だけど、そういう言葉は信用できない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0048",
+   "off": "0x140F",
+   "ptr": [
+    "0x0234"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「誰にでも同じようなこと言ってそうだもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0049",
+   "off": "0x143F",
+   "ptr": [
+    "0x023A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そ、それは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0050",
+   "off": "0x1457",
+   "ptr": [
+    "0x0240"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「じゃあね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0051",
+   "off": "0x1469",
+   "ptr": [
+    "0x024C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ダ、ダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0052",
+   "off": "0x148B",
+   "ptr": [
+    "0x0252"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0053",
+   "off": "0x14CB",
+   "ptr": [
+    "0x0274"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥うーん。やっぱり玲奈かな！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0054",
+   "off": "0x1509",
+   "ptr": [
+    "0x028F"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『玲奈。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0055",
+   "off": "0x154B",
+   "ptr": [
+    "0x0295"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アタシ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0056",
+   "off": "0x155D",
+   "ptr": [
+    "0x02B7"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「そーだね。アタシもなんとなくアンタと行こうと思ってたし‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0057",
+   "off": "0x15A1",
+   "ptr": [
+    "0x02BD"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「一緒に行こうか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0058",
+   "off": "0x15BB",
+   "ptr": [
+    "0x02C3"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（おっ、かわいい顔してくれちゃって。こっちも赤くなりそう）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0059",
+   "off": "0x15FB",
+   "ptr": [
+    "0x02C9"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『せっかくのイブだし、今夜はパーッと騒ごう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0060",
+   "off": "0x162F",
+   "ptr": [
+    "0x02D8"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「望むところ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0061",
+   "off": "0x1645",
+   "ptr": [
+    "0x02FC"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「‥‥うーん。今夜はパスかな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0062",
+   "off": "0x1669",
+   "ptr": [
+    "0x0302"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はっ！？　ダメなの！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0063",
+   "off": "0x1689",
+   "ptr": [
+    "0x0311"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「なんで意外そうなのよ。そんなに自信あった？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0064",
+   "off": "0x16BD",
+   "ptr": [
+    "0x0317"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、そういうわけじゃ。でも、いつも仲良くやってると思ったのに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0065",
+   "off": "0x1705",
+   "ptr": [
+    "0x0326"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「なんかねー。アンタといると楽しそうだけど、その後の展開が見えすぎるというか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0066",
+   "off": "0x1759",
+   "ptr": [
+    "0x032C"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アンタ、友だちとしちゃ好きだけど、彼氏ってタイプじゃないし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0067",
+   "off": "0x179D",
+   "ptr": [
+    "0x0332"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ガーン！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0068",
+   "off": "0x17AF",
+   "ptr": [
+    "0x0341"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「今夜は色恋沙汰抜きで楽しむことにするよ。じゃーねっ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0069",
+   "off": "0x17EB",
+   "ptr": [
+    "0x034D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ダ、ダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0070",
+   "off": "0x180D",
+   "ptr": [
+    "0x0353"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0071",
+   "off": "0x184D",
+   "ptr": [
+    "0x0375"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥ローズにしよう！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0072",
+   "off": "0x1881",
+   "ptr": [
+    "0x037B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（難易度高そうだけど、男は険しい山ほど闘志を燃やす生き物だ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0073",
+   "off": "0x18C5",
+   "ptr": [
+    "0x039F"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（うっ、兄貴付きか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0074",
+   "off": "0x18DF",
+   "ptr": [
+    "0x03A5"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズ。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0075",
+   "off": "0x1923",
+   "ptr": [
+    "0x03AB"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくし？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0076",
+   "off": "0x1937",
+   "ptr": [
+    "0x03CD"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「それはいいな。ローズ、{surname}と行ってくるといい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0077",
+   "off": "0x196A",
+   "ptr": [
+    "0x03DC"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「お兄様？　ローズは、お兄様と‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0078",
+   "off": "0x1994",
+   "ptr": [
+    "0x03E2"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「私以外の男のことにも、もう少し目を向けてみてはどうだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0079",
+   "off": "0x19D4",
+   "ptr": [
+    "0x03E8"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「{surname}はいい奴だ。ローズもよく晩餐で彼のことを話題にしていただろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0080",
+   "off": "0x1A1B",
+   "ptr": [
+    "0x03F7"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ちょ、ちょっと！　そんなこと、ここで言わないで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0081",
+   "off": "0x1A55",
+   "ptr": [
+    "0x03FD"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（僕の話題を？　どんなこと話してるのかな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0082",
+   "off": "0x1A89",
+   "ptr": [
+    "0x040C"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「では、{surname}。妹のことをよろしく頼む」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0083",
+   "off": "0x1AB2",
+   "ptr": [
+    "0x0421"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0084",
+   "off": "0x1ABA",
+   "ptr": [
+    "0x0427"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あっ、お兄様‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0085",
+   "off": "0x1AD4",
+   "ptr": [
+    "0x042D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0086",
+   "off": "0x1AE6",
+   "ptr": [
+    "0x043C"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ちゃ、ちゃんとエスコートなさいよ。わかっているでしょうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0087",
+   "off": "0x1B28",
+   "ptr": [
+    "0x0442"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はーい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0088",
+   "off": "0x1B38",
+   "ptr": [
+    "0x0466"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「見てわかりませんの？　わたくし、お兄様とペアで出席しますの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0089",
+   "off": "0x1B7C",
+   "ptr": [
+    "0x046C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたのような下民の入る余地はなくてよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0090",
+   "off": "0x1BAE",
+   "ptr": [
+    "0x0472"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そこをなんとか！　アーデルハイドも協力してよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0091",
+   "off": "0x1BE6",
+   "ptr": [
+    "0x0481"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そうしてやりたいのはやまやまだが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0092",
+   "off": "0x1C14",
+   "ptr": [
+    "0x0487"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そうすると、私もペアの相手がいなくなってしまうのでな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0093",
+   "off": "0x1C52",
+   "ptr": [
+    "0x048D"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ‥‥そうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0094",
+   "off": "0x1C68",
+   "ptr": [
+    "0x0493"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「まったく、お兄様に頼むなんて厚かましいにも程がございますわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0095",
+   "off": "0x1CAE",
+   "ptr": [
+    "0x0499"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしと一緒にいたいなら！　土下座でもなんでも、わたくしに向かって頼むのが筋でしょう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0096",
+   "off": "0x1D10",
+   "ptr": [
+    "0x049F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ううっ、たしかにー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0097",
+   "off": "0x1D2E",
+   "ptr": [
+    "0x04B7"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「行きましょうお兄様。こんなフヌケ、相手にするだけ人生の損失ですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0098",
+   "off": "0x1D78",
+   "ptr": [
+    "0x04CC"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そういうことだ。済まないな、{surname}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0099",
+   "off": "0x1D9F",
+   "ptr": [
+    "0x04D8"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ダ、ダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0100",
+   "off": "0x1DC1",
+   "ptr": [
+    "0x04DE"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0101",
+   "off": "0x1E01",
+   "ptr": [
+    "0x04F3"
+   ],
+   "raw_len": 31,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "不知火舞#双葉ほたる#高嶺響#次へ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0102",
+   "off": "0x1E21",
+   "ptr": [
+    "0x0503"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥舞さんにしよう！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0103",
+   "off": "0x1E55",
+   "ptr": [
+    "0x051E"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『舞さん。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0104",
+   "off": "0x1E99",
+   "ptr": [
+    "0x0524"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「私？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0105",
+   "off": "0x1EA7",
+   "ptr": [
+    "0x0546"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そうねえ。じゃあ、{given}くんにしようかな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0106",
+   "off": "0x1ED4",
+   "ptr": [
+    "0x054C"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（お？　アンディ先生狙いだと思ってたけど、アッサリしてるな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0107",
+   "off": "0x1F16",
+   "ptr": [
+    "0x055B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「企画者としては、一応誰かとペアで会場に入っておかなくちゃね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0108",
+   "off": "0x1F5A",
+   "ptr": [
+    "0x0561"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「会場に入ったら二手に分かれても大丈夫？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0109",
+   "off": "0x1F8A",
+   "ptr": [
+    "0x0567"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（アンディ先生のところに行く気満々だ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0110",
+   "off": "0x1FB8",
+   "ptr": [
+    "0x056D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まあ、いいけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0111",
+   "off": "0x1FD0",
+   "ptr": [
+    "0x0573"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ありがとう。それじゃ、行きましょうか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0112",
+   "off": "0x2000",
+   "ptr": [
+    "0x0597"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「誘ってくれてありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0113",
+   "off": "0x2020",
+   "ptr": [
+    "0x05A6"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「でも、ごめんなさい。せっかくのお誘いだけど、私は同じクラスの女の子と行くつもりなの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0114",
+   "off": "0x207C",
+   "ptr": [
+    "0x05AC"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えっ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0115",
+   "off": "0x208A",
+   "ptr": [
+    "0x05B2"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「あの人に余計な誤解をしてほしくないから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0116",
+   "off": "0x20BE",
+   "ptr": [
+    "0x05B8"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そうか‥。アンディ先生も会場に来てるだろうからな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0117",
+   "off": "0x20F8",
+   "ptr": [
+    "0x05BE"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そういうことなら仕方ない。草葉の陰から応援させてもらうよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0118",
+   "off": "0x213A",
+   "ptr": [
+    "0x05CD"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「また機会があったら誘ってね？　本当にごめんなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0119",
+   "off": "0x2174",
+   "ptr": [
+    "0x05D3"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「それじゃ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0120",
+   "off": "0x2188",
+   "ptr": [
+    "0x05DF"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ダ、ダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0121",
+   "off": "0x21AA",
+   "ptr": [
+    "0x05E5"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0122",
+   "off": "0x21EA",
+   "ptr": [
+    "0x0607"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥ほたるにしよう）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0123",
+   "off": "0x221C",
+   "ptr": [
+    "0x0622"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0124",
+   "off": "0x2260",
+   "ptr": [
+    "0x0628"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「私？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0125",
+   "off": "0x226E",
+   "ptr": [
+    "0x064A"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「いいよ。{given}と一緒なんて、久しぶりだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0126",
+   "off": "0x229B",
+   "ptr": [
+    "0x0650"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうだな。昔はクリスマスパーティーも一緒にやったもんな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0127",
+   "off": "0x22DB",
+   "ptr": [
+    "0x065F"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「でも、あの頃に比べると、おたがい成長したよね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0128",
+   "off": "0x2313",
+   "ptr": [
+    "0x0665"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥それって、一緒にいる意味合いも、昔とは違うってことかな？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0129",
+   "off": "0x2359",
+   "ptr": [
+    "0x066B"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（期待しても、いいのかな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0130",
+   "off": "0x237D",
+   "ptr": [
+    "0x0698"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「ごめん。せっかくだけど、ほかの男の子から誘われてるんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0131",
+   "off": "0x23BD",
+   "ptr": [
+    "0x069E"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『へ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0132",
+   "off": "0x23CB",
+   "ptr": [
+    "0x06A4"
+   ],
+   "raw_len": 84,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「{given}とはいつでも遊べるけど、こういう日だから、今回はそっちを優先しようと思うの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0133",
+   "off": "0x2420",
+   "ptr": [
+    "0x06AA"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それって‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0134",
+   "off": "0x2436",
+   "ptr": [
+    "0x06B0"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（僕は身近な幼なじみだけど、恋愛対象外ってことだよな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0135",
+   "off": "0x2476",
+   "ptr": [
+    "0x06BF"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「そんな顔しないで。また今度遊ぼうね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0136",
+   "off": "0x24A4",
+   "ptr": [
+    "0x06C5"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「じゃあ、またね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0137",
+   "off": "0x24BC",
+   "ptr": [
+    "0x06D1"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ダ、ダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0138",
+   "off": "0x24DE",
+   "ptr": [
+    "0x06D7"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0139",
+   "off": "0x251E",
+   "ptr": [
+    "0x06F9"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥高嶺さんを誘ってみよう！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0140",
+   "off": "0x255A",
+   "ptr": [
+    "0x0714"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『高嶺さん。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0141",
+   "off": "0x25A0",
+   "ptr": [
+    "0x071A"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「私ですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0142",
+   "off": "0x25B4",
+   "ptr": [
+    "0x0733"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「私でいいんですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0143",
+   "off": "0x25D0",
+   "ptr": [
+    "0x0739"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え、どうして？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0144",
+   "off": "0x25E8",
+   "ptr": [
+    "0x073F"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「私、殿方を楽しませるような外見でも性格でもないですし‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0145",
+   "off": "0x262A",
+   "ptr": [
+    "0x0745"
+   ],
+   "raw_len": 80,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「{surname}さんなら、ほかにも楽しく過ごせる女性がたくさんいらっしゃると思いまして」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0146",
+   "off": "0x267B",
+   "ptr": [
+    "0x074B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんなことない！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0147",
+   "off": "0x2695",
+   "ptr": [
+    "0x0751"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕が一緒に過ごしたいと思ってるんだ。あとは高嶺さんの気持ち次第だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0148",
+   "off": "0x26E1",
+   "ptr": [
+    "0x0757"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0149",
+   "off": "0x26F3",
+   "ptr": [
+    "0x076F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「ふつつか者ですが‥‥よろしくお願いします」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0150",
+   "off": "0x2725",
+   "ptr": [
+    "0x0775"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『引き受けました』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0151",
+   "off": "0x273D",
+   "ptr": [
+    "0x0784"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「では、後ほど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0152",
+   "off": "0x2757",
+   "ptr": [
+    "0x07A8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「‥‥私でなくてもいいのでは？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0153",
+   "off": "0x277D",
+   "ptr": [
+    "0x07AE"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え、どうして？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0154",
+   "off": "0x2795",
+   "ptr": [
+    "0x07B4"
+   ],
+   "raw_len": 80,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「{surname}さんなら、ほかにも楽しく過ごせる女性がたくさんいらっしゃると思いまして」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0155",
+   "off": "0x27E6",
+   "ptr": [
+    "0x07BA"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「もっと{surname}さんと気の合う方を探してください」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0156",
+   "off": "0x2817",
+   "ptr": [
+    "0x07C0"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（それって、僕とは気が合わないってことだよな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0157",
+   "off": "0x284F",
+   "ptr": [
+    "0x07C6"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「失礼します」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0158",
+   "off": "0x2863",
+   "ptr": [
+    "0x07D2"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あっ、高嶺さん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0159",
+   "off": "0x287F",
+   "ptr": [
+    "0x07D8"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ダ、ダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0160",
+   "off": "0x28A1",
+   "ptr": [
+    "0x07DE"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0161",
+   "off": "0x28E1",
+   "ptr": [
+    "0x07F3"
+   ],
+   "raw_len": 35,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ナコルル#一条あかり#初代アテナ#次へ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0162",
+   "off": "0x2905",
+   "ptr": [
+    "0x0803"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥ナコルルさんにしよう！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0163",
+   "off": "0x293F",
+   "ptr": [
+    "0x081E"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルルさん。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0164",
+   "off": "0x2989",
+   "ptr": [
+    "0x0824"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「私？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0165",
+   "off": "0x2997",
+   "ptr": [
+    "0x0846"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「ありがとう。これで怪しまれずに潜入できるわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0166",
+   "off": "0x29CD",
+   "ptr": [
+    "0x084C"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『潜入？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0167",
+   "off": "0x29DD",
+   "ptr": [
+    "0x0852"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「気にしないで。パーティーはパーティーで楽しませてもらうつもりよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0168",
+   "off": "0x2A25",
+   "ptr": [
+    "0x0858"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}キュッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0169",
+   "off": "0x2A2F",
+   "ptr": [
+    "0x085E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あ、腕組んでくれるんだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0170",
+   "off": "0x2A4F",
+   "ptr": [
+    "0x086D"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「あれ？　違った？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0171",
+   "off": "0x2A69",
+   "ptr": [
+    "0x0873"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『い、いや。合ってます』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0172",
+   "off": "0x2A87",
+   "ptr": [
+    "0x0879"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「いきましょう。シクルゥ、おいで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0173",
+   "off": "0x2AAF",
+   "ptr": [
+    "0x087F"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}クゥーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0174",
+   "off": "0x2ABB",
+   "ptr": [
+    "0x0885"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（後ろから狼がついてきてるけど‥‥こいつも会場に入れるのかな？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0175",
+   "off": "0x2B01",
+   "ptr": [
+    "0x08B2"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「残念だけど、それどころじゃなくなったのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0176",
+   "off": "0x2B33",
+   "ptr": [
+    "0x08B8"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『は？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0177",
+   "off": "0x2B41",
+   "ptr": [
+    "0x08BE"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「シクルゥ、匂いはたどれる？　この近くにいるのね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0178",
+   "off": "0x2B7B",
+   "ptr": [
+    "0x08C4"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ワオオーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0179",
+   "off": "0x2B8B",
+   "ptr": [
+    "0x08D3"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「うん。行きましょう、この世界の平和のために‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0180",
+   "off": "0x2BC3",
+   "ptr": [
+    "0x08DF"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0181",
+   "off": "0x2BCB",
+   "ptr": [
+    "0x08E5"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええーっ！？　また狼に乗って行っちゃった！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0182",
+   "off": "0x2BFF",
+   "ptr": [
+    "0x08EB"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ダ、ダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0183",
+   "off": "0x2C21",
+   "ptr": [
+    "0x08F1"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0184",
+   "off": "0x2C61",
+   "ptr": [
+    "0x0913"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥あかりちゃんを誘ってやるか！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0185",
+   "off": "0x2CA1",
+   "ptr": [
+    "0x092E"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃん。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0186",
+   "off": "0x2CEB",
+   "ptr": [
+    "0x0934"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ウチか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0187",
+   "off": "0x2CFD",
+   "ptr": [
+    "0x0956"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「しゃーないなー！　一緒にいったるわー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0188",
+   "off": "0x2D2D",
+   "ptr": [
+    "0x095C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なあなあ。おかわりは何回まで？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0189",
+   "off": "0x2D55",
+   "ptr": [
+    "0x0962"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『たしかビュッフェ形式だったから、何回でもおかわりできたと思うけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0190",
+   "off": "0x2D9F",
+   "ptr": [
+    "0x0971"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「びゅっふぇ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0191",
+   "off": "0x2DB9",
+   "ptr": [
+    "0x0980"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なあなあ。参加費はいくらなん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0192",
+   "off": "0x2DE1",
+   "ptr": [
+    "0x0986"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、いらないよ。一応、学校主催のイベントだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0193",
+   "off": "0x2E1B",
+   "ptr": [
+    "0x0995"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ろは‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0194",
+   "off": "0x2E2F",
+   "ptr": [
+    "0x099B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（今どき言わないぞ、ロハなんて）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0195",
+   "off": "0x2E55",
+   "ptr": [
+    "0x09AA"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「はよ行こ、おにーさん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0196",
+   "off": "0x2E75",
+   "ptr": [
+    "0x09B0"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はは、あわてなくてもパーティーは逃げないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0197",
+   "off": "0x2EA9",
+   "ptr": [
+    "0x09B6"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（素敵なイブっていうか、小さなイトコのお世話をするような感じだけど‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0198",
+   "off": "0x2EF7",
+   "ptr": [
+    "0x09BC"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（これはこれで新鮮な気分だな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0199",
+   "off": "0x2F1B",
+   "ptr": [
+    "0x09E9"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「‥‥ゴメンやで、おにーさん。遊んでるわけにはいかなくなったんや」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0200",
+   "off": "0x2F63",
+   "ptr": [
+    "0x09EF"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　でも、さっきは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0201",
+   "off": "0x2F85",
+   "ptr": [
+    "0x09FE"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「邪気を感じる。今日があいつとウチの決戦の日なんや」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0202",
+   "off": "0x2FBF",
+   "ptr": [
+    "0x0A04"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どういうこと？　意味がわからないんだけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0203",
+   "off": "0x2FF5",
+   "ptr": [
+    "0x0A13"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「心配せんとき！　一条あかりはこの国最高の陰陽師やからな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0204",
+   "off": "0x3037",
+   "ptr": [
+    "0x0A19"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あんな女、ちょちょいのホイや！　いってくるわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0205",
+   "off": "0x306F",
+   "ptr": [
+    "0x0A25"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『よくわかんないけど、フラれたみたいだ‥‥あんな年下の女の子に‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0206",
+   "off": "0x30B9",
+   "ptr": [
+    "0x0A2B"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0207",
+   "off": "0x30F9",
+   "ptr": [
+    "0x0A4D"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聖夜の僕のパートナーは‥‥噂の転校生、初代アテナ。君に決めた！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0208",
+   "off": "0x3141",
+   "ptr": [
+    "0x0A68"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ねえ、アテナちゃん。僕とクリスマスパーティー、一緒に行ってくれないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0209",
+   "off": "0x3191",
+   "ptr": [
+    "0x0A6E"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「私？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0210",
+   "off": "0x319F",
+   "ptr": [
+    "0x0A90"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ふふん。ようやく私の魅力に気づいてくれたんだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0211",
+   "off": "0x31D7",
+   "ptr": [
+    "0x0A96"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『う、うん。アテナちゃんとなら、素敵で退屈しないイブを過ごせそうだなって‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0212",
+   "off": "0x322B",
+   "ptr": [
+    "0x0AA5"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「もっちろん、退屈なんてさせないよっ！　アテナちゃんにお任せ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0213",
+   "off": "0x3271",
+   "ptr": [
+    "0x0AAB"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0214",
+   "off": "0x3283",
+   "ptr": [
+    "0x0AB1"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（喜んでくれてるのはうれしいけど、ものすごいはしゃぎっぷりだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0215",
+   "off": "0x32C7",
+   "ptr": [
+    "0x0AB7"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（退屈はしないだろうけど、気の休まらないイブになりそうだ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0216",
+   "off": "0x330B",
+   "ptr": [
+    "0x0ADB"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「うーん。イヤ、かな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0217",
+   "off": "0x3327",
+   "ptr": [
+    "0x0AE1"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えっ！　イヤですか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0218",
+   "off": "0x3343",
+   "ptr": [
+    "0x0AE7"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0219",
+   "off": "0x3355",
+   "ptr": [
+    "0x0AF6"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「真剣味が足りないもん！　ペアになってくれる人なら誰でもいいんじゃないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0220",
+   "off": "0x33A7",
+   "ptr": [
+    "0x0AFC"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ギクッ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0221",
+   "off": "0x33BB",
+   "ptr": [
+    "0x0B0B"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「そんな心意気で天使をおとそうなんて、失礼しちゃうわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0222",
+   "off": "0x33F7",
+   "ptr": [
+    "0x0B11"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「じゃーね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0223",
+   "off": "0x340B",
+   "ptr": [
+    "0x0B1D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ダ、ダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV173/0224",
+   "off": "0x342D",
+   "ptr": [
+    "0x0B23"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんか、急にパーティーに行く気がなくなっちゃったな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

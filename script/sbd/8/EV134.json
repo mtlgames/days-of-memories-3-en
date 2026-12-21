@@ -1,0 +1,694 @@
+{
+ "file": "8/snr/EV134.sbd",
+ "size": 2393,
+ "code_end": "0x0279",
+ "pool_size": 1760,
+ "entries": [
+  {
+   "id": "8/EV134/0000",
+   "off": "0x0279",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ここが、抱き合うと永遠の愛が約束されるという、七重塔ね。ステキだわ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0001",
+   "off": "0x02C7",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いかにもバカな女が考えだしそうな言い伝えだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0002",
+   "off": "0x02FD",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「乙女の夢をバカにしないで！　自分ができないからって！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0003",
+   "off": "0x033B",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだとー！　俺だって、それぐらいできるぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0004",
+   "off": "0x0371",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「へぇ。抱き合う相手がいるんだ。紹介してもらおうかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0005",
+   "off": "0x03AF",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぐ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0006",
+   "off": "0x03BF",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「強がるから墓穴掘るのよ。ほほほ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0007",
+   "off": "0x03E9",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そういう舞は、相手がいるのかよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0008",
+   "off": "0x0411",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わたしは‥‥そうねぇ、真鏡名さんは？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0009",
+   "off": "0x043F",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「私はそんな話、興味ない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0010",
+   "off": "0x045F",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そう言うと思った。まぁ、一緒に塔の上まで行きましょうよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0011",
+   "off": "0x049F",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「どうして？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0012",
+   "off": "0x04B3",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「女同士でもいいじゃない。ここにはろくな男もいないんだし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0013",
+   "off": "0x04F3",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥そうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0014",
+   "off": "0x0507",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『待て待てー！　俺を置いていくなーっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0015",
+   "off": "0x0535",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まったく、ふざけた女どもだな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0016",
+   "off": "0x055D",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "舞をつかまえる#ミナをとめる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0017",
+   "off": "0x0579",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『待てよ、舞！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0018",
+   "off": "0x058F",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なによ。なにか不満でも？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0019",
+   "off": "0x05B1",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おおありだ。俺も塔に登る。着いたら舞に抱きついてやる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0020",
+   "off": "0x05EF",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「はぁ？　なによそれ、変態？　痴漢？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0021",
+   "off": "0x061B",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おまえが俺のことを男と思ってないからだ！　俺だってやるときはやるぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0022",
+   "off": "0x0669",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ふーん。頼もしいわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0023",
+   "off": "0x0687",
+   "ptr": [
+    "0x015B"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ザシュッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0024",
+   "off": "0x0695",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「きゃっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0025",
+   "off": "0x06A7",
+   "ptr": [
+    "0x0170"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『危ない、舞！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0026",
+   "off": "0x06BD",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0027",
+   "off": "0x06C5",
+   "ptr": [
+    "0x017C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「おっと、男らしいな、坊主」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0028",
+   "off": "0x06E7",
+   "ptr": [
+    "0x0191"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「しっかり守ってやれよ、その女」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0029",
+   "off": "0x070D",
+   "ptr": [
+    "0x0197"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ちょっと、斬り合いならあっちでやってくれよ！　危ねぇだろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0030",
+   "off": "0x0751",
+   "ptr": [
+    "0x019D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「すまねぇ、すまねぇ。ま、その威勢なら大丈夫だろうよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0031",
+   "off": "0x078D",
+   "ptr": [
+    "0x01A3"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なにが大丈夫だってんだよ‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0032",
+   "off": "0x07B5",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『待てよ、ミナ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0033",
+   "off": "0x07CB",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ぐいっ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0034",
+   "off": "0x07D5",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥触らないで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0035",
+   "off": "0x07EF",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0036",
+   "off": "0x07F7",
+   "ptr": [
+    "0x020A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「キャッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0037",
+   "off": "0x0809",
+   "ptr": [
+    "0x0210"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『外に‥‥危ない！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0038",
+   "off": "0x0823",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ガシッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0039",
+   "off": "0x082D",
+   "ptr": [
+    "0x0228"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0040",
+   "off": "0x0841",
+   "ptr": [
+    "0x022E"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『大丈夫か、ミナ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0041",
+   "off": "0x085B",
+   "ptr": [
+    "0x0234"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥うん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0042",
+   "off": "0x0871",
+   "ptr": [
+    "0x0246"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥急に暴れるなよ。危ないヤツだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0043",
+   "off": "0x089D",
+   "ptr": [
+    "0x024C"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「暴れてなんかない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0044",
+   "off": "0x08B7",
+   "ptr": [
+    "0x0252"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まぁ、無事ならいいけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0045",
+   "off": "0x08D7",
+   "ptr": [
+    "0x0258"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥ありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0046",
+   "off": "0x08EF",
+   "ptr": [
+    "0x025E"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0047",
+   "off": "0x08FD",
+   "ptr": [
+    "0x0264"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥なんでもない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV134/0048",
+   "off": "0x0917",
+   "ptr": [
+    "0x0276"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥これって、抱き合ったことになるのか？　‥‥ならねぇか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

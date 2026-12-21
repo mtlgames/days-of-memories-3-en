@@ -1,0 +1,330 @@
+{
+ "file": "7/snr/EV216.sbd",
+ "size": 1450,
+ "code_end": "0x011D",
+ "pool_size": 1165,
+ "entries": [
+  {
+   "id": "7/EV216/0000",
+   "off": "0x011D",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『京都は楽しいけど‥‥１週間もあるとさすがに疲れるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0001",
+   "off": "0x0159",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「お疲れでしたら、マッサージのサービスもありますよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0002",
+   "off": "0x0195",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや‥‥大丈夫だ。一応、まだ若者だからな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0003",
+   "off": "0x01C7",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「ふふ。無理しなくてもいいんですよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0004",
+   "off": "0x01F1",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『平気だ。京都の町はキレイだし、疲れなんて忘れるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0005",
+   "off": "0x022B",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「ありがとうございます。‥‥お客さんは京都のどこを気に入ってくれたんですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0006",
+   "off": "0x027F",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0007",
+   "off": "0x0295",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 7,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "山#建物",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0008",
+   "off": "0x029D",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『山かな。京都の山は他の山より、紅葉が鮮やかな気がする』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0009",
+   "off": "0x02DB",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「まぁ、うれしいです！　京都の自然を愛する人は、わたしたちの仲間です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0010",
+   "off": "0x0327",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ナコルルは相当、この土地が好きなんだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0011",
+   "off": "0x0357",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「ええ。自然と共に生きていく大事さを、この町は教えてくれますよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0012",
+   "off": "0x039D",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「{given}さんも、その気持ちを忘れないでくださいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0013",
+   "off": "0x03D0",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0014",
+   "off": "0x03E2",
+   "ptr": [
+    "0x00D8"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『やっぱり、京都らしい建物かな。ビルも少ないし、情緒がある』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0015",
+   "off": "0x0424",
+   "ptr": [
+    "0x00DE"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「そうですね。京都は景観を大事にする町ですから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0016",
+   "off": "0x045A",
+   "ptr": [
+    "0x00E4"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺たちの町も、そうなればいいのに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0017",
+   "off": "0x0484",
+   "ptr": [
+    "0x00EA"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「賑やかな場所なんですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0018",
+   "off": "0x04A6",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『賑やかにも程がある。学校は有名人ばかりだし、静かな場所なんてひとつもない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0019",
+   "off": "0x04F8",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「ふふ。楽しそうじゃないですか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0020",
+   "off": "0x051E",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺は静かに過ごしたいんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0021",
+   "off": "0x0540",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「心を平穏に保てば、どんなところも静かに感じますよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV216/0022",
+   "off": "0x057A",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺はそこまでデキた人間じゃなくてね‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

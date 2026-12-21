@@ -1,0 +1,316 @@
+{
+ "file": "9/snr/EV029.sbd",
+ "size": 1165,
+ "code_end": "0x00FC",
+ "pool_size": 913,
+ "entries": [
+  {
+   "id": "9/EV029/0000",
+   "off": "0x00FC",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 12,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0001",
+   "off": "0x0109",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる。お前も来てたのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0002",
+   "off": "0x012B",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん。買い物帰りに休憩してたんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0003",
+   "off": "0x0155",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「ね、ね、{given}。なにかおごってよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0004",
+   "off": "0x017C",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんで僕が‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0005",
+   "off": "0x0194",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「いいじゃない！　ほたるのおしゃべりに付き合ってよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0006",
+   "off": "0x01D0",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『仕方ないな。じゃあ、なにを買いますかね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0007",
+   "off": "0x0200",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 15,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "クレープ#パフェ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0008",
+   "off": "0x0210",
+   "ptr": [
+    "0x0083"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『バナナチョコクレープでいいか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0009",
+   "off": "0x0238",
+   "ptr": [
+    "0x0089"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん！　大好き！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0010",
+   "off": "0x0252",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（う‥‥なんか笑顔がまぶしいな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0011",
+   "off": "0x0278",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「{given}、覚えてたの？　ほたるがこのクレープ気に入ってたこと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0012",
+   "off": "0x02B7",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『当然だろ。何度おごらされたと思ってるんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0013",
+   "off": "0x02EB",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「そうだよねえ。覚えてるよねえ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0014",
+   "off": "0x0311",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なにニヤニヤしてるんだよ。ヘンな奴だなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0015",
+   "off": "0x0343",
+   "ptr": [
+    "0x00C3"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そこのデンジャラスモンゴリアンパフェください』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0016",
+   "off": "0x0379",
+   "ptr": [
+    "0x00D2"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「えっ‥‥そんなにたくさん食べられないよぉ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0017",
+   "off": "0x03AB",
+   "ptr": [
+    "0x00D8"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おごってもらっておいて贅沢言わない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0018",
+   "off": "0x03D7",
+   "ptr": [
+    "0x00DE"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほら、１５分以内に食べきったら記念品贈呈だって。いけいけ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0019",
+   "off": "0x041B",
+   "ptr": [
+    "0x00E4"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うう‥‥ひどいんだから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0020",
+   "off": "0x043F",
+   "ptr": [
+    "0x00F3"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「こうなったら、ほたるがんばっちゃう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV029/0021",
+   "off": "0x046D",
+   "ptr": [
+    "0x00F9"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おう！　食べ尽くせー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

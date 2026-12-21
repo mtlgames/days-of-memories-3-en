@@ -1,0 +1,484 @@
+{
+ "file": "7/snr/EV209.sbd",
+ "size": 1865,
+ "code_end": "0x019E",
+ "pool_size": 1451,
+ "entries": [
+  {
+   "id": "7/EV209/0000",
+   "off": "0x019E",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なにしてるんだ、神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0001",
+   "off": "0x01BC",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 74,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君。ここらへんウロウロしてたら、草薙君に偶然会えるかなあと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0002",
+   "off": "0x0207",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そういうのは偶然と言わないのでは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0003",
+   "off": "0x0235",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「あれっ！？　はるかっ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0004",
+   "off": "0x0257",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0005",
+   "off": "0x0267",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「さっき会ったばっかりなのに、なんでこんなとこにいるッチ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0006",
+   "off": "0x02A9",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ええと‥‥人違いです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0007",
+   "off": "0x02C7",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「えー？　そんなことない‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0008",
+   "off": "0x02EB",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「あ！　あなたもしかして、神鷺みさと？　神鷺はるかの双子の姉！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0009",
+   "off": "0x0331",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「は、はい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0010",
+   "off": "0x0347",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「そっかー！　わー！　本当にそっくりなんだね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0011",
+   "off": "0x037D",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ところで君は？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0012",
+   "off": "0x0395",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「あっ自己紹介遅れてごっめーん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0013",
+   "off": "0x03BD",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「私覇天高校のユリ・サカザキ！　はるかとクラスメートなんだよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0014",
+   "off": "0x0403",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そ、そうなんだぁ。こんどはるかに聞いておくよ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0015",
+   "off": "0x043D",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1F}{c1B}「話には聞いてたけど、ホントにそっくりだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0016",
+   "off": "0x046F",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 39,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "はるかについて聞く#覇天高校について聞く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0017",
+   "off": "0x0497",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『へぇ。そんなにそっくりなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0018",
+   "off": "0x04BD",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1F}{c1B}「うん、そりゃもう！　で、甘いものが大好きなんだよ。よく一緒に買い食いするんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0019",
+   "off": "0x0513",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1F}{c1B}「あっそうだ！　これ間違えて２本買っちゃったんだけど、一緒にどう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0020",
+   "off": "0x055D",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「フルーツ牛乳！？　いるいる～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0021",
+   "off": "0x0585",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ゴクゴクゴク‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0022",
+   "off": "0x0599",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（イッキだ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0023",
+   "off": "0x05AF",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1F}{c1B}「あはは！　みさと、いい飲みっぷりだね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0024",
+   "off": "0x05DF",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ユリちゃんこそ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0025",
+   "off": "0x05F9",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1F}{c1B}「それじゃ、またね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0026",
+   "off": "0x0615",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん！　ありがとー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0027",
+   "off": "0x0633",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『覇天高校生なんだな。そっちもうちみたいな学校なのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0028",
+   "off": "0x0671",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1F}{c1B}「全然！　そんなカッコいい高校じゃないよ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0029",
+   "off": "0x06A5",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1F}{c1B}「でも楽しいよ。今度遊びにくるといいッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0030",
+   "off": "0x06D7",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そ、そうだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0031",
+   "off": "0x06ED",
+   "ptr": [
+    "0x0180"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1F}{c1B}「それじゃ！　はるかによろしく～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0032",
+   "off": "0x0717",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『にぎやかなヤツだったな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV209/0033",
+   "off": "0x0737",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「う、うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

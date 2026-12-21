@@ -1,0 +1,904 @@
+{
+ "file": "9/snr/EV098.sbd",
+ "size": 3715,
+ "code_end": "0x0285",
+ "pool_size": 3070,
+ "entries": [
+  {
+   "id": "9/EV098/0000",
+   "off": "0x0285",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『さあ、新しく作戦を練り直さないといけないわけだけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0001",
+   "off": "0x02C5",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『誰か案のある人は？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0002",
+   "off": "0x02E1",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「正々堂々と果たし状を送れば、応えてくれるのではないでしょうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0003",
+   "off": "0x0327",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『先生の性格からしてありえることだけど、誰があの先生と戦うって言うのさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0004",
+   "off": "0x0375",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「くだらん。俺は囮役など御免だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0005",
+   "off": "0x039B",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「‥‥誰もいなければ私が行きますが」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0006",
+   "off": "0x03C5",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「女の子なのに、牙刀先生と一対一なんて無茶だよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0007",
+   "off": "0x03FB",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「男も女もありません。一介の剣士として立ち合わせていただきます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0008",
+   "off": "0x0441",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そういや高嶺さん、真剣を持ってたんだよな。あれならさすがの牙刀先生も二の足を踏むはず‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0009",
+   "off": "0x04A3",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ高嶺さんお願いしてもいい？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0010",
+   "off": "0x04CD",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「‥‥ええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0011",
+   "off": "0x04DF",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも果たし状なんてどこに送ったらいいんだろう？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0012",
+   "off": "0x0517",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「牙刀先生の家に送ったらいいんじゃないですか？　夜は帰っているでしょうし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0013",
+   "off": "0x0567",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そっか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0014",
+   "off": "0x057B",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『って、夜に牙刀先生の家に行けばこの課題は解決するんじゃ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0015",
+   "off": "0x05BF",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「それでは意味がなかろう。あの男の考えを読み、行き先を推理するのがこの課題の意味だろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0016",
+   "off": "0x061D",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『八神って意外とカタイな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0017",
+   "off": "0x0641",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「でも、果たし状を今から書いても、明日には間に合わないんじゃない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0018",
+   "off": "0x068B",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「明日までには捕まえないと‥‥イブは明後日よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0019",
+   "off": "0x06BF",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そっか‥‥どうしようかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0020",
+   "off": "0x06E1",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「職員室に持って行きましょうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0021",
+   "off": "0x0707",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも、今日中に読んでくれるかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0022",
+   "off": "0x0731",
+   "ptr": [
+    "0x00EE"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「なにもしないよりはマシでしょう。今から果たし状を書くので出発の準備をお願いします」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0023",
+   "off": "0x078B",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0024",
+   "off": "0x079D",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ねえ、{surname}くん。あなたが牙刀先生と立ち合ってみたら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0025",
+   "off": "0x07D8",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えっ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0026",
+   "off": "0x07E8",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "それは無茶だ#それがいいかも",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0027",
+   "off": "0x0804",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それは無茶だよ。僕があの先生に勝てるわけない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0028",
+   "off": "0x083A",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「{surname}くん、昔は強い剣士だったって聞いたよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0029",
+   "off": "0x086B",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『高嶺さんも剣士だ。真剣も持ってるし、僕よりよほど適任だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0030",
+   "off": "0x08AD",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0031",
+   "off": "0x08BF",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「麻宮さん、私の心配は無用です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0032",
+   "off": "0x08E5",
+   "ptr": [
+    "0x016D"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「でも、牙刀先生を相手にするなんて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0033",
+   "off": "0x0913",
+   "ptr": [
+    "0x0173"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「{surname}さんの言う通り、私もむざむざやられるつもりはありません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0034",
+   "off": "0x0954",
+   "ptr": [
+    "0x0179"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「{surname}さんは麻宮さんを守ってあげてください」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0035",
+   "off": "0x0983",
+   "ptr": [
+    "0x017F"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『う、うん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0036",
+   "off": "0x0995",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そうか。僕は自分の代わりに高嶺さんを戦わせようとしてるんだ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0037",
+   "off": "0x09DD",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（これでいいのか‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0038",
+   "off": "0x09FB",
+   "ptr": [
+    "0x0191"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『高嶺さん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0039",
+   "off": "0x0A0D",
+   "ptr": [
+    "0x0197"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「どうしました？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0040",
+   "off": "0x0A25",
+   "ptr": [
+    "0x019D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『その。やっぱり、牙刀先生とは僕が戦うよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0041",
+   "off": "0x0A55",
+   "ptr": [
+    "0x01A3"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「{surname}さん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0042",
+   "off": "0x0A68",
+   "ptr": [
+    "0x01B2"
+   ],
+   "raw_len": 20,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「{surname}くん‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0043",
+   "off": "0x0A7D",
+   "ptr": [
+    "0x01B8"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『しばらく剣も握ってなかったし、まあリハビリだと思ってがんばるよ。ははは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0044",
+   "off": "0x0AD1",
+   "ptr": [
+    "0x01BE"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私、一生懸命応援するよ！　だから、がんばって！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0045",
+   "off": "0x0B09",
+   "ptr": [
+    "0x01C4"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ああ、言っちゃったよ。牙刀先生と勝負か‥‥僕、死ぬかもしれないなぁ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0046",
+   "off": "0x0B55",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そうか。女の子を戦わせておいて、僕は傍観者になろうとしている）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0047",
+   "off": "0x0B9B",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そんなわけにはいかないよな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0048",
+   "off": "0x0BBF",
+   "ptr": [
+    "0x0204"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『高嶺さん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0049",
+   "off": "0x0BD1",
+   "ptr": [
+    "0x020A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「どうしました？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0050",
+   "off": "0x0BE9",
+   "ptr": [
+    "0x0210"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『その。やっぱり、牙刀先生とは僕が戦うよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0051",
+   "off": "0x0C19",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「{surname}さん‥‥あなたには無理です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0052",
+   "off": "0x0C3E",
+   "ptr": [
+    "0x021C"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えっ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0053",
+   "off": "0x0C4C",
+   "ptr": [
+    "0x022B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「あなたは、現役から何年遠ざかっていたと思っているんですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0054",
+   "off": "0x0C90",
+   "ptr": [
+    "0x0231"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「鈍った腕で牙刀先生に立ち向かうなんて、自殺行為です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0055",
+   "off": "0x0CCC",
+   "ptr": [
+    "0x0237"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも、高嶺さんを戦わせておいて、僕がなにもしないなんて嫌なんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0056",
+   "off": "0x0D14",
+   "ptr": [
+    "0x023D"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕がダメだったときは高嶺さんにお願いする。だから、先手は行かせてもらえないかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0057",
+   "off": "0x0D6E",
+   "ptr": [
+    "0x024C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0058",
+   "off": "0x0D80",
+   "ptr": [
+    "0x025B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「わかりました。この剣をお持ちください」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0059",
+   "off": "0x0DAE",
+   "ptr": [
+    "0x0261"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『これは？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0060",
+   "off": "0x0DC0",
+   "ptr": [
+    "0x0267"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「コダマ。私の刀の名前です」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0061",
+   "off": "0x0DE2",
+   "ptr": [
+    "0x026D"
+   ],
+   "raw_len": 92,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「あなたの剣筋が、私が知っている頃の{surname}さんと変わっていないなら‥‥すぐに馴染むでしょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0062",
+   "off": "0x0E3F",
+   "ptr": [
+    "0x027C"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「期待していいんですね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV098/0063",
+   "off": "0x0E5F",
+   "ptr": [
+    "0x0282"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、ああ！　任せておいて！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

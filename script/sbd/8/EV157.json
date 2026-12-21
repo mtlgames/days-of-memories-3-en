@@ -1,0 +1,330 @@
+{
+ "file": "8/snr/EV157.sbd",
+ "size": 1530,
+ "code_end": "0x0135",
+ "pool_size": 1221,
+ "entries": [
+  {
+   "id": "8/EV157/0000",
+   "off": "0x0135",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「わーい！　手伝ってくれてありがとう、お兄さん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0001",
+   "off": "0x016D",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「いや、重い荷物はムリして持つとあぶないからな。ちゃんと誰かに助けてもらえよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0002",
+   "off": "0x01C1",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「うん！　これからは、ちゃんと言うようにするね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0003",
+   "off": "0x01F9",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『珍しい図だな！　ロックが女の子の手伝いなんてよぉ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0004",
+   "off": "0x0235",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「‥‥見てたのかよ、{given}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0005",
+   "off": "0x0252",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『学校の女どもにはつめたいのに、どういう風の吹き回しだ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0006",
+   "off": "0x0294",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「別に‥‥この子は幼いし、学校の女とは違うだろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0007",
+   "off": "0x02CA",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ほうほう。小さい子なら、ロックの女アレルギーは発生しないと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0008",
+   "off": "0x030E",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「お兄さん、女の子アレルギーなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0009",
+   "off": "0x0338",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「アレルギーじゃないよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0010",
+   "off": "0x0356",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "女嫌いをなおせ#リムルルと遊べ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0011",
+   "off": "0x0374",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ロックは早く女嫌いをなおせ。でないと、まともな青春も送れず、おっさんになっちまうぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0012",
+   "off": "0x03D0",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「そういう{given}は、まともな青春を送ってるのかよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0013",
+   "off": "0x0403",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うおおお、痛いところを！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0014",
+   "off": "0x0425",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こんなにも女に優しいのに、彼女のできない俺！　かわいそうすぎる！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0015",
+   "off": "0x046F",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「お兄さん、どうしちゃったの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0016",
+   "off": "0x0495",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「‥‥話にならないな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0017",
+   "off": "0x04B1",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なら、京都にいる間、ずっとリムルルと遊んだほうがいいんじゃないか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0018",
+   "off": "0x04FD",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「なんで遊ばなきゃいけないんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0019",
+   "off": "0x0523",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『クラスの女どもは、俺が食い止めておくから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0020",
+   "off": "0x0555",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「‥‥{given}は、自分が情けないと思ったことはないのか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0021",
+   "off": "0x058E",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うん、今まさにそれを痛感している』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV157/0022",
+   "off": "0x05B8",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「仕方がないから、リムルルがお兄さんたちの相手してあげる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

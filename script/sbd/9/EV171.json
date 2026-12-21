@@ -1,0 +1,512 @@
+{
+ "file": "9/snr/EV171.sbd",
+ "size": 2330,
+ "code_end": "0x01CE",
+ "pool_size": 1868,
+ "entries": [
+  {
+   "id": "9/EV171/0000",
+   "off": "0x01CE",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ひええー、そんな祭りがあるんか！？　世界は広いなぁー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0001",
+   "off": "0x020E",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「そっちこそ、すっごい地図。道が碁盤の目になってるなんて面白いね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0002",
+   "off": "0x0258",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃんにアテナちゃん。いつの間に意気投合したの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0003",
+   "off": "0x0298",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「友情に国境はないのよ。楽しそうな人とはどんどん友達にならなきゃ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0004",
+   "off": "0x02E2",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「このおねーさん、京都に興味があるみたいでな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0005",
+   "off": "0x0316",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「海外のお話とひきかえに、京都のオモシロ話を聞かせてあげてるねん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0006",
+   "off": "0x035E",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『へえー。国際交流ってやつだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0007",
+   "off": "0x0384",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「それにしても、海外の木ってしゃべったり弾出したりするんやな！　知らんかったわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0008",
+   "off": "0x03DC",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、どこの国に行ってもそれはないでしょ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0009",
+   "off": "0x0412",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 39,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ビクトリー王国の話を聞く#京都の話を聞く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0010",
+   "off": "0x043A",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ねえ、ビクトリー王国ってどんな国なの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0011",
+   "off": "0x046A",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「んー‥‥別に、フツーだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0012",
+   "off": "0x048C",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『しゃべる木がある国は、フツーじゃないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0013",
+   "off": "0x04BC",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「そーお？　エヘヘ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0014",
+   "off": "0x04DA",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、そこ照れるところじゃないから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0015",
+   "off": "0x0506",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「えっと‥‥そうだねえ。みんな、ここの人ほど厚着じゃないかな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0016",
+   "off": "0x054A",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『へえ。暖かい気候の国なんだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0017",
+   "off": "0x0570",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「そうだよ。私なんかよくビキニで歩き回ってるし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0018",
+   "off": "0x05A6",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0019",
+   "off": "0x05B4",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「私だけじゃなくて、みんなだいたいビキニだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0020",
+   "off": "0x05E8",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『国中の女の子がみんなビキニなのか‥‥りゅ、留学したい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0021",
+   "off": "0x0628",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「男の人もだいたいパンツ一丁だよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0022",
+   "off": "0x0650",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0023",
+   "off": "0x0660",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（自分の肉体に自信がないと、やっていけそうにないな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0024",
+   "off": "0x069E",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『京都には観光に一度行ったきりだけど、もう一度行ってみたいなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0025",
+   "off": "0x06E4",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ええでー。京都に来たときはいつでも案内したるで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0026",
+   "off": "0x071C",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「八つ橋におたべ、懐石料理。京都は食べ物もおいしいからなー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0027",
+   "off": "0x075E",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうか。前回は名所を巡ったけど、おいしいもの巡りはしてないもんなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0028",
+   "off": "0x07AA",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ウチは優しいさかい、１万円ぽっきりでご奉仕するで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0029",
+   "off": "0x07E4",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えっ、金取るの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0030",
+   "off": "0x07FE",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「当然！　世の中ゼニやで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0031",
+   "off": "0x0820",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（イヤな哲学を持ってる１３才だな‥‥いや、ちょっと待てよ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0032",
+   "off": "0x0860",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ、この前道に迷ったときに案内してあげたのもお金を払ってくれるんだよね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0033",
+   "off": "0x08B4",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あ。あうう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0034",
+   "off": "0x08C8",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「こりゃ、おにーさんに一本取られたな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV171/0035",
+   "off": "0x08F6",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『油断大敵だな、この子は‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

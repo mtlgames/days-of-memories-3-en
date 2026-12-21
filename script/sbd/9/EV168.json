@@ -1,0 +1,498 @@
+{
+ "file": "9/snr/EV168.sbd",
+ "size": 2276,
+ "code_end": "0x01EF",
+ "pool_size": 1781,
+ "entries": [
+  {
+   "id": "9/EV168/0000",
+   "off": "0x01EF",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたるじゃないか。どうしたんだ、そんなところで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0001",
+   "off": "0x0227",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 24,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「{given}！　待ってたよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0002",
+   "off": "0x0240",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕を待ってたのか？　なんの用だよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0003",
+   "off": "0x026A",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「さっきネオジオモールで買い物してたんだけど、懐かしいゲームを見つけたの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0004",
+   "off": "0x02BA",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 80,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「でも、うちにはこれを再生するゲーム機がないの。{given}なら持ってるかなと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0005",
+   "off": "0x030B",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ふーん‥‥ネオポケのソフトね。ああ、これ２人でよく遊んだなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0006",
+   "off": "0x0351",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『きちんとゲーム機は残してるよ。ひさびさにやってみる？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0007",
+   "off": "0x038F",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0008",
+   "off": "0x039F",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「クルクルジャム？　なつかしいー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0009",
+   "off": "0x03C9",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『わっ、アテナちゃん。どこから現れたんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0010",
+   "off": "0x03FB",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ネオジオポケットのことならアテナを抜きに語らせないわよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0011",
+   "off": "0x043D",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「私もまぜてー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0012",
+   "off": "0x0455",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（携帯ゲーム機を３人で遊ぶのは、少しムリがあるんじゃ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0013",
+   "off": "0x0495",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 43,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ほたると２人で遊ぶ#初代アテナも入れてあげる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0014",
+   "off": "0x04C1",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『悪いけど、このソフトを３人で遊ぶのは少し厳しいんじゃないかなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0015",
+   "off": "0x0509",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ムウー‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0016",
+   "off": "0x051D",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アテナちゃんにもあとで貸してあげるから。ね？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0017",
+   "off": "0x0553",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「仕方ないなあ。じゃあまた今度ね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0018",
+   "off": "0x057D",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「帰らせて良かったの、{given}？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0019",
+   "off": "0x059E",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「ちょっとかわいそうじゃなかったかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0020",
+   "off": "0x05CE",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うん。でも、せっかくの懐かしのゲームだからさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0021",
+   "off": "0x0604",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたると２人で思い出に浸りたかったんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0022",
+   "off": "0x0634",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「‥‥ふふ。いいね、そういうの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0023",
+   "off": "0x065A",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（６年ぶりの再会なんだから、こうやってゆっくり思い出を取り戻したいよな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0024",
+   "off": "0x06AC",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいよ。３人で遊ぼうか。どうぞどうぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0025",
+   "off": "0x06DA",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「あ、ネオポケ。懐かしいなあ、それ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0026",
+   "off": "0x0704",
+   "ptr": [
+    "0x0198"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「でも、その大きさじゃ３人で遊ぶのはちょっとムリがあるかも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0027",
+   "off": "0x074A",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「だーいじょーぶ！　ホラ、見て！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0028",
+   "off": "0x0772",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0029",
+   "off": "0x0782",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「２人対戦のほかにも、多人数でのセッションプレイもできるんだよ。知ってた？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0030",
+   "off": "0x07D4",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「これなら３人でも遊べるね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0031",
+   "off": "0x07F8",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『へえー‥‥くわしいんだね、アテナちゃん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0032",
+   "off": "0x0828",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ふふん。こう見えても、アクションゲームとかは得意だからね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0033",
+   "off": "0x086A",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ネオポケ大会では優勝候補のレンゲどんとも互角に戦ったんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV168/0034",
+   "off": "0x08B2",
+   "ptr": [
+    "0x01EC"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（うーん、マニアの世界だ。意外な趣味だなあ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

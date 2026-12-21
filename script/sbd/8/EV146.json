@@ -1,0 +1,288 @@
+{
+ "file": "8/snr/EV146.sbd",
+ "size": 1186,
+ "code_end": "0x0135",
+ "pool_size": 877,
+ "entries": [
+  {
+   "id": "8/EV146/0000",
+   "off": "0x0135",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「家族へのおみやげも買ったし‥‥あとは自分のものだけかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0001",
+   "off": "0x0177",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『すげー量のおみやげだな。俺の分は？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0002",
+   "off": "0x01A3",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なんで、一緒に来てるあんたの分を買わないといけないのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0003",
+   "off": "0x01E3",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「欲しいなら、真鏡名さんに買ってもらったら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0004",
+   "off": "0x0217",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「わたしが、なに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0005",
+   "off": "0x0231",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "なにか買って#なにか買ってやる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0006",
+   "off": "0x024F",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ミナ、俺になにか買ってくれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0007",
+   "off": "0x0273",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥なんで？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0008",
+   "off": "0x0289",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いや、旅の思い出に‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0009",
+   "off": "0x02A9",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「イヤ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0010",
+   "off": "0x02B7",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『わかってはいたが、見事に即答だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0011",
+   "off": "0x02E1",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 80,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「おほほ！　その調子じゃ、{given}君が女の子と付き合える日なんて、一生来ないわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0012",
+   "off": "0x0332",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うるせぇ！　俺のモテ期は必ず来る！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0013",
+   "off": "0x035E",
+   "ptr": [
+    "0x00EA"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『せっかくの修学旅行だし、なにか買って帰ろうぜ。なにか欲しいものねーか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0014",
+   "off": "0x03AE",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「え‥‥別に‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0015",
+   "off": "0x03C6",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんでもいいんだ。置物とか、ぬいぐるみとか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0016",
+   "off": "0x03FA",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥ぬいぐるみ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0017",
+   "off": "0x0412",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ミナのキーホルダーについてるやつ、京都にも何種類か売ってるだろ。明日買おうぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0018",
+   "off": "0x0468",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV146/0019",
+   "off": "0x047A",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あら、意外といい感じじゃない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "file": "8/snr/EV018.sbd",
+ "size": 1229,
+ "code_end": "0x0129",
+ "pool_size": 932,
+ "entries": [
+  {
+   "id": "8/EV018/0000",
+   "off": "0x0129",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「はが‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0001",
+   "off": "0x013D",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はるか？　どうしたんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0002",
+   "off": "0x015D",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「大変なものを‥‥見てしまった‥‥！　はぐう‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0003",
+   "off": "0x0197",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『大変なもの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0004",
+   "off": "0x01AD",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（なんだろ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0005",
+   "off": "0x01C3",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}にゃーにゃー{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0006",
+   "off": "0x01D3",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:12}{c1B}「‥‥貴様もオスなら‥‥エサを貰ったくらいで媚びるな‥‥フン」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0007",
+   "off": "0x0217",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}にゃーにゃーにゃー！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0008",
+   "off": "0x022F",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あの八神が‥‥猫に餌を‥‥！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0009",
+   "off": "0x0255",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『たしかに大変なものだったぜ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0010",
+   "off": "0x027D",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「ね！　びっくりしちゃうよね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0011",
+   "off": "0x02A3",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 23,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "そうか？#俺もわかる‥‥",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0012",
+   "off": "0x02BB",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうか？　俺にはサッパリわからんけどな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0013",
+   "off": "0x02EB",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『普段おっかないのに猫には優しいなんて、狙ってるようにしか見えん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0014",
+   "off": "0x0333",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「{given}、嫉妬は見苦しいよ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0015",
+   "off": "0x0354",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『う、うるさいやい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0016",
+   "off": "0x0370",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺のモテ期は遅咲きなの！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0017",
+   "off": "0x0392",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『悔しいけど‥‥俺もわかるぜ‥‥なんか惚れそうだもん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0018",
+   "off": "0x03D2",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あはは！　なに言ってるの{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0019",
+   "off": "0x03F7",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まあ、それは冗談としてだな。これからは八神をお手本にしようと思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0020",
+   "off": "0x0441",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「お手本にしてもダメだと思うけど‥‥頑張ってね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0021",
+   "off": "0x0479",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『くそ～、今思いっきりバカにされた気がするぜ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV018/0022",
+   "off": "0x04B1",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「してないしてない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

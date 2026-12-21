@@ -1,0 +1,596 @@
+{
+ "file": "7/snr/EV135.sbd",
+ "size": 2377,
+ "code_end": "0x026A",
+ "pool_size": 1759,
+ "entries": [
+  {
+   "id": "7/EV135/0000",
+   "off": "0x026A",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『こういう場所って出たりするのか？　その‥‥霊とか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0001",
+   "off": "0x02A4",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「神聖な場所なのに失礼よ、{given}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0002",
+   "off": "0x02CB",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだな。気をつけよう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0003",
+   "off": "0x02EB",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「にゃはは！　柱がいっぱいでヘンなのー。これだけあったら落書きしてもバレないよね～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0004",
+   "off": "0x0345",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺より不謹慎なヤツがいたな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0005",
+   "off": "0x0369",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「アンヘル、ここは神社なんだから、ふざけないで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0006",
+   "off": "0x039F",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「マジメなこといっちゃって。{given}とアテナの相合傘書いちゃおっかなー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0007",
+   "off": "0x03E6",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『は？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0008",
+   "off": "0x03F4",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ヘンなこといわないでよ、アンヘル！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0009",
+   "off": "0x0420",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「にゃはは～。照れちゃってカワイイにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0010",
+   "off": "0x0450",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『くだらないこといってないで、行くぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0011",
+   "off": "0x047C",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『さっさとお参りに行こう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0012",
+   "off": "0x049C",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あれ？　ひょっとして{given}ちゃんも照れてる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0013",
+   "off": "0x04CD",
+   "ptr": [
+    "0x00EE"
+   ],
+   "raw_len": 19,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "照れてない#無視する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0014",
+   "off": "0x04E1",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『照れてない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0015",
+   "off": "0x04F5",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「怒るとよけい気になるにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0016",
+   "off": "0x0519",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おまえ、いい加減にしないと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0017",
+   "off": "0x0541",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「じゃあ、誰か他に好きな人でもいるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0018",
+   "off": "0x056F",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0019",
+   "off": "0x057F",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃんはボーっとしてるから、何も考えてなさそうだにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0020",
+   "off": "0x05C0",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「もっと女の子のこと考えた方がいいぞ～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0021",
+   "off": "0x05F0",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そんなこと、今関係ないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0022",
+   "off": "0x0618",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アテナは？　好きな子いないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0023",
+   "off": "0x0640",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「えっ、わたし？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0024",
+   "off": "0x0658",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「せっかく神社に行くんだしさー、恋の成就でもお願いした方がいいんじゃん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0025",
+   "off": "0x06A8",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「そんな‥‥今は仕事のことでいっぱいで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0026",
+   "off": "0x06D6",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「仕事と恋は別でしょ？　{given}とは特別仲よくみえるけどな～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0027",
+   "off": "0x0713",
+   "ptr": [
+    "0x0170"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『もうやめろ、アンヘル』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0028",
+   "off": "0x0731",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0029",
+   "off": "0x0743",
+   "ptr": [
+    "0x018E"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「みんな臆病だにゃぁ。遠慮してたら、願いも神様に届かないぞ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0030",
+   "off": "0x0787",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『こっちが神社へつづく道だな。急ぐぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0031",
+   "off": "0x07B3",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アンヘルちゃんを無視するなーっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0032",
+   "off": "0x07DD",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥ん？　人だかりがある』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0033",
+   "off": "0x07FF",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「‥‥どちらだ、どちらにいる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0034",
+   "off": "0x0823",
+   "ptr": [
+    "0x01EC"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（映画の撮影だ。キレイな俳優さんだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0035",
+   "off": "0x084F",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「‥‥疾空殺ッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0036",
+   "off": "0x0867",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}チャキン、ズバッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0037",
+   "off": "0x087D",
+   "ptr": [
+    "0x021F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「‥‥剣は、右に行けと答えたか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0038",
+   "off": "0x08A7",
+   "ptr": [
+    "0x0246"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「キャー！　イイ男がたくさん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0039",
+   "off": "0x08CD",
+   "ptr": [
+    "0x024C"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「アンヘル、静かにしないと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0040",
+   "off": "0x08F3",
+   "ptr": [
+    "0x0252"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『こんなやつは置いて行こう、麻宮』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV135/0041",
+   "off": "0x091B",
+   "ptr": [
+    "0x0267"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「コラー！　ふたりでどこに消えるのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

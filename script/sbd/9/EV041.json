@@ -1,0 +1,498 @@
+{
+ "file": "9/snr/EV041.sbd",
+ "size": 1968,
+ "code_end": "0x0198",
+ "pool_size": 1560,
+ "entries": [
+  {
+   "id": "9/EV041/0000",
+   "off": "0x0198",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「あ、{given}ー。ちょっと肩揉んでくれない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0001",
+   "off": "0x01C5",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　なにそれ？　新手のいじめ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0002",
+   "off": "0x01EF",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ちがうって。さっきから肩がなんか重いんだよー。疲れがたまってるのかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0003",
+   "off": "0x0241",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「それは鬼の仕業やな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0004",
+   "off": "0x025F",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「最近、このあたりの邪気が強うなってるからな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0005",
+   "off": "0x0293",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ふだんは大したことない鬼の力まで上がってるんや」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0006",
+   "off": "0x02CB",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥今、なんて言ったの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0007",
+   "off": "0x02ED",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「人の話はちゃんと聞きや！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0008",
+   "off": "0x030F",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（聞こえた言葉の意味が理解できないんだよ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0009",
+   "off": "0x0343",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「じゃあ、アタシの肩こりも鬼の仕業ってわけ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0010",
+   "off": "0x0377",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「そや！　今なら１０００円でありがたーい退魔のお札をご奉仕中やで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0011",
+   "off": "0x03C1",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「マジで効果があるなら買うけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0012",
+   "off": "0x03EB",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "安いな#お札より肩叩きだろう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0013",
+   "off": "0x0407",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ありがたーいお札のわりに安いな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0014",
+   "off": "0x042F",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「そーか？　もうちょっと値上げしたほうがご利益ありそうかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0015",
+   "off": "0x0475",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「いいわよ。１枚ちょうだい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0016",
+   "off": "0x0497",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「まいどおおきに！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0017",
+   "off": "0x04B1",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0018",
+   "off": "0x04C3",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「あれ！？　本当に肩が軽くなった！　すっごーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0019",
+   "off": "0x04FB",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「せやろ！　せやろ！　はい、２０００円！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0020",
+   "off": "0x052B",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「えー！　いきなり値上げしてるー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0021",
+   "off": "0x0555",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ちょっと{surname}！　アンタが余計なこと言うからだぞ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0022",
+   "off": "0x058C",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（まさか効果があるとは‥‥もしかしてお札の裏に湿布でも貼ってるんじゃないのか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0023",
+   "off": "0x05E2",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『怪しいお札より肩叩きのほうが確実に効果あると思うけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0024",
+   "off": "0x0620",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ふん、信心の薄いこめんとやなあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0025",
+   "off": "0x0648",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「それもそうね‥‥じゃあ軽くマッサージしてよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0026",
+   "off": "0x067C",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『了解。こう見えてもマッサージは得意なんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0027",
+   "off": "0x06AE",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}トン、トン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0028",
+   "off": "0x06BC",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}モミモミ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0029",
+   "off": "0x06C8",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どう？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0030",
+   "off": "0x06D8",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ん‥‥あんまし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0031",
+   "off": "0x06F0",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「せやからウチに任せておけばええんやって！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0032",
+   "off": "0x0722",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お札じゃ肩こりは取れないでしょ。磁気でも出るわけ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0033",
+   "off": "0x075E",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ウチのお札は医薬部外品と違うわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV041/0034",
+   "off": "0x0788",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あー！　だから都会の人間はー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

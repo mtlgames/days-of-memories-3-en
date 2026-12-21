@@ -1,0 +1,442 @@
+{
+ "file": "9/snr/EV039.sbd",
+ "size": 2048,
+ "code_end": "0x0180",
+ "pool_size": 1664,
+ "entries": [
+  {
+   "id": "9/EV039/0000",
+   "off": "0x0180",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そういや今年は冬服一着も買ってないな。少し見て行くか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0001",
+   "off": "0x01C2",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「よう。お前も買い物か？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0002",
+   "off": "0x01E2",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どーも。まあ、そんなところだよ。ロックも冬服探し？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0003",
+   "off": "0x021E",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「オレは同居人の服を買いに来たんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0004",
+   "off": "0x0248",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 99,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「一緒に住んでるヤツが服に無頓着すぎてさ、オレが買ってやるまでいつも同じレパートリーなんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0005",
+   "off": "0x02AC",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（やけにうれしそうに話すな。まさかロックの同居人って‥‥女性？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0006",
+   "off": "0x02F2",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「あー！　あんたは！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0007",
+   "off": "0x030E",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「楓（かえで）はん！　楓はんやないか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0008",
+   "off": "0x033C",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「え‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0009",
+   "off": "0x034E",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「こんなところで会うなんてなー！　お兄さんとはもう仲直りしたんかー？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0010",
+   "off": "0x039A",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「悪いけど、人違いだ。オレには兄なんていない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0011",
+   "off": "0x03CE",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "楓って誰？#本当に人違い？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0012",
+   "off": "0x03E8",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃん。楓って誰？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0013",
+   "off": "0x040A",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「京都の知り合いや。よくウチと遊んでくれてなー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0014",
+   "off": "0x0440",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「金髪赤目の優男。ふだんは大人しいんやけど、本気になったら暴走気味なくらい熱くなる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0015",
+   "off": "0x049A",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あれはたぶん血筋のせいやな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0016",
+   "off": "0x04BE",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「‥‥びっくりするくらいそっくりだな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0017",
+   "off": "0x04EA",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あ！　これはあれか！　どっぺるげんがー、ちゅう奴か！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0018",
+   "off": "0x0528",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「たしかこういうのって、３人見つけたら死ぬんやったっけ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0019",
+   "off": "0x0568",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それは本人が見たらじゃなかったっけ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0020",
+   "off": "0x0596",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『本当に人違い？　名前の聞き違いとか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0021",
+   "off": "0x05C6",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「なんでそうなるんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0022",
+   "off": "0x05E4",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、ロックに似た人なんてそうそういないでしょ。金髪の美男子だよ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0023",
+   "off": "0x0630",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「ヘンな言い方するなよ。オレに似ている奴なんてそこらへんにいるさ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0024",
+   "off": "0x0678",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「うーん。それにしてもそっくりさんやなあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0025",
+   "off": "0x06A8",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「よっしゃ、これもなにかの縁や。友だちになろうや、ロックくん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0026",
+   "off": "0x06EE",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「あ、ああ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0027",
+   "off": "0x0704",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「とりあえず団子いっしょに食お！　楓はんはよくウチに団子おごってくれたんや！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0028",
+   "off": "0x0758",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「‥‥って、それはオレがおごるって意味か？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0029",
+   "off": "0x078A",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「細かいこと気にしたらハゲるでー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV039/0030",
+   "off": "0x07B4",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（たぶんその楓って人も、あかりちゃんにおごらされていたんだろうな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

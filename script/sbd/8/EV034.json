@@ -1,0 +1,190 @@
+{
+ "file": "8/snr/EV034.sbd",
+ "size": 757,
+ "code_end": "0x00A6",
+ "pool_size": 591,
+ "entries": [
+  {
+   "id": "8/EV034/0000",
+   "off": "0x00A6",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『くそ、今日はカツサンド買い逃しちまった‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0001",
+   "off": "0x00DA",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「いつも食べてるだろ。１日ぐらいガマンしろよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0002",
+   "off": "0x010E",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ロックはいつも冷めてんなぁ～。熱くなるものとか、ないのかよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0003",
+   "off": "0x0152",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「{given}はなにに熱くなってるんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0004",
+   "off": "0x0177",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺は‥‥日々熱く生きてんだよ！　男なら当然だろぉ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0005",
+   "off": "0x01B3",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「{given}は単純バカでいいな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0006",
+   "off": "0x01D0",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだよ、その言い方！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0007",
+   "off": "0x01F0",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「本当に羨ましいんだよ。俺は‥‥この場所も苦手だし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0008",
+   "off": "0x022A",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『学校が？　イヤなことでもあるのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0009",
+   "off": "0x0254",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「{given}のことは好きだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0010",
+   "off": "0x026F",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「でも、他のヤツらはケンカっぱやくて野蛮だし、女もいるし‥‥あいつもいる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0011",
+   "off": "0x02BF",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あいつ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV034/0012",
+   "off": "0x02D1",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:36}{c1B}「なんでもない。気にするなよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

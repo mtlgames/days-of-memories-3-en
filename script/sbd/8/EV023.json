@@ -1,0 +1,288 @@
+{
+ "file": "8/snr/EV023.sbd",
+ "size": 1383,
+ "code_end": "0x012F",
+ "pool_size": 1080,
+ "entries": [
+  {
+   "id": "8/EV023/0000",
+   "off": "0x012F",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「他の先生もみな心配しとるで。悩みごとでもあるんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0001",
+   "off": "0x016B",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「悩みなどありません。私はすべて受け入れております」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0002",
+   "off": "0x01A5",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「よぅわからんやっちゃな。成績もええし、あとは友達作るだけやろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0003",
+   "off": "0x01EB",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私はひとりで生きていきます‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0004",
+   "off": "0x0213",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「おっ、ええところに来たやないか、{given}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0005",
+   "off": "0x023E",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「おまえはシャオロンちゃんの友達になってやれるやろ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0006",
+   "off": "0x027A",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ、俺？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0007",
+   "off": "0x028C",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 19,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "なります#なってます",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0008",
+   "off": "0x02A0",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まー、同じクラスだし、なれますけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0009",
+   "off": "0x02CC",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そんな‥‥先生に命令された友人になど、なれません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0010",
+   "off": "0x0306",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「うっ‥‥そ、それもそやな。でも、{given}はええヤツやで？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0011",
+   "off": "0x0341",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「顔が困っております。私の存在がいかに迷惑かなど、わかっています」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0012",
+   "off": "0x0389",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「{given}！　なんで女の子の前で困った顔なんか見せるんや！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0013",
+   "off": "0x03C4",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『えぇ！？　なんで俺が怒られてんですかぁ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0014",
+   "off": "0x03F8",
+   "ptr": [
+    "0x00EA"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『もうなってると思ってるけど。そうだろ？　シャオロン』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0015",
+   "off": "0x0434",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「え！？　そんな、私と友達など‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0016",
+   "off": "0x045E",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おまえがどう思ってようが、俺はそう思ってるぜ。俺じゃイヤなのかよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0017",
+   "off": "0x04A8",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そんな、イヤなど‥‥めっそうもございません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0018",
+   "off": "0x04DC",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「よく言ったで、{given}。それでこそ男や！　ナニワの根性や！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV023/0019",
+   "off": "0x0519",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ナニワは知らねぇけど、友だちは教師に命令されてなるもんじゃねぇからな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

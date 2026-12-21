@@ -1,0 +1,792 @@
+{
+ "file": "7/snr/EV146.sbd",
+ "size": 3058,
+ "code_end": "0x03D2",
+ "pool_size": 2080,
+ "entries": [
+  {
+   "id": "7/EV146/0000",
+   "off": "0x03D2",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「すごいわね。鳥居もこんなに並ぶと壮観だわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0001",
+   "off": "0x0404",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0002",
+   "off": "0x0412",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「なんかドミノ倒しをしたくなるね～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0003",
+   "off": "0x043C",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（やりかねんな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0004",
+   "off": "0x0456",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「やめなさい。アンヘル。うちの高校が京都出入り禁止になるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0005",
+   "off": "0x0498",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだ、やめろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0006",
+   "off": "0x04B0",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「うう～。この欲求をおさえるのは難しいにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0007",
+   "off": "0x04E4",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:11}{c1B}「おい、おまえら。ちょっとどいてくれ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0008",
+   "off": "0x0510",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:11}{c1B}「これから撮影を始める！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0009",
+   "off": "0x0530",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（また撮影隊か。よくよく縁があるな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0010",
+   "off": "0x055A",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アタシたちが先なのにゃ。この鳥居を倒すのは譲れないにゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0011",
+   "off": "0x059A",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「おいおい、鳥居を倒すなんて聞いてないぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0012",
+   "off": "0x05CA",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:11}{c1B}「倒すか。それはこのバカ女が言ってるだけだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0013",
+   "off": "0x05FC",
+   "ptr": [
+    "0x0100"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「小次郎の用意が整ったぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0014",
+   "off": "0x061C",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:11}{c1B}「用意！スタート！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0015",
+   "off": "0x0638",
+   "ptr": [
+    "0x012A"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「ううむ。どちらに行けばよい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0016",
+   "off": "0x065C",
+   "ptr": [
+    "0x0130"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんだ。鳥居の道を右か左へ行くかで迷っている演技か？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0017",
+   "off": "0x069A",
+   "ptr": [
+    "0x014E"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「さっさと決めろ！　そんなに悩んでいたら助けられるものも助からんぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0018",
+   "off": "0x06E4",
+   "ptr": [
+    "0x0154"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「‥‥わかっている」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0019",
+   "off": "0x06FE",
+   "ptr": [
+    "0x0172"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「気が向いたほうでかまわんのだがなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0020",
+   "off": "0x072A",
+   "ptr": [
+    "0x0178"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0021",
+   "off": "0x073C",
+   "ptr": [
+    "0x018D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アタシ、手伝ってくる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0022",
+   "off": "0x075A",
+   "ptr": [
+    "0x01AB"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「なに言ってるの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0023",
+   "off": "0x0774",
+   "ptr": [
+    "0x01B1"
+   ],
+   "raw_len": 33,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "アンヘルを止める#アンヘルをあおる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0024",
+   "off": "0x0796",
+   "ptr": [
+    "0x01CA"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『やめろ。もうすぐ終わる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0025",
+   "off": "0x07B6",
+   "ptr": [
+    "0x01D9"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「つまらないにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0026",
+   "off": "0x07D0",
+   "ptr": [
+    "0x01DF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「‥‥じゃあ、応援だけしてきていい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0027",
+   "off": "0x07FC",
+   "ptr": [
+    "0x01E5"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいわけないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0028",
+   "off": "0x0816",
+   "ptr": [
+    "0x0203"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「まったく、困った生徒ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0029",
+   "off": "0x0836",
+   "ptr": [
+    "0x0209"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まったく』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0030",
+   "off": "0x0848",
+   "ptr": [
+    "0x020F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「でも、ありがとう。アンヘルを止めてくれて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0031",
+   "off": "0x087A",
+   "ptr": [
+    "0x0215"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥いや、俺は自分に厄介事がこないようにしただけだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0032",
+   "off": "0x08BA",
+   "ptr": [
+    "0x021B"
+   ],
+   "raw_len": 96,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}君らしいわね。でもあなたの行動で嬉しくなる人がたくさんいること‥‥覚えておいてほしいわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0033",
+   "off": "0x091B",
+   "ptr": [
+    "0x0221"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥先生‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0034",
+   "off": "0x0931",
+   "ptr": [
+    "0x0246"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘル、手伝ってやれば？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0035",
+   "off": "0x0955",
+   "ptr": [
+    "0x0267"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「オッケ―」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0036",
+   "off": "0x0967",
+   "ptr": [
+    "0x026D"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ちょっと、{surname}君、あおってどうするの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0037",
+   "off": "0x0994",
+   "ptr": [
+    "0x028B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「聞こえておるのだろう。小次郎」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0038",
+   "off": "0x09BA",
+   "ptr": [
+    "0x0291"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「待て、幻十郎」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0039",
+   "off": "0x09D0",
+   "ptr": [
+    "0x02A6"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「疾空殺ッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0040",
+   "off": "0x09E4",
+   "ptr": [
+    "0x02BE"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ジャキーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0041",
+   "off": "0x09F2",
+   "ptr": [
+    "0x02EE"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「いやっほー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0042",
+   "off": "0x0A08",
+   "ptr": [
+    "0x030C"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ドシーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0043",
+   "off": "0x0A14",
+   "ptr": [
+    "0x0312"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（鳥居に蹴りをいれるアンヘルもアンヘルだけど）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0044",
+   "off": "0x0A48",
+   "ptr": [
+    "0x0318"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（あの侍、鳥居を斬っちまったよ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0045",
+   "off": "0x0A6E",
+   "ptr": [
+    "0x032D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「こっちに進むぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0046",
+   "off": "0x0A86",
+   "ptr": [
+    "0x034B"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「おうよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0047",
+   "off": "0x0A96",
+   "ptr": [
+    "0x0351"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「ああ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0048",
+   "off": "0x0AA4",
+   "ptr": [
+    "0x0372"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「手伝ってきたにゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0049",
+   "off": "0x0ABE",
+   "ptr": [
+    "0x0378"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ、なんかうまくコラボしてた』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0050",
+   "off": "0x0AE6",
+   "ptr": [
+    "0x0396"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「どうすんのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0051",
+   "off": "0x0AFE",
+   "ptr": [
+    "0x039C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘルのせいじゃない。鳥居を倒したのはあいつらだし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0052",
+   "off": "0x0B3C",
+   "ptr": [
+    "0x03AB"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それはそうだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0053",
+   "off": "0x0B56",
+   "ptr": [
+    "0x03B1"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「はあ、来年の修学旅行先が京都じゃなかったらアンヘルのせいよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0054",
+   "off": "0x0B9A",
+   "ptr": [
+    "0x03C9"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「でも、鳥居を斬ったのアイツラだもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV146/0055",
+   "off": "0x0BC6",
+   "ptr": [
+    "0x03CF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「たしかに、それはそうだけど‥‥ハア」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

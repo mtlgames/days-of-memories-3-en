@@ -1,0 +1,232 @@
+{
+ "file": "7/snr/EV210.sbd",
+ "size": 869,
+ "code_end": "0x00F9",
+ "pool_size": 620,
+ "entries": [
+  {
+   "id": "7/EV210/0000",
+   "off": "0x00F9",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はぁ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0001",
+   "off": "0x010B",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}バシッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0002",
+   "off": "0x0115",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『イタッ！　なんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0003",
+   "off": "0x0131",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「何ジジィみたいにため息ついてんのさ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0004",
+   "off": "0x015F",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺は、おまえほどの体力は持ち合わせてないんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0005",
+   "off": "0x0195",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アタシの元気、わけてあげよっか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0006",
+   "off": "0x01BF",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "わけてくれ#やめておく",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0007",
+   "off": "0x01D5",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『わけれるもんならな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0008",
+   "off": "0x01F1",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ンじゃ、ハイ‥‥アタシの熱いキッス‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0009",
+   "off": "0x0221",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『！！　おい、近づくなっ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0010",
+   "off": "0x0241",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あり？　期待してたんじゃなかったの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0011",
+   "off": "0x026F",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥おまえの相手をした俺がバカだった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0012",
+   "off": "0x029D",
+   "ptr": [
+    "0x00D2"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『よけいに吸い取られそうだから、やめとく』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0013",
+   "off": "0x02CD",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「にゃはは～、そうかも～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0014",
+   "off": "0x02ED",
+   "ptr": [
+    "0x00E7"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『元気なのはいいけど、ヘンなもめごと起こすなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV210/0015",
+   "off": "0x0323",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ヤダな～。アンヘルちゃんが野蛮なことするわけないでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

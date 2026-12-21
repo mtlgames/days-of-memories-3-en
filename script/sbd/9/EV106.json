@@ -1,0 +1,1338 @@
+{
+ "file": "9/snr/EV106.sbd",
+ "size": 6234,
+ "code_end": "0x04C8",
+ "pool_size": 5010,
+ "entries": [
+  {
+   "id": "9/EV106/0000",
+   "off": "0x04C8",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『泣いても笑っても、今日が最終日だ。なんとしても牙刀先生を捕まえよう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0001",
+   "off": "0x0516",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん！　絶対に捕まえてみせるんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0002",
+   "off": "0x0546",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしに不可能なことなどありません。お遊びはここまでですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0003",
+   "off": "0x058C",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「いくらあの男でも、お兄様には敵わないはず」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0004",
+   "off": "0x05BE",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「{surname}！　お兄様の班と連携して、あの男を叩き潰しましょう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0005",
+   "off": "0x05FD",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お、おお‥‥。言葉は乱暴だけど、他の班とタッグを組むのはいいアイデアだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0006",
+   "off": "0x064F",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「当然！　王に頭を垂れない下民など、首ちょんぱですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0007",
+   "off": "0x068D",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だから、言い方が物騒なんだって‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0008",
+   "off": "0x06B9",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「でもあの先生、話せばわかってくれると思うんだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0009",
+   "off": "0x06F3",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうは言っても、素直に捕まってくれるような人でもないだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0010",
+   "off": "0x0737",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「それはそうなんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0011",
+   "off": "0x0759",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（やけに食い下がるな。やっぱり気になってるんだな、牙刀先生のこと‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0012",
+   "off": "0x07A5",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 105,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（アーデルハイドが牙刀先生に対抗できるかどうかわからないし、こっちに賭けるのもひとつの手だよな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0013",
+   "off": "0x080F",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる、牙刀先生を説得する自信があるのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0014",
+   "off": "0x0843",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0015",
+   "off": "0x0853",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うむむむ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0016",
+   "off": "0x0869",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 43,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ほたるの笑顔に賭ける#アーデルハイドに任せる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0017",
+   "off": "0x0895",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（この自信がかえって怖くもあるんだけど‥‥ええい、ままよ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0018",
+   "off": "0x08D7",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『わかった、そのほがらかな笑顔に任せる！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0019",
+   "off": "0x0907",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「了解！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0020",
+   "off": "0x0917",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『さて‥‥鬼が出るか蛇が出るか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0021",
+   "off": "0x093D",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「牙刀先生。私たちは暴力による解決を望んでいません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0022",
+   "off": "0x0977",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「どうか、話し合いで決着をつけることはできませんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0023",
+   "off": "0x09B3",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「話し合いか。好きにするがいい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0024",
+   "off": "0x09D9",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「それで俺が覇天高校まで連れて行かれる気になったら、そうしてやろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0025",
+   "off": "0x0A23",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「仮に暴力を振るうことになった場合、牙刀先生はかわいい教え子を殴ることになります」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0026",
+   "off": "0x0A7B",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「心は痛まないんですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0027",
+   "off": "0x0A9B",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「他人を殴って痛みを感じるわけがあるまい。感じるとしたら、殴った拳の疼きくらいだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0028",
+   "off": "0x0AF3",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「人は皆、自分の痛みと喜びのことしか理解できないものだ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0029",
+   "off": "0x0B35",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 74,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「{surname}。こんなことをしている間にでも、援軍を呼んだ方が確実ではなくて？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0030",
+   "off": "0x0B80",
+   "ptr": [
+    "0x016D"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まあまあ。そういう争いを避けられるかどうかを今試しているわけだからさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0031",
+   "off": "0x0BCE",
+   "ptr": [
+    "0x0173"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（たしかに、戦わなくて済むなら、それに越したことはない‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0032",
+   "off": "0x0C10",
+   "ptr": [
+    "0x0179"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（でも、避けては通れない戦いっていうのもあるんじゃないのか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0033",
+   "off": "0x0C54",
+   "ptr": [
+    "0x0188"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「お待たせしました」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0034",
+   "off": "0x0C6E",
+   "ptr": [
+    "0x018E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、うん。どうだった？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0035",
+   "off": "0x0C8E",
+   "ptr": [
+    "0x0194"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「はい。一緒に覇天高校まで行ってくれるって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0036",
+   "off": "0x0CC0",
+   "ptr": [
+    "0x019A"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『やっぱり‥‥残念だったねって、えええええええっ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0037",
+   "off": "0x0CFC",
+   "ptr": [
+    "0x01B2"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「ねっ？　ほたるの言う通りだったでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0038",
+   "off": "0x0D2C",
+   "ptr": [
+    "0x01D0"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「むぅ‥‥こんなはずでは‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0039",
+   "off": "0x0D50",
+   "ptr": [
+    "0x01D6"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（首をひねってる。うまく言いくるめられた感が満載だ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0040",
+   "off": "0x0D8A",
+   "ptr": [
+    "0x01DC"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる。いったいどんな方法で牙刀先生を言いくるめたんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0041",
+   "off": "0x0DCC",
+   "ptr": [
+    "0x01E2"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん‥‥。牙刀先生ってね、お兄ちゃんとそっくりの雰囲気の人なんだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0042",
+   "off": "0x0E1A",
+   "ptr": [
+    "0x01E8"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0043",
+   "off": "0x0E28",
+   "ptr": [
+    "0x01F7"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「お兄ちゃん、口ゲンカには弱かったから‥‥最後はいつもほたるのわがままを聞いてくれたの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0044",
+   "off": "0x0E86",
+   "ptr": [
+    "0x01FD"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「だから、もしかしてと思って、同じ方法で説得したんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0045",
+   "off": "0x0EC2",
+   "ptr": [
+    "0x0203"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『この甘え上手‥‥！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0046",
+   "off": "0x0EDE",
+   "ptr": [
+    "0x0215"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}こうして、僕たちは見事課題をクリアして‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0047",
+   "off": "0x0F0C",
+   "ptr": [
+    "0x021B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}明日のパーティーに参加できることになった。{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0048",
+   "off": "0x0F3A",
+   "ptr": [
+    "0x0237"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『文武両道のスーパーエリート、アーデルハイドなら牙刀先生に対抗できるかもしれないな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0049",
+   "off": "0x0F98",
+   "ptr": [
+    "0x023D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『よし、彼に頼もう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0050",
+   "off": "0x0FB4",
+   "ptr": [
+    "0x025E"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ということなんだ。頼めるかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0051",
+   "off": "0x0FE0",
+   "ptr": [
+    "0x026D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「わかった。私の力が友人と妹の役に立つのであれば、喜んで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0052",
+   "off": "0x1020",
+   "ptr": [
+    "0x0273"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ためらいなく引き受けてくれたなあ‥‥罪悪感すら覚えるほどに）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0053",
+   "off": "0x1064",
+   "ptr": [
+    "0x0279"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あのさ、相手は牙刀先生だよ？　あの、鬼のように強い‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0054",
+   "off": "0x10A4",
+   "ptr": [
+    "0x0288"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「わかっている。だから私を呼んだのだろう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0055",
+   "off": "0x10D6",
+   "ptr": [
+    "0x028E"
+   ],
+   "raw_len": 99,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「帝王学の一貫として、武術は修めている。争いごとは好きではないが、妹の頼みだ。断れないだろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0056",
+   "off": "0x113A",
+   "ptr": [
+    "0x0294"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（どうしてまた、同じ金持ち兄妹でこうも性格が違うのかね‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0057",
+   "off": "0x117C",
+   "ptr": [
+    "0x02B2"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ローズのためにがんばってね、お兄様」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0058",
+   "off": "0x11A8",
+   "ptr": [
+    "0x02B8"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「任せておけ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0059",
+   "off": "0x11BC",
+   "ptr": [
+    "0x02BE"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ、行こうか。先生は星翔学園にいるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0060",
+   "off": "0x11EE",
+   "ptr": [
+    "0x02E8"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「すさまじい覇気を感じるな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0061",
+   "off": "0x1210",
+   "ptr": [
+    "0x02EE"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え、そう？　僕にはなにも‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0062",
+   "off": "0x1236",
+   "ptr": [
+    "0x0315"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「ほう、助っ人は貴様か。ひさびさに骨のある戦いができそうだな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0063",
+   "off": "0x127A",
+   "ptr": [
+    "0x031B"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（うわ‥‥今度は僕にもはっきりわかるぞ。ものすごいプレッシャーだ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0064",
+   "off": "0x12C4",
+   "ptr": [
+    "0x032A"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「ゆくぞ、アーデルハイド・バーンシュタイン‥‥貴様の奥義を見せてみろ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0065",
+   "off": "0x1312",
+   "ptr": [
+    "0x0339"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「中国拳法の達人、牙刀‥‥勝てるだろうか、私が。だが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0066",
+   "off": "0x1352",
+   "ptr": [
+    "0x0348"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「行かせてもらう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0067",
+   "off": "0x136C",
+   "ptr": [
+    "0x0366"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ギイン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0068",
+   "off": "0x1378",
+   "ptr": [
+    "0x036C"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『う‥‥うわっ！　衝撃波！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0069",
+   "off": "0x139C",
+   "ptr": [
+    "0x0384"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ギイン！　ギイン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0070",
+   "off": "0x13B2",
+   "ptr": [
+    "0x038A"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『動きが目で追えない！　あちこちで衝撃波が発生してる！　なんてスピードと迫力なんだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0071",
+   "off": "0x140E",
+   "ptr": [
+    "0x0399"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「がんばって、お兄様！　バーンシュタインが地上最強であることを証明なさって！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0072",
+   "off": "0x1462",
+   "ptr": [
+    "0x039F"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ち、地上最強って‥‥恐ろしいプレッシャーかけられてるな、兄は』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0073",
+   "off": "0x14A8",
+   "ptr": [
+    "0x03A5"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「なにをおっしゃっているの？　お兄様が最強なのは当然のことですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0074",
+   "off": "0x14F2",
+   "ptr": [
+    "0x03AB"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、絶対にアーデルハイドはそんなこと当然だと思っちゃいない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0075",
+   "off": "0x1538",
+   "ptr": [
+    "0x03B1"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『妹の理想に応えるために、お兄さんがどれだけの努力を積み重ねたのかわかってるのか！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0076",
+   "off": "0x1594",
+   "ptr": [
+    "0x03C0"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥なんですの、あなたは。下民風情が、我が家系を侮辱するおつもり？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0077",
+   "off": "0x15E0",
+   "ptr": [
+    "0x03D8"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ギイン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0078",
+   "off": "0x15EC",
+   "ptr": [
+    "0x03DE"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0079",
+   "off": "0x15F8",
+   "ptr": [
+    "0x03F6"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ガガッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0080",
+   "off": "0x1604",
+   "ptr": [
+    "0x0405"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「キャアッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0081",
+   "off": "0x1618",
+   "ptr": [
+    "0x040B"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ってて‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0082",
+   "off": "0x162C",
+   "ptr": [
+    "0x0411"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥あなた、わたくしをかばって‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0083",
+   "off": "0x165A",
+   "ptr": [
+    "0x0444"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ギイン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0084",
+   "off": "0x1666",
+   "ptr": [
+    "0x0465"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「グッ‥‥。油断、したか‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0085",
+   "off": "0x168C",
+   "ptr": [
+    "0x046B"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「無理はなさらないでください、先生。勝負はつきました」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0086",
+   "off": "0x16C8",
+   "ptr": [
+    "0x0471"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あの牙刀先生に勝っちゃったよ。すごいよ、アーデルハイド！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0087",
+   "off": "0x170A",
+   "ptr": [
+    "0x0477"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「当然の結果‥‥とは言えないな。運にも助けられた」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0088",
+   "off": "0x1742",
+   "ptr": [
+    "0x048C"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いやー、さすがローズのお兄様だったよ‥‥って、どうしたの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0089",
+   "off": "0x1786",
+   "ptr": [
+    "0x0492"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなた、どうしてわたくしを‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0090",
+   "off": "0x17AE",
+   "ptr": [
+    "0x0498"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0091",
+   "off": "0x17BC",
+   "ptr": [
+    "0x04A7"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「な、なんでもありませんわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0092",
+   "off": "0x17DE",
+   "ptr": [
+    "0x04AD"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（なんだよ、いきなり‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0093",
+   "off": "0x17FE",
+   "ptr": [
+    "0x04BF"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}こうして、僕たちは見事課題をクリアして‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV106/0094",
+   "off": "0x182C",
+   "ptr": [
+    "0x04C5"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}明日のパーティーに参加できることになった。{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

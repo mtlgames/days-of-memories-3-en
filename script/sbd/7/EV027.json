@@ -1,0 +1,652 @@
+{
+ "file": "7/snr/EV027.sbd",
+ "size": 2613,
+ "code_end": "0x0264",
+ "pool_size": 2001,
+ "entries": [
+  {
+   "id": "7/EV027/0000",
+   "off": "0x0264",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（Ｋ´とウィップ先生‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0001",
+   "off": "0x0284",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんか親密そうだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0002",
+   "off": "0x02A0",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ちゃんと食べてるの？　やせ過ぎよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0003",
+   "off": "0x02CA",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「‥‥食べてる。甘いのが苦手なだけだ。太るよりはいいだろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0004",
+   "off": "0x030A",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「この前、Ｋ´に似合いそうなグラサンがある店を見つけたんだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0005",
+   "off": "0x0350",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「そうか。教えてくれ、今度行ってみる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0006",
+   "off": "0x037C",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんだＫ´のやつ、えらく素直だな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0007",
+   "off": "0x03A6",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それから勉強もちゃんとしてよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0008",
+   "off": "0x03CC",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「この間も鎮元斎の事をチンサイゲンって読んでたわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0009",
+   "off": "0x0406",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「‥‥思い出させるんじゃねえ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0010",
+   "off": "0x042A",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「勉強方法がわからないなら、いつでも聞いてくれればいいから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0011",
+   "off": "0x046C",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「別に個人レッスン代を取る気はないし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0012",
+   "off": "0x0498",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「ふたりっきりのときまで先生ぶるんじゃねえよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0013",
+   "off": "0x04CC",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それもそうだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0014",
+   "off": "0x04E6",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんか、意味深だな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0015",
+   "off": "0x0502",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 41,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "ウィップ先生に声をかける#そのまま立ち聞き",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0016",
+   "off": "0x052C",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ウィップ先生、修学旅行の役員のことで相談が』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0017",
+   "off": "0x0560",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ああ、{surname}くん。いいわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0018",
+   "off": "0x057F",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「じゃ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0019",
+   "off": "0x0591",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『Ｋ´と仲がいいんですか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0020",
+   "off": "0x05B3",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「問題児だからね。気にかけているだけよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0021",
+   "off": "0x05E1",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんな風にも見えなかったけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0022",
+   "off": "0x060B",
+   "ptr": [
+    "0x015B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「勘ぐりすぎね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0023",
+   "off": "0x0621",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どっちかっていうと、恋人同士でも通りそうだった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0024",
+   "off": "0x0659",
+   "ptr": [
+    "0x0170"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そこまで年下趣味はありません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0025",
+   "off": "0x067F",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それよりも、修学旅行の相談があるんでしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0026",
+   "off": "0x06B1",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『班の編成なんだけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0027",
+   "off": "0x06D1",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ウィップ先生から見れば、Ｋ´も俺も子供か）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0028",
+   "off": "0x0703",
+   "ptr": [
+    "0x0191"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（じゃあ、さっきの会話は深読みしすぎというわけだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0029",
+   "off": "0x073B",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「また黒くなったんじゃない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0030",
+   "off": "0x075F",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「焼きすぎると皮膚がんになるわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0031",
+   "off": "0x0787",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「文句は太陽に言え。勝手に焼けるんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0032",
+   "off": "0x07B5",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それから酒とタバコ、やってないでしょうね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0033",
+   "off": "0x07E9",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「見つかったら修学旅行いけなくなるから、そういうのはやめてよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0034",
+   "off": "0x082F",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんか、先生というよりは世話女房みたいだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0035",
+   "off": "0x0863",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「もうわかったから。うるせえよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0036",
+   "off": "0x0889",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（Ｋ´がこっちに来る）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0037",
+   "off": "0x08A5",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「‥‥おい、立ち聞きか？　いい趣味だな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0038",
+   "off": "0x08D3",
+   "ptr": [
+    "0x021F"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別に。出て行きにくかっただけだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0039",
+   "off": "0x08FB",
+   "ptr": [
+    "0x0225"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『仲がいいんだな、ウィップ先生と』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0040",
+   "off": "0x0923",
+   "ptr": [
+    "0x0234"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「なんだ、やきもちか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0041",
+   "off": "0x0941",
+   "ptr": [
+    "0x023A"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「あれはやめとけ。ムチで打たれるのが好きなマゾならいいが」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0042",
+   "off": "0x0981",
+   "ptr": [
+    "0x0240"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なにも言ってないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0043",
+   "off": "0x099F",
+   "ptr": [
+    "0x0246"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「ま、つまんねえことを勘ぐる暇があったらバンドに打ち込めよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0044",
+   "off": "0x09E1",
+   "ptr": [
+    "0x0255"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥言われなくてもやってるさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV027/0045",
+   "off": "0x0A07",
+   "ptr": [
+    "0x0261"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（どうも、うまくごまかされたような‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

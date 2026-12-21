@@ -1,0 +1,456 @@
+{
+ "file": "7/snr/EV188.sbd",
+ "size": 1570,
+ "code_end": "0x01B9",
+ "pool_size": 1129,
+ "entries": [
+  {
+   "id": "7/EV188/0000",
+   "off": "0x01B9",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ああ！　{surname}君ちょうどいいところにっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0001",
+   "off": "0x01E6",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ちょうどいいところ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0002",
+   "off": "0x0204",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「レオナちゃんにツンデレについて教えてって言ってるのに、教えてくれないの‥‥ぐすん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0003",
+   "off": "0x025E",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0004",
+   "off": "0x0270",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『とりあえずだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0005",
+   "off": "0x028C",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 45,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "無理強いは良くない#ツンデレは学ぶものじゃない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0006",
+   "off": "0x02BA",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『無理強いは良くないと思うぞ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0007",
+   "off": "0x02E0",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}レオナも困ってるみたいだし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0008",
+   "off": "0x0302",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ハッ！　そっかそうだよね。{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0009",
+   "off": "0x0324",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}ごごごごごめんねレオナちゃん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0010",
+   "off": "0x034C",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「そんなに謝らなくてもいいわ‥‥気にしてないもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0011",
+   "off": "0x0384",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ありがとー！　レオナちゃん優しいねっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0012",
+   "off": "0x03B4",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「優しい‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0013",
+   "off": "0x03CA",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「初めて‥‥言われたわ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0014",
+   "off": "0x03EC",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（レオナもあんな顔するんだな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0015",
+   "off": "0x0414",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんなに聞いても意味ないと思うぞ、神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0016",
+   "off": "0x0444",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ええっ！？　どどどどうして！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0017",
+   "off": "0x046C",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どうしてって‥‥ええと、そうだ。{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0018",
+   "off": "0x0494",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}ツンデレは学ぶものじゃないからだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0019",
+   "off": "0x04BC",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}シーン‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0020",
+   "off": "0x04CA",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（あれ‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0021",
+   "off": "0x04DE",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「すごい‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0022",
+   "off": "0x04F4",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0023",
+   "off": "0x0502",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「凄いよ{surname}君！　今の名言！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0024",
+   "off": "0x0521",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}ふかーーーーく心に響き渡ったよっ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0025",
+   "off": "0x0549",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}その言葉を胸に邁進していくねっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0026",
+   "off": "0x0571",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥あ、ああ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0027",
+   "off": "0x058B",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんかズレてるよな、神鷺って‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0028",
+   "off": "0x05B5",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 14,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「{surname}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0029",
+   "off": "0x05C4",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ん、なんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0030",
+   "off": "0x05D8",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「ツンデレって‥‥なにかしら‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV188/0031",
+   "off": "0x0600",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『さあ。俺にもよくわからん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

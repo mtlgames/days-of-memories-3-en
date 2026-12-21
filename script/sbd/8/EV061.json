@@ -1,0 +1,204 @@
+{
+ "file": "8/snr/EV061.sbd",
+ "size": 815,
+ "code_end": "0x00B5",
+ "pool_size": 634,
+ "entries": [
+  {
+   "id": "8/EV061/0000",
+   "off": "0x00B5",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あの、いろはさんは、どうしてガイドさんになったんですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0001",
+   "off": "0x00F7",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「理由ですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0002",
+   "off": "0x010D",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あ、俺もそれ知りたいかも！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0003",
+   "off": "0x0131",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「そうですね。色んな世界を見たかったからだと思います」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0004",
+   "off": "0x016D",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「色んな世界？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0005",
+   "off": "0x0183",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「はい。色々な場所へ行くことが楽しくて仕方ないのです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0006",
+   "off": "0x01BF",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「自分の力で移動するのは限界がありますから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0007",
+   "off": "0x01F1",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「バスだけじゃなくて、色んな乗り物があると思いますけど‥‥電車とか、飛行機とか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0008",
+   "off": "0x0247",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「おデンシャにおヒコーキですか！　今度調べてみますね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0009",
+   "off": "0x0283",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『けっこう世間知らずなんだなぁ、いろはさん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0010",
+   "off": "0x02B9",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「広い世界‥‥か」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0011",
+   "off": "0x02D1",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はるか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0012",
+   "off": "0x02E3",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「ううん。なんだか考えさせられちゃうなと思ったんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV061/0013",
+   "off": "0x031D",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まあな～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "file": "7/snr/EV178.sbd",
+ "size": 915,
+ "code_end": "0x0144",
+ "pool_size": 591,
+ "entries": [
+  {
+   "id": "7/EV178/0000",
+   "off": "0x0144",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「お風呂は行かないの？　歩いて疲れたでしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0001",
+   "off": "0x0176",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『気がむいたらな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0002",
+   "off": "0x018E",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「わたしたち、今から行くんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0003",
+   "off": "0x01B2",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ね、レオナ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0004",
+   "off": "0x01C8",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「ええ。誰かといっしょなのは恥ずかしいけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0005",
+   "off": "0x01FE",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥いっしょに行くのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0006",
+   "off": "0x021E",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 24,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「うん。{given}くんは？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0007",
+   "off": "0x0237",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 13,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "入る#入らない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0008",
+   "off": "0x0245",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃ‥‥入ろうかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0009",
+   "off": "0x0261",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「うん。入ってみて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0010",
+   "off": "0x027B",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『で、混浴？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0011",
+   "off": "0x028F",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0012",
+   "off": "0x02A1",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0013",
+   "off": "0x02B3",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『すいません。調子に乗りました』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0014",
+   "off": "0x02D9",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、フロは、いいや』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0015",
+   "off": "0x02F7",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ひょっとして、人と入るのが恥ずかしいの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0016",
+   "off": "0x0329",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そういうわけじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV178/0017",
+   "off": "0x0347",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「せっかくの旅行だもの。すみずみまで体験しないと、もったいないわよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "file": "7/snr/EV220.sbd",
+ "size": 839,
+ "code_end": "0x00D6",
+ "pool_size": 625,
+ "entries": [
+  {
+   "id": "7/EV220/0000",
+   "off": "0x00D6",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「{given}、外にメシ食いに行こうぜ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0001",
+   "off": "0x00F9",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『さっき食べただろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0002",
+   "off": "0x0115",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あれくらいで足りるかよ。町へ降りて、たらふく食べるぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0003",
+   "off": "0x0153",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺はそんなこと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0004",
+   "off": "0x016F",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「とんだ野蛮人だな、キミたちは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0005",
+   "off": "0x0195",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アッシュ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0006",
+   "off": "0x01A7",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「おまえは行かなくていいのか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0007",
+   "off": "0x01CD",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ボクの繊細な胃袋を、キミのと同じにしないでくれ。結構だよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0008",
+   "off": "0x020F",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「食が細いから、いつも青ッチロい顔してんだな、おまえ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0009",
+   "off": "0x024B",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「この美しい顔を、青ッチロいだって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0010",
+   "off": "0x0277",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ふたりとも、口論はそれくらいで‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0011",
+   "off": "0x02A3",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「栄養のあるもん食べたら、服もマトモなのが作れるぞ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0012",
+   "off": "0x02DF",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ボ、ボクの服を侮辱したな？　許さないぞ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV220/0013",
+   "off": "0x0313",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どうして京都に来てまで、みにくい争いを‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

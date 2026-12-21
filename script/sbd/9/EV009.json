@@ -1,0 +1,428 @@
+{
+ "file": "9/snr/EV009.sbd",
+ "size": 1928,
+ "code_end": "0x0162",
+ "pool_size": 1574,
+ "entries": [
+  {
+   "id": "9/EV009/0000",
+   "off": "0x0162",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うん？　飛行船になにか運び込まれている‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0001",
+   "off": "0x0196",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「{surname}か。ちょうどいいところに来たな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0002",
+   "off": "0x01BF",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そうですわね。本当、運のいい男」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0003",
+   "off": "0x01E7",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥と、言うと？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0004",
+   "off": "0x0201",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「喜びなさい。あなたにスカイノアに足を踏み入れる栄誉を与えます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0005",
+   "off": "0x0247",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えっ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0006",
+   "off": "0x0259",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ローズが“特権階級の象徴”と自慢してはばからない飛行船、スカイノア‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0007",
+   "off": "0x02A9",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（下民扱いしている僕を乗せてくれるなんて、いったいどういうつもりだ？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0008",
+   "off": "0x02F5",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「私は以前から{surname}をスカイノアに招待したいと思っていた」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0009",
+   "off": "0x0330",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「キミさえ良ければ、今から出発しようと思うが‥‥どうだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0010",
+   "off": "0x0370",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "喜んで！#遠慮する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0011",
+   "off": "0x0382",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『こんな申し出、二度とないかもしれないからな。喜んでお呼ばれするよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0012",
+   "off": "0x03CC",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「では、お乗りなさい。お兄様、早く出発しましょう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0013",
+   "off": "0x0406",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「わかった。行こうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0014",
+   "off": "0x0422",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『こ、ここがスカイノアか‥‥空飛ぶＶＩＰルームだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0015",
+   "off": "0x0460",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それで、これからなにが始まるの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0016",
+   "off": "0x048A",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「‥‥そろそろだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0017",
+   "off": "0x04A2",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「さぁ、高らかに鳴り響け！　わたくしたちの福音よ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0018",
+   "off": "0x04DC",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『この音色は‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0019",
+   "off": "0x04F6",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「グランドピアノだ。ローズが以前からほしがっていてな。観客は１人でも多いほうがいい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0020",
+   "off": "0x0550",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なるほど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0021",
+   "off": "0x0566",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ものすごい腕前だ。聴いていると魂を吸い込まれてしまいそうな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0022",
+   "off": "0x05AE",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ここまで弾けるようになるには、毎日相当な練習が必要だろう）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0023",
+   "off": "0x05F0",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ローズっていつも偉そうにしてるけど、陰で努力してるんだろうな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0024",
+   "off": "0x063A",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥あー、今日はいいや。なんか嫌な予感がするし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0025",
+   "off": "0x0672",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そうか？　まあ、無理にとは言わないが」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0026",
+   "off": "0x06A0",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「行きましょう、お兄様。わたくしにはお兄様がいれば十分ですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0027",
+   "off": "0x06E4",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「バカな男。あなたのような下々の者には、人生を３周しても巡り合えない幸運でしたのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0028",
+   "off": "0x073E",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV009/0029",
+   "off": "0x0750",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ひょっとして、もったいないことしたのかな？　僕』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

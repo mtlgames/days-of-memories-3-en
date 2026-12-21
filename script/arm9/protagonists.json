@@ -1,0 +1,94 @@
+{
+ "entries": [
+  {
+   "id": "protag/7/surname",
+   "ptr": [
+    "0x0202638C",
+    "0x020268A8",
+    "0x0202B658"
+   ],
+   "off": "0x020392E8",
+   "raw_len": 4,
+   "group": "protagonist",
+   "jp": "仙道",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 7 default surname (Sendou); 8-byte RAM buf 0x02246398"
+  },
+  {
+   "id": "protag/7/given",
+   "ptr": [
+    "0x02026398",
+    "0x020268B8",
+    "0x0202B64C"
+   ],
+   "off": "0x020392E4",
+   "raw_len": 2,
+   "group": "protagonist",
+   "jp": "葵",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 7 default given name (Aoi); 8-byte RAM buf 0x022463A0"
+  },
+  {
+   "id": "protag/8/surname",
+   "ptr": [
+    "0x02026390",
+    "0x020268AC",
+    "0x0202AE00"
+   ],
+   "off": "0x020392BC",
+   "raw_len": 4,
+   "group": "protagonist",
+   "jp": "周防",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 8 default surname (Suou)"
+  },
+  {
+   "id": "protag/8/given",
+   "ptr": [
+    "0x0202639C",
+    "0x020268BC",
+    "0x0202ADF4"
+   ],
+   "off": "0x020392B4",
+   "raw_len": 4,
+   "group": "protagonist",
+   "jp": "順平",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 8 default given name (Junpei)"
+  },
+  {
+   "id": "protag/9/surname",
+   "ptr": [
+    "0x02026388",
+    "0x020268A4",
+    "0x0202BE5C"
+   ],
+   "off": "0x02039B20",
+   "raw_len": 4,
+   "group": "protagonist",
+   "jp": "香坂",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 9 default surname (Kousaka)"
+  },
+  {
+   "id": "protag/9/given",
+   "ptr": [
+    "0x02026394",
+    "0x020268B4",
+    "0x0202BE50"
+   ],
+   "off": "0x02039B18",
+   "raw_len": 4,
+   "group": "protagonist",
+   "jp": "篤志",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 9 default given name (Atsushi)"
+  }
+ ]
+}

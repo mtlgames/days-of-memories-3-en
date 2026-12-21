@@ -1,0 +1,218 @@
+{
+ "file": "7/snr/EV211.sbd",
+ "size": 838,
+ "code_end": "0x00DB",
+ "pool_size": 619,
+ "entries": [
+  {
+   "id": "7/EV211/0000",
+   "off": "0x00DB",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃんは告白しないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0001",
+   "off": "0x00FC",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥なにが？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0002",
+   "off": "0x0116",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「修学旅行っつったら、ひと組かふた組カップルできるのが恒例じゃん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0003",
+   "off": "0x0160",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんな恒例、知らん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0004",
+   "off": "0x017C",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「さては、度胸がないなー？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0005",
+   "off": "0x019E",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 9,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "ない#ある",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0006",
+   "off": "0x01A8",
+   "ptr": [
+    "0x0077"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんな恥ずかしい度胸は持ってないし、いらない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0007",
+   "off": "0x01DE",
+   "ptr": [
+    "0x0086"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「告白は恥ずかしいことじゃないでしょ？　勇気はいるけど、大事なことだぞ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0008",
+   "off": "0x022E",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『わざわざ修学旅行ですることじゃないだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0009",
+   "off": "0x0260",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「恥ずかしいと思ってるようじゃ、マダマダだにゃー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0010",
+   "off": "0x0298",
+   "ptr": [
+    "0x00AE"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『度胸ならある』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0011",
+   "off": "0x02AE",
+   "ptr": [
+    "0x00BD"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ほんとに？　なら、いつでもOKだぞ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0012",
+   "off": "0x02DA",
+   "ptr": [
+    "0x00C3"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0013",
+   "off": "0x02E8",
+   "ptr": [
+    "0x00D2"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アンヘルちゃんは、24時間受け入れるから！　ほら、ドーンと！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV211/0014",
+   "off": "0x032C",
+   "ptr": [
+    "0x00D8"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おまえ限定か‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

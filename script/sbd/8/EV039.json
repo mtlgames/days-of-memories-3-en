@@ -1,0 +1,316 @@
+{
+ "file": "8/snr/EV039.sbd",
+ "size": 1289,
+ "code_end": "0x0120",
+ "pool_size": 1001,
+ "entries": [
+  {
+   "id": "8/EV039/0000",
+   "off": "0x0120",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『腹減った‥‥。誰かおかずでもめぐんでくれねぇかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0001",
+   "off": "0x015A",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「死にそうな顔して、どうしたッチ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0002",
+   "off": "0x0184",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ユリぃぃぃ、うまそうな弁当持ってるじゃねぇか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0003",
+   "off": "0x01BC",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「えー、食べたいの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0004",
+   "off": "0x01D8",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『くれくれ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0005",
+   "off": "0x01EC",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「しかたないなぁ、はい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0006",
+   "off": "0x020A",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}もぐもぐ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0007",
+   "off": "0x021A",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うめぇ！　この世のなによりもうめぇ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0008",
+   "off": "0x0248",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "手作りか？#母親が作ったのか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0009",
+   "off": "0x0266",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『これ、ひょっとしてユリの手作りか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0010",
+   "off": "0x0292",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「えへ‥‥そうだといいんだけど、実はお母さんが作ってくれたんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0011",
+   "off": "0x02D8",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだ、母親か』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0012",
+   "off": "0x02F0",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「でも、半分は自分で作ったんだよ。こう見えても、家事は得意なんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0013",
+   "off": "0x033E",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へぇ、空手ばっかやってるんじゃないんだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0014",
+   "off": "0x0370",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あたりまえでしょ！　レディに失礼だよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0015",
+   "off": "0x03A0",
+   "ptr": [
+    "0x00E7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お母さんが毎日作ってくれてるのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0016",
+   "off": "0x03CC",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「うん。お母さんの料理は絶品でしょ。でも、アタシも家事するんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0017",
+   "off": "0x0416",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「うちは大飯食らいが２人いるからねー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0018",
+   "off": "0x0442",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『父さんと兄ちゃんか。ユリだって、そのうちのひとりだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0019",
+   "off": "0x0480",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「失礼しちゃう！　アタシは大飯食らいじゃなーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0020",
+   "off": "0x04B8",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『カロリーも取らないと、あのヒップアタックはできないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV039/0021",
+   "off": "0x04F8",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}ーー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "file": "7/snr/EV208.sbd",
+ "size": 1130,
+ "code_end": "0x0105",
+ "pool_size": 869,
+ "entries": [
+  {
+   "id": "7/EV208/0000",
+   "off": "0x0105",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほええええ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0001",
+   "off": "0x011D",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どうした？　なんかフラフラしてるみたいだけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0002",
+   "off": "0x0153",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君‥‥長風呂しすぎちゃったみたい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0003",
+   "off": "0x0182",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんでまた』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0004",
+   "off": "0x0196",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥痩せたかったんだもん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0005",
+   "off": "0x01BC",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『は！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0006",
+   "off": "0x01CC",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 45,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "今でも痩せてるのに#いきなり痩せるわけないのに",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0007",
+   "off": "0x01FA",
+   "ptr": [
+    "0x007D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんでまたそんな‥‥今でも痩せてるのに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0008",
+   "off": "0x022A",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ホント！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0009",
+   "off": "0x023E",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゅうぶん細いだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0010",
+   "off": "0x025A",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「でも、同じ身長なのに、１キロ重いんだよね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0011",
+   "off": "0x0290",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0012",
+   "off": "0x029E",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えっ！？　や、あの、双子のね、は、はるかより、私のほうが１キロ重いの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0013",
+   "off": "0x02EE",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ふーん‥‥。ま、１キロなんて別にたいして変わらないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0014",
+   "off": "0x032E",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ホラ、ジュースでも飲んでそこにしばらく座ってろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0015",
+   "off": "0x0366",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ありがとう。{surname}君って意外と優しいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0016",
+   "off": "0x0391",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『意外は余計だ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0017",
+   "off": "0x03AB",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なにやってるんだよ‥‥いきなり痩せるわけないんだからムチャすんなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0018",
+   "off": "0x03F7",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君には乙女心なんてわからないよっ！　もうっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0019",
+   "off": "0x042E",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}プイッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV208/0020",
+   "off": "0x0438",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（乙女心ねえ‥‥たしかに俺にはわからないな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

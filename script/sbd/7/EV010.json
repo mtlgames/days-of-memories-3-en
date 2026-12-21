@@ -1,0 +1,540 @@
+{
+ "file": "7/snr/EV010.sbd",
+ "size": 2209,
+ "code_end": "0x01D7",
+ "pool_size": 1738,
+ "entries": [
+  {
+   "id": "7/EV010/0000",
+   "off": "0x01D7",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（うわ。クーラのやつ、ウィップ先生にしなだれかかってるよ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0001",
+   "off": "0x0217",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（それ以上やるとムチで打たれるぞ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0002",
+   "off": "0x023F",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『クーラ、なにウィップ先生にベタついてんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0003",
+   "off": "0x0273",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「なあにぃ？　邪魔しにこないでよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0004",
+   "off": "0x029B",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別に邪魔するつもりはない。貸切りって書いてなかったろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0005",
+   "off": "0x02D9",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}くんの言うとおり。ここはみんなの図書室よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0006",
+   "off": "0x030C",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「セーラは{given}のことの方が好きなのね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0007",
+   "off": "0x0335",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「生徒はみんな大好きよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0008",
+   "off": "0x0353",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はあ、どうも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0009",
+   "off": "0x0369",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ひどーい！　セーラにとって、クーラはみんなと同じなの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0010",
+   "off": "0x03AB",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はいはい、わかったよ。いなくなればいいんだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0011",
+   "off": "0x03E3",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「あ、{surname}くん、待って。調べ物があるから来たんでしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0012",
+   "off": "0x041C",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「クーラのことはかまわなくていいから、ここにいなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0013",
+   "off": "0x0458",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "いや、いいです#じゃあ遠慮なく",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0014",
+   "off": "0x0476",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや。いいんです』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0015",
+   "off": "0x0490",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「そうそう。{given}に図書室なんて、似合わないしね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0016",
+   "off": "0x04C3",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そんなことないわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0017",
+   "off": "0x04DF",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}くんはもっと本を読めば、もっといい歌詞が作れると思うわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0018",
+   "off": "0x0520",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥じゃ。邪魔して悪かったな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0019",
+   "off": "0x0546",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「じゃね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0020",
+   "off": "0x0558",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（いい歌詞か。‥‥また図書室に来ようかな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0021",
+   "off": "0x0588",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ。遠慮なく』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0022",
+   "off": "0x05A2",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「もういいよ。クーラが出て行くから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0023",
+   "off": "0x05CE",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『えっと。なんだか邪魔したみたいで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0024",
+   "off": "0x05F8",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「別に。あなたが謝ることないわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0025",
+   "off": "0x061E",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「クーラにも困ったものね。一緒に暮らしていると甘えが出るのかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0026",
+   "off": "0x0666",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいじゃないですか。甘えられる相手がいるって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0027",
+   "off": "0x069C",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ウィップ先生と一緒にいると安心するんですよ。きっと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0028",
+   "off": "0x06D8",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それ、すごいホメ言葉ね。女の子もそうやって口説いてるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0029",
+   "off": "0x071A",
+   "ptr": [
+    "0x0192"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まさか。俺、女は苦手です。あんま話せないし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0030",
+   "off": "0x074E",
+   "ptr": [
+    "0x0198"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ふうん。それも改善されるといいわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0031",
+   "off": "0x077A",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別にモテたいとは思わないから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0032",
+   "off": "0x07A0",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「モテない男が聞いたらムチで百叩きもののセリフよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0033",
+   "off": "0x07D8",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうなのかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0034",
+   "off": "0x07F0",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「いいわよ。それも{surname}くんの味だから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0035",
+   "off": "0x0819",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「じゃあ、がんばって調べ物してね。修学旅行も近いんだからしっかりね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0036",
+   "off": "0x0863",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はあ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV010/0037",
+   "off": "0x0875",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥さてと、京都のことでも調べるか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,719 @@
+{
+ "entries": [
+  {
+   "id": "ui/complete/000",
+   "ptr": [
+    "0x020157C0"
+   ],
+   "off": "0x0203BB08",
+   "raw_len": 12,
+   "group": "ui_popup",
+   "jp": "コンプリート",
+   "en": "",
+   "status": "todo",
+   "notes": "100% Complete popup line 1"
+  },
+  {
+   "id": "ui/complete/001",
+   "ptr": [
+    "0x020157C4"
+   ],
+   "off": "0x0203BB18",
+   "raw_len": 22,
+   "group": "ui_popup",
+   "jp": "おめでとうございます！",
+   "en": "",
+   "status": "todo",
+   "notes": "100% Complete popup line 2"
+  },
+  {
+   "id": "ui/complete/002",
+   "ptr": [
+    "0x020157D0"
+   ],
+   "off": "0x0203BB30",
+   "raw_len": 22,
+   "group": "ui_popup",
+   "jp": "「スペシャルシナリオ」",
+   "en": "",
+   "status": "todo",
+   "notes": "100% Complete popup line 3"
+  },
+  {
+   "id": "ui/complete/003",
+   "ptr": [
+    "0x020157D4"
+   ],
+   "off": "0x0203BB48",
+   "raw_len": 18,
+   "group": "ui_popup",
+   "jp": "が追加されました！",
+   "en": "",
+   "status": "todo",
+   "notes": "100% Complete popup line 4"
+  },
+  {
+   "id": "ui/save_err/000",
+   "ptr": [
+    "0x0203BC64"
+   ],
+   "off": "0x0203BC68",
+   "raw_len": 59,
+   "group": "ui_system",
+   "jp": "バックアップデータが破損しています。{nl}データを初期化します。",
+   "en": "",
+   "status": "todo",
+   "notes": "Backup corrupt; ptr slot 0x0203BC64"
+  },
+  {
+   "id": "ui/save_err/001",
+   "ptr": [
+    "0x0203BC60"
+   ],
+   "off": "0x0203BCA4",
+   "raw_len": 65,
+   "group": "ui_system",
+   "jp": "バックアップデータを初期化しています。{nl}電源を切らないでください。",
+   "en": "",
+   "status": "todo",
+   "notes": "Initializing backup; ptr slot 0x0203BC60"
+  },
+  {
+   "id": "ui/save_err/002",
+   "ptr": [
+    "0x0203BC5C"
+   ],
+   "off": "0x0203BCE8",
+   "raw_len": 74,
+   "group": "ui_system",
+   "jp": "データを読めませんでした。{nl}電源を切って、{nl}カードを差し込み直してください。",
+   "en": "",
+   "status": "todo",
+   "notes": "Read error; ptr slot 0x0203BC5C"
+  },
+  {
+   "id": "ui/save_err/003",
+   "ptr": [
+    "0x0203BC58"
+   ],
+   "off": "0x0203BD34",
+   "raw_len": 74,
+   "group": "ui_system",
+   "jp": "データを書けませんでした。{nl}電源を切って、{nl}カードを差し込み直してください。",
+   "en": "",
+   "status": "todo",
+   "notes": "Write error; ptr slot 0x0203BC58"
+  },
+  {
+   "id": "ui/save_init_btn",
+   "ptr": [
+    "0x02018AAC"
+   ],
+   "off": "0x0203BD90",
+   "raw_len": 6,
+   "group": "ui_button",
+   "jp": "初期化",
+   "en": "",
+   "status": "todo",
+   "notes": "Initialize confirm button on 7/sys/subbg_03"
+  },
+  {
+   "id": "ui/album/unknown_ending",
+   "ptr": [
+    "0x0201F2BC"
+   ],
+   "off": "0x0203DA5C",
+   "raw_len": 16,
+   "group": "ui_album",
+   "jp": "？？？？？？？？",
+   "en": "",
+   "status": "todo",
+   "notes": "Locked ending title placeholder"
+  },
+  {
+   "id": "ui/album/ending_prompt",
+   "ptr": [
+    "0x0201F2C0"
+   ],
+   "off": "0x0203DA70",
+   "raw_len": 36,
+   "group": "ui_album",
+   "jp": "見たいエンディングを選んでください。",
+   "en": "",
+   "status": "todo",
+   "notes": "Ending select bottom prompt"
+  },
+  {
+   "id": "ui/album/unknown_sound",
+   "ptr": [
+    "0x0201F2C8"
+   ],
+   "off": "0x0203DA98",
+   "raw_len": 16,
+   "group": "ui_album",
+   "jp": "？？？？？？？？",
+   "en": "",
+   "status": "todo",
+   "notes": "Locked sound track placeholder"
+  },
+  {
+   "id": "ui/album/sound_prompt",
+   "ptr": [
+    "0x0201F2CC"
+   ],
+   "off": "0x0203DAAC",
+   "raw_len": 34,
+   "group": "ui_album",
+   "jp": "聴きたいサウンドを選んでください。",
+   "en": "",
+   "status": "todo",
+   "notes": "Sound select bottom prompt"
+  },
+  {
+   "id": "ui/map_move_prompt",
+   "ptr": [
+    "0x020218A8"
+   ],
+   "off": "0x0203FBD8",
+   "raw_len": 24,
+   "group": "ui_map",
+   "jp": "移動先を選んでください。",
+   "en": "",
+   "status": "todo",
+   "notes": "Map destination prompt"
+  },
+  {
+   "id": "ui/extra_unlock/000",
+   "ptr": [
+    "0x02024C00"
+   ],
+   "off": "0x0203FC2C",
+   "raw_len": 24,
+   "group": "ui_popup",
+   "jp": "メニューからエキストラが",
+   "en": "",
+   "status": "todo",
+   "notes": "Extra unlocked popup line 1"
+  },
+  {
+   "id": "ui/extra_unlock/001",
+   "ptr": [
+    "0x02024C04"
+   ],
+   "off": "0x0203FC48",
+   "raw_len": 28,
+   "group": "ui_popup",
+   "jp": "選択できるようになりました。",
+   "en": "",
+   "status": "todo",
+   "notes": "Extra unlocked popup line 2"
+  },
+  {
+   "id": "ui/name/label_surname",
+   "ptr": [
+    "0x02025B54"
+   ],
+   "off": "0x0203FC68",
+   "raw_len": 4,
+   "group": "ui_name",
+   "jp": "名字",
+   "en": "",
+   "status": "todo",
+   "notes": "Name entry surname tab/label"
+  },
+  {
+   "id": "ui/name/label_given",
+   "ptr": [
+    "0x02025B58"
+   ],
+   "off": "0x0203FC70",
+   "raw_len": 4,
+   "group": "ui_name",
+   "jp": "名前",
+   "en": "",
+   "status": "todo",
+   "notes": "Name entry given-name tab/label"
+  },
+  {
+   "id": "ui/name/prompt_a",
+   "ptr": [
+    "0x020268D4"
+   ],
+   "off": "0x0203FCC8",
+   "raw_len": 4,
+   "group": "ui_name",
+   "jp": "名字",
+   "en": "",
+   "status": "todo",
+   "notes": "Name entry prompt prefix A (original says 名字)"
+  },
+  {
+   "id": "ui/name/prompt_b",
+   "ptr": [
+    "0x020268D8"
+   ],
+   "off": "0x0203FCD0",
+   "raw_len": 4,
+   "group": "ui_name",
+   "jp": "名字",
+   "en": "",
+   "status": "todo",
+   "notes": "Name entry prompt prefix B (original says 名字)"
+  },
+  {
+   "id": "ui/name/prompt_suffix",
+   "ptr": [
+    "0x020268DC"
+   ],
+   "off": "0x0203FCD8",
+   "raw_len": 20,
+   "group": "ui_name",
+   "jp": "を入力してください。",
+   "en": "",
+   "status": "todo",
+   "notes": "Name entry prompt suffix"
+  },
+  {
+   "id": "ui/name/max_chars",
+   "ptr": [
+    "0x020268E0"
+   ],
+   "off": "0x0203FCF0",
+   "raw_len": 16,
+   "group": "ui_name",
+   "jp": "最大３文字です。",
+   "en": "",
+   "status": "todo",
+   "notes": "Max length notice (update if widened in Phase 5)"
+  },
+  {
+   "id": "ui/start_choices",
+   "ptr": [
+    "0x02027D48"
+   ],
+   "off": "0x0203FD04",
+   "raw_len": 37,
+   "group": "ui_menu",
+   "jp": "最初からはじめる#%d月%d日からはじめる",
+   "en": "",
+   "status": "todo",
+   "notes": "New game / continue date choice ('#' separator, %d月%d日)"
+  },
+  {
+   "id": "ui/thanks/000",
+   "ptr": [
+    "0x02029F48"
+   ],
+   "off": "0x0203FDAC",
+   "raw_len": 12,
+   "group": "ui_credits",
+   "jp": "& Thanks for",
+   "en": "",
+   "status": "todo",
+   "notes": "Credits closing line 1 (EN in original)"
+  },
+  {
+   "id": "ui/thanks/001",
+   "ptr": [
+    "0x02029F4C"
+   ],
+   "off": "0x0203FDBC",
+   "raw_len": 18,
+   "group": "ui_credits",
+   "jp": "      playing you!",
+   "en": "",
+   "status": "todo",
+   "notes": "Credits closing line 2 (EN in original; typo 'playing you!')"
+  },
+  {
+   "id": "ui/nick/000",
+   "ptr": [
+    "0x0202AB54"
+   ],
+   "off": "0x020400AC",
+   "raw_len": 14,
+   "group": "dialogue",
+   "jp": "シャオロンくん",
+   "en": "",
+   "status": "todo",
+   "notes": "0x11 nickname suffix: Xiaolong-kun"
+  },
+  {
+   "id": "ui/nick/001",
+   "ptr": [
+    "0x0202AB58"
+   ],
+   "off": "0x020400BC",
+   "raw_len": 8,
+   "group": "dialogue",
+   "jp": "神鷺くん",
+   "en": "",
+   "status": "todo",
+   "notes": "0x11 nickname suffix: Kamisagi-kun"
+  },
+  {
+   "id": "ui/nick/002",
+   "ptr": [
+    "0x0202AB5C"
+   ],
+   "off": "0x020400C8",
+   "raw_len": 10,
+   "group": "dialogue",
+   "jp": "真鏡名くん",
+   "en": "",
+   "status": "todo",
+   "notes": "0x11 nickname suffix: Makina-kun"
+  },
+  {
+   "id": "ui/nick/003",
+   "ptr": [
+    "0x0202AB60"
+   ],
+   "off": "0x020400D4",
+   "raw_len": 12,
+   "group": "dialogue",
+   "jp": "サカザキくん",
+   "en": "",
+   "status": "todo",
+   "notes": "0x11 nickname suffix: Sakazaki-kun"
+  },
+  {
+   "id": "ui/nick/004",
+   "ptr": [
+    "0x0202AB64"
+   ],
+   "off": "0x020400E4",
+   "raw_len": 10,
+   "group": "dialogue",
+   "jp": "不知火くん",
+   "en": "",
+   "status": "todo",
+   "notes": "0x11 nickname suffix: Shiranui-kun"
+  },
+  {
+   "id": "ui/g8_extra_label/000",
+   "ptr": [
+    "0x0202B3A8"
+   ],
+   "off": "0x02040310",
+   "raw_len": 10,
+   "group": "speaker",
+   "jp": "麻宮アテナ",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 8 extra label: Asamiya Athena"
+  },
+  {
+   "id": "ui/g8_extra_label/001",
+   "ptr": [
+    "0x0202B3AC"
+   ],
+   "off": "0x0204031C",
+   "raw_len": 6,
+   "group": "speaker",
+   "jp": "クーラ",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 8 extra label: Kula"
+  },
+  {
+   "id": "ui/g8_extra_label/002",
+   "ptr": [
+    "0x0202B3B0"
+   ],
+   "off": "0x02040324",
+   "raw_len": 6,
+   "group": "speaker",
+   "jp": "レオナ",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 8 extra label: Leona"
+  },
+  {
+   "id": "ui/g8_extra_label/003",
+   "ptr": [
+    "0x0202B3B4"
+   ],
+   "off": "0x0204032C",
+   "raw_len": 10,
+   "group": "speaker",
+   "jp": "神鷺みさと",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 8 extra label: Kamisagi Misato"
+  },
+  {
+   "id": "ui/g8_extra_label/004",
+   "ptr": [
+    "0x0202B3B8"
+   ],
+   "off": "0x02040338",
+   "raw_len": 8,
+   "group": "speaker",
+   "jp": "アンヘル",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 8 extra label: Angel"
+  },
+  {
+   "id": "ui/g8_extra_label/005",
+   "ptr": [
+    "0x0202B3BC"
+   ],
+   "off": "0x02040344",
+   "raw_len": 2,
+   "group": "speaker",
+   "jp": "私",
+   "en": "",
+   "status": "todo",
+   "notes": "Game 8 extra label: I / Me"
+  },
+  {
+   "id": "ui/saveload/load_title",
+   "ptr": [
+    "0x0202D8B4"
+   ],
+   "off": "0x0204198C",
+   "raw_len": 6,
+   "group": "ui_saveload",
+   "jp": "ロード",
+   "en": "",
+   "status": "todo",
+   "notes": "Load title/label"
+  },
+  {
+   "id": "ui/saveload/corrupt",
+   "ptr": [
+    "0x0202E8D4"
+   ],
+   "off": "0x02041994",
+   "raw_len": 24,
+   "group": "ui_saveload",
+   "jp": "※データが破損しています",
+   "en": "",
+   "status": "todo",
+   "notes": "Corrupt slot warning"
+  },
+  {
+   "id": "ui/saveload/slash",
+   "ptr": [
+    "0x0202E8EC"
+   ],
+   "off": "0x020419B8",
+   "raw_len": 2,
+   "group": "ui_saveload",
+   "jp": "／",
+   "en": "",
+   "status": "todo",
+   "notes": "Fullwidth slash separator"
+  },
+  {
+   "id": "ui/saveload/sorekara",
+   "ptr": [
+    "0x0202E8F4"
+   ],
+   "off": "0x020419C0",
+   "raw_len": 8,
+   "group": "ui_saveload",
+   "jp": "それから",
+   "en": "",
+   "status": "todo",
+   "notes": "Slot subtitle: Sorekara (Game 8 / epilogue)"
+  },
+  {
+   "id": "ui/saveload/hellgate",
+   "ptr": [
+    "0x0202E910"
+   ],
+   "off": "0x020419E4",
+   "raw_len": 6,
+   "group": "ui_saveload",
+   "jp": "地獄門",
+   "en": "",
+   "status": "todo",
+   "notes": "Slot subtitle: Hell's Gate (Special Scenario)"
+  },
+  {
+   "id": "ui/saveload/arc_suffix",
+   "ptr": [
+    "0x0202E928"
+   ],
+   "off": "0x020419EC",
+   "raw_len": 2,
+   "group": "ui_saveload",
+   "jp": "篇",
+   "en": "",
+   "status": "todo",
+   "notes": "Slot subtitle arc suffix (hen)"
+  },
+  {
+   "id": "ui/saveload/load_verb",
+   "ptr": [
+    "0x0202E92C"
+   ],
+   "off": "0x020419F0",
+   "raw_len": 6,
+   "group": "ui_saveload",
+   "jp": "ロード",
+   "en": "",
+   "status": "todo",
+   "notes": "Save/Load prompt verb: Load"
+  },
+  {
+   "id": "ui/saveload/save_verb",
+   "ptr": [
+    "0x0202E930"
+   ],
+   "off": "0x020419F8",
+   "raw_len": 6,
+   "group": "ui_saveload",
+   "jp": "セーブ",
+   "en": "",
+   "status": "todo",
+   "notes": "Save/Load prompt verb: Save"
+  },
+  {
+   "id": "ui/saveload/select_file",
+   "ptr": [
+    "0x0202E934"
+   ],
+   "off": "0x02041A00",
+   "raw_len": 30,
+   "group": "ui_saveload",
+   "jp": "するファイルを選んでください。",
+   "en": "",
+   "status": "todo",
+   "notes": "Save/Load bottom prompt suffix"
+  },
+  {
+   "id": "ui/digit/000",
+   "ptr": [
+    "0x02041964"
+   ],
+   "off": "0x02041938",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "０",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/001",
+   "ptr": [
+    "0x02041968"
+   ],
+   "off": "0x02041920",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "１",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/002",
+   "ptr": [
+    "0x0204196C"
+   ],
+   "off": "0x02041924",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "２",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/003",
+   "ptr": [
+    "0x02041970"
+   ],
+   "off": "0x02041940",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "３",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/004",
+   "ptr": [
+    "0x02041974"
+   ],
+   "off": "0x02041928",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "４",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/005",
+   "ptr": [
+    "0x02041978"
+   ],
+   "off": "0x0204191C",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "５",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/006",
+   "ptr": [
+    "0x0204197C"
+   ],
+   "off": "0x02041930",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "６",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/007",
+   "ptr": [
+    "0x02041980"
+   ],
+   "off": "0x0204193C",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "７",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/008",
+   "ptr": [
+    "0x02041984"
+   ],
+   "off": "0x0204192C",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "８",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ui/digit/009",
+   "ptr": [
+    "0x02041988"
+   ],
+   "off": "0x02041934",
+   "raw_len": 2,
+   "group": "ui_digits",
+   "jp": "９",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

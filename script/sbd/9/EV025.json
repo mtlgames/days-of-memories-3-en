@@ -1,0 +1,526 @@
+{
+ "file": "9/snr/EV025.sbd",
+ "size": 2155,
+ "code_end": "0x01BC",
+ "pool_size": 1711,
+ "entries": [
+  {
+   "id": "9/EV025/0000",
+   "off": "0x01BC",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ふー‥‥なんだか今日はやけに眠いな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0001",
+   "off": "0x01E8",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『久々に、マジメに授業を聞いていたからかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0002",
+   "off": "0x021A",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ガチャ、ガチャガチャ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0003",
+   "off": "0x0232",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あれ、部屋のカギが開かない‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0004",
+   "off": "0x025A",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「どうしたの、{given}くん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0005",
+   "off": "0x0277",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、カギが開かなくて‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0006",
+   "off": "0x029B",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「開いたら困るわ。だってそこ、私の部屋よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0007",
+   "off": "0x02CB",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「あなたの部屋はひとつ隣り」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0008",
+   "off": "0x02ED",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、あれ？　ごめんごめん、寝ぼけてたな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0009",
+   "off": "0x0321",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ドサッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0010",
+   "off": "0x032B",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『よう、ほたるじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0011",
+   "off": "0x034B",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ほたるちゃん、いらっしゃい。ごめんね、まだ部屋の準備ができてなくて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0012",
+   "off": "0x039B",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ちょっと、荷物を落としてるわよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0013",
+   "off": "0x03C5",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「‥‥{given}と舞さん‥‥同じ部屋の前でカギを出して‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0014",
+   "off": "0x03FE",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「もしかして‥‥２人暮らししてるの‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0015",
+   "off": "0x042E",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 35,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "それはカンチガイ#そこまで進んでない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0016",
+   "off": "0x0452",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、それはカンチガイだぞ、ほたる。僕の部屋は隣りで、ちょっと間違えただけだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0017",
+   "off": "0x04A8",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そ、そうよ！　それに私はアンディ先生一筋なんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0018",
+   "off": "0x04E6",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「良かった‥‥そうだよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0019",
+   "off": "0x0506",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる、今日は舞さんのところに遊びに来たんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0020",
+   "off": "0x053E",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん。プレゼント用のお菓子づくりしようって約束してたんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0021",
+   "off": "0x0580",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 82,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「そうだ、{given}も一緒にどう？　試食係が男の子のほうが舞ちゃんもはりきるでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0022",
+   "off": "0x05D3",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「あら、はりきるのはほたるちゃんのほうでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0023",
+   "off": "0x0609",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「なんたって、{given}くんに手作りを食べてもらえるんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0024",
+   "off": "0x0646",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「あわわ、ストップストップ、あーあーあー！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0025",
+   "off": "0x067A",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（いや、聞こえてるけど‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0026",
+   "off": "0x069C",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、まだそこまで進展してないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0027",
+   "off": "0x06C6",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そうよ。そもそも進展させるつもりもないし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0028",
+   "off": "0x06F8",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「そ‥‥そうなんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0029",
+   "off": "0x0712",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも今後どうなるかはそのときの流れ次第じゃないかなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0030",
+   "off": "0x0750",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「バカッ！　なに言ってるのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0031",
+   "off": "0x0776",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「私はアンディ先生一筋なの！　もう、知らない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0032",
+   "off": "0x07AC",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}バタン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0033",
+   "off": "0x07B6",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥怒らせちゃったか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0034",
+   "off": "0x07D4",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 76,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「からかいすぎだよ、{given}は。舞ちゃんはマジメなんだから本気で受け取るよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0035",
+   "off": "0x0821",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「巻き添えで、私まで締め出されちゃったし‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV025/0036",
+   "off": "0x0855",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ごめんごめん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

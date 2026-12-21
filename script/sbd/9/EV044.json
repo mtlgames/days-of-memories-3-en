@@ -1,0 +1,260 @@
+{
+ "file": "9/snr/EV044.sbd",
+ "size": 925,
+ "code_end": "0x00EB",
+ "pool_size": 690,
+ "entries": [
+  {
+   "id": "9/EV044/0000",
+   "off": "0x00EB",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんだか‥‥嫌な予感がするな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0001",
+   "off": "0x0115",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「どけ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0002",
+   "off": "0x0123",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うわあっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0003",
+   "off": "0x0137",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（八神庵‥‥！　こいつが元凶か！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0004",
+   "off": "0x015F",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんでまたうちの学校に‥‥。まさか、星翔学園を征服しようってんじゃないだろうな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0005",
+   "off": "0x01B7",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「くだらん。そんなことをしてなんになる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0006",
+   "off": "0x01E5",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「俺はここのスタジオに練習しに来ただけだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0007",
+   "off": "0x0215",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そういえば八神ってうちの学校のやつとバンド組んでるんだった‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0008",
+   "off": "0x025D",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「待て、八神ィ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0009",
+   "off": "0x0275",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「嵐を呼ぶ男、ジョー東参上！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0010",
+   "off": "0x0299",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「俺も歌唱力には自信あるんだぜ。俺もバンドに入れろぉ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0011",
+   "off": "0x02D7",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「‥‥消えろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0012",
+   "off": "0x02EB",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「まあそう言わず、１曲だけでも俺の歌を聴いていけえー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0013",
+   "off": "0x0329",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「めざわりだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0014",
+   "off": "0x033F",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「おっと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0015",
+   "off": "0x034F",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}バッキーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0016",
+   "off": "0x035F",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『グフォォッ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV044/0017",
+   "off": "0x0375",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（これが‥‥嫌な予感の正体か‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

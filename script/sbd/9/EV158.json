@@ -1,0 +1,428 @@
+{
+ "file": "9/snr/EV158.sbd",
+ "size": 1921,
+ "code_end": "0x015C",
+ "pool_size": 1573,
+ "entries": [
+  {
+   "id": "9/EV158/0000",
+   "off": "0x015C",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「こんな初歩的な問題を間違えるなんて、頭がどうかしているのではなくて？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0001",
+   "off": "0x01AA",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「クソッ！　こんなはずじゃ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0002",
+   "off": "0x01D0",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なにやってんの、２人とも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0003",
+   "off": "0x01F2",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくし、歴史が苦手な草薙さんのために、簡単なクイズを出してあげたのですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0004",
+   "off": "0x0246",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そしたら、この方‥‥アレキサンダー大王のことをイスカンダルとお答えになったのですわっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0005",
+   "off": "0x02A6",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 15,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "あらら#だから？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0006",
+   "off": "0x02B6",
+   "ptr": [
+    "0x0074"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あらら‥‥。草薙、アレキサンダー大王くらいは覚えておこうよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0007",
+   "off": "0x02FA",
+   "ptr": [
+    "0x0083"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「おかしい。以前はこれで合っていたように思ったんだけどなあ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0008",
+   "off": "0x0340",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 99,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたにも問題を出してあげますわ。アメリカに言い伝えられる、幻の零代大統領の名前はご存じ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0009",
+   "off": "0x03A4",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アンドリューでしょ。知ってるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0010",
+   "off": "0x03CC",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「フフ。まあ、下民にもそれくらいの知性はないと、統治する側としても大変ですもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0011",
+   "off": "0x0422",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「これからも研鑽なさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0012",
+   "off": "0x0440",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（僕が勉強しているのはローズのためだったのか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0013",
+   "off": "0x0478",
+   "ptr": [
+    "0x00C6"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だから？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0014",
+   "off": "0x048A",
+   "ptr": [
+    "0x00CC"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「は？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0015",
+   "off": "0x0498",
+   "ptr": [
+    "0x00D2"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや。それのどこがおかしいの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0016",
+   "off": "0x04C0",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「イスカンダルなんて素っ頓狂な名前、聞いたこともありませんわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0017",
+   "off": "0x0504",
+   "ptr": [
+    "0x00E7"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「間違えてるじゃないですの、そこの男が」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0018",
+   "off": "0x0532",
+   "ptr": [
+    "0x00ED"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『間違えてないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0019",
+   "off": "0x054A",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「はっ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0020",
+   "off": "0x055C",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥アレキサンダーをペルシア語で読むと、イスカンダルになるんだ。同一人物だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0021",
+   "off": "0x05B2",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そ、そんな‥‥バカなっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0022",
+   "off": "0x05D4",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ヨロ、ヨロ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0023",
+   "off": "0x05E6",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　あれ、ローズ？　ローズ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0024",
+   "off": "0x0610",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「下民に間違いを指摘されたのがよほどショックだったんだろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0025",
+   "off": "0x0650",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「いい気味だぜ！　ありがとな{surname}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0026",
+   "off": "0x0677",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『草薙も草薙で、同一人物だってことくらいは知っておいたほうがいいよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0027",
+   "off": "0x06C1",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うちの学校、下手すりゃ留年だってあり得るんだから‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0028",
+   "off": "0x06FF",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「そっ、その単語を口にするんじゃねえ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV158/0029",
+   "off": "0x072D",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（なぜか知らないけど、留年って言葉には敏感に反応するんだよなあ、草薙って‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

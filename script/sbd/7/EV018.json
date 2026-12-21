@@ -1,0 +1,540 @@
+{
+ "file": "7/snr/EV018.sbd",
+ "size": 2247,
+ "code_end": "0x025B",
+ "pool_size": 1644,
+ "entries": [
+  {
+   "id": "7/EV018/0000",
+   "off": "0x025B",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ひとりで屋上は落ち着く‥‥いい歌詞が浮かびそうだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0001",
+   "off": "0x0295",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あれ、{given}。なにしてるんだ？　もしかして作詞？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0002",
+   "off": "0x02CA",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まあな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0003",
+   "off": "0x02DA",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「なら俺が協力してやってもいいぜ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0004",
+   "off": "0x0304",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「最強‥‥それは虹。刹那に輝いて散る、永遠を知らない光‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0005",
+   "off": "0x0346",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥もういい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0006",
+   "off": "0x035C",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「遠慮すんなって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0007",
+   "off": "0x0374",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「いや、むしろ遠慮してくれ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0008",
+   "off": "0x0396",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「あれ？　{surname}くーーーーんっ！　草薙くーーーーんっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0009",
+   "off": "0x03CF",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『さらば、俺の創作のひととき‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0010",
+   "off": "0x03F7",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「？　なんか言った？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0011",
+   "off": "0x0413",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なにも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0012",
+   "off": "0x0423",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 78,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あれ、{surname}君、なんか書いてたの？　もしかして、ひそかに小説家志望とか！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0013",
+   "off": "0x0472",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「なんでそうなるんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0014",
+   "off": "0x0490",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『歌詞だよ。バンドの』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0015",
+   "off": "0x04AC",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわわわわわっ！　そ、それもそうだよねっ！　ごめん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0016",
+   "off": "0x04EA",
+   "ptr": [
+    "0x0100"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、そんなに謝らなくても‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0017",
+   "off": "0x0512",
+   "ptr": [
+    "0x0118"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えへへ、ありがとっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0018",
+   "off": "0x0530",
+   "ptr": [
+    "0x0130"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ところで歌詞って、あの髪の赤い人も書くの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0019",
+   "off": "0x0564",
+   "ptr": [
+    "0x0136"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『髪の赤い‥‥ああ、庵のことか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0020",
+   "off": "0x058A",
+   "ptr": [
+    "0x014E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「庵君って言うんだね。かっこよくて人気あるんだよね、たしか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0021",
+   "off": "0x05CC",
+   "ptr": [
+    "0x0166"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「八神がかっこいい、だと‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0022",
+   "off": "0x05F2",
+   "ptr": [
+    "0x016C"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え、あの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0023",
+   "off": "0x0608",
+   "ptr": [
+    "0x0172"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あいつはただのネクラ野郎だ！　あこがれるような相手じゃねえぜ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0024",
+   "off": "0x0650",
+   "ptr": [
+    "0x0178"
+   ],
+   "raw_len": 31,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "神鷺が脅えてるだろ#庵に失礼だろ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0025",
+   "off": "0x0670",
+   "ptr": [
+    "0x0191"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そこらへんにしとけ、京。神鷺が脅えてるだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0026",
+   "off": "0x06A4",
+   "ptr": [
+    "0x01A9"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あ‥‥わり‥‥。別に神鷺に怒ったワケじゃねえから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0027",
+   "off": "0x06DE",
+   "ptr": [
+    "0x01C1"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ううん！　気にしなくていいよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0028",
+   "off": "0x0706",
+   "ptr": [
+    "0x01D9"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「じゃ、気を取り直して、みんなで詞でも書くか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0029",
+   "off": "0x073C",
+   "ptr": [
+    "0x01DF"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「わーい！　書いてみたい、書いてみたい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0030",
+   "off": "0x076C",
+   "ptr": [
+    "0x01E5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「それだけは勘弁してくれ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0031",
+   "off": "0x0790",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おい、京。いくらなんでも庵に失礼だろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0032",
+   "off": "0x07BE",
+   "ptr": [
+    "0x0210"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「なんだぁ。{given}は八神の味方するのかよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0033",
+   "off": "0x07EB",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「別に、どっちの肩も持つつもりはないが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0034",
+   "off": "0x081D",
+   "ptr": [
+    "0x022E"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほえ‥‥な、なんか邪魔しちゃってごめんねっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0035",
+   "off": "0x0853",
+   "ptr": [
+    "0x0243"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0036",
+   "off": "0x085B",
+   "ptr": [
+    "0x0252"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「なんだよ、あいつ。俺は邪魔するつもりじゃ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV018/0037",
+   "off": "0x0891",
+   "ptr": [
+    "0x0258"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（京の前で庵の話をするのは、やめたほうがいいな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "file": "8/snr/EV005.sbd",
+ "size": 1868,
+ "code_end": "0x0189",
+ "pool_size": 1475,
+ "entries": [
+  {
+   "id": "8/EV005/0000",
+   "off": "0x0189",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「おい{given}、こんなトコで油売っとる場合か？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0001",
+   "off": "0x01B8",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どこに行こうが、俺の勝手でしょ！　ロバート先生』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0002",
+   "off": "0x01F0",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「その余裕もいまのうちやで。おまえのテスト‥‥なんや、こら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0003",
+   "off": "0x0232",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あああ！　この前の歴史の‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0004",
+   "off": "0x0258",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「答えもボロボロやけど、字もきたないなぁ‥‥。こんなん０点や」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0005",
+   "off": "0x029C",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ちょっと待てよ！　せめて、採点ぐらいしてくださいよぉぉ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0006",
+   "off": "0x02DE",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「おまえみたいな不良の相手してられるかい。はよ教室に戻れ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0007",
+   "off": "0x031E",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ひでー教師だなぁ、おい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0008",
+   "off": "0x0340",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なに騒いでるの？　廊下まで響いてるよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0009",
+   "off": "0x036E",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「ユリちゃ～ん、ワイに会いに来てくれたんかぁ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0010",
+   "off": "0x03A4",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「ちょうど、ユリちゃんのテストを採点するとこやったんや」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0011",
+   "off": "0x03E2",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「アタシのテスト？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0012",
+   "off": "0x03FC",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「ユリちゃんはホンマ、かしこい上に字もきれいやなぁ。100点にしたろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0013",
+   "off": "0x0445",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こらーー！　そんな勝手がまかりとおるか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0014",
+   "off": "0x0477",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ちゃんと見てくれないと、勉強の意味ないッチ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0015",
+   "off": "0x04AF",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「そんなん、気にすることあれへん！　ワイがついとるから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0016",
+   "off": "0x04EF",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "ユリはいいなあ#いい加減にしろ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0017",
+   "off": "0x050D",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ユリだけズルイぞ‥‥。教師を取り込みやがって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0018",
+   "off": "0x0543",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「アタシのせいじゃなーいーっ！　この変態教師が勝手にやってるだけッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0019",
+   "off": "0x0591",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「照れんでもええがな、ユリちゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0020",
+   "off": "0x05B9",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「えーい、教師としての自覚を持ちなさい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0021",
+   "off": "0x05E9",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バキッ☆{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0022",
+   "off": "0x05F5",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥おいおい、教師を殴るなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0023",
+   "off": "0x061B",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いい加減にしろよ、ユリが困ってるだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0024",
+   "off": "0x0649",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「なんやぁ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0025",
+   "off": "0x065D",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『えこひいきして、周りから変な目で見られるのはユリだぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0026",
+   "off": "0x069B",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『それぐらい、教師なら考えろよなっっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0027",
+   "off": "0x06C9",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 14,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0028",
+   "off": "0x06D8",
+   "ptr": [
+    "0x0180"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「‥‥せやな。ユリちゃんがつらい目あったら、ワイまでつらくなるからな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV005/0029",
+   "off": "0x0724",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まったく、ろくでもない教師だぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

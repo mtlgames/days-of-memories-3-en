@@ -1,0 +1,302 @@
+{
+ "file": "8/snr/EV144.sbd",
+ "size": 1379,
+ "code_end": "0x0168",
+ "pool_size": 1019,
+ "entries": [
+  {
+   "id": "8/EV144/0000",
+   "off": "0x0168",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「はぁ～、落ち着くわねこの旅館は。一生住みたいぐらいだわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0001",
+   "off": "0x01A8",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ずうずうしい女だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0002",
+   "off": "0x01C4",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「失礼ね。それぐらい修学旅行を満喫してるってことよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0003",
+   "off": "0x01FE",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「わかります。私も同じ気持ちです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0004",
+   "off": "0x0226",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうよねー。シャオロン、今夜はふたりっきりで語りあいましょうよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0005",
+   "off": "0x026E",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「いえ、私がそばにいると不知火さんに不幸が‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0006",
+   "off": "0x02A4",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「また、そんなこと言って～。リラックス、リラックス」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0007",
+   "off": "0x02DE",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "早く寝ろ#俺も語る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0008",
+   "off": "0x02F0",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こんなところで夜ふかしするなよ。さっさと寝ろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0009",
+   "off": "0x0326",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そんなこと言って、{given}君も仲間に入りたいくせに～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0010",
+   "off": "0x035D",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『女子のくだらない話に付き合ってられるか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0011",
+   "off": "0x038F",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そういう強がりが、{given}君の悪いとこよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0012",
+   "off": "0x03BC",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「もっと素直にならないと、女の子と付き合えないんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0013",
+   "off": "0x03FA",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『よし、しょうがないから俺も輪に入ってやろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0014",
+   "off": "0x042E",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なによー。誰も{given}君を入れるなんて言ってないでしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0015",
+   "off": "0x0467",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも、{given}さまのお話も、興味あります‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0016",
+   "off": "0x0496",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あれ？　シャオロンはひょっとして、{given}君のこと興味あるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0017",
+   "off": "0x04D7",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そ、そういう意味ではありません！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0018",
+   "off": "0x0501",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「まーまー、赤くならなくていーからっ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0019",
+   "off": "0x052D",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『舞、オバさんくさいぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV144/0020",
+   "off": "0x054B",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「うるさいわね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

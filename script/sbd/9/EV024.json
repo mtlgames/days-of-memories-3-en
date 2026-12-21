@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV024.sbd",
+ "size": 198,
+ "code_end": "0x0034",
+ "pool_size": 146,
+ "entries": [
+  {
+   "id": "9/EV024/0000",
+   "off": "0x0034",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今日もいい天気だなあ。ちょっと休憩していくか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV024/0001",
+   "off": "0x006A",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV024/0002",
+   "off": "0x007C",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ひなたぼっこで光合成できたら、メシを食う必要もなくて楽なのになあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "file": "8/snr/EV078.sbd",
+ "size": 2268,
+ "code_end": "0x01CE",
+ "pool_size": 1806,
+ "entries": [
+  {
+   "id": "8/EV078/0000",
+   "off": "0x01CE",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『寺なんて辛気くせぇなぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0001",
+   "off": "0x01EE",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『覇天高校の人間が、こんなトコで満足するかぁ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0002",
+   "off": "0x0224",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君には、この厳かなオーラがわからないの？　お子様なのねぇ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0003",
+   "off": "0x0267",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだとぉ？　そういう舞はわかんのかよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0004",
+   "off": "0x0299",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あたりまえじゃない。日本一の大和撫子こと、不知火舞よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0005",
+   "off": "0x02D7",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「和の心がわからないでどうするの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0006",
+   "off": "0x0301",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はじめて知ったぞ、そんなこと！　ユリ、おまえなにか言ってやれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0007",
+   "off": "0x0349",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 76,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「舞ちゃんの言うとおりだよ。この良さがわからない{given}は、日本人じゃないね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0008",
+   "off": "0x0396",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おいおい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0009",
+   "off": "0x03AA",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ユリちゃん、{given}君はほっといて、ふたりで観光しちゃいましょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0010",
+   "off": "0x03EB",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そうだね。{given}、つまんなかったら、外で待ってていいよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0011",
+   "off": "0x0426",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おいコラ、さっそく男子差別かよおおお！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0012",
+   "off": "0x0456",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "意地でもついてく#待っている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0013",
+   "off": "0x0472",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いーや、俺様をのけ者にしようったって、そうはいかねぇ！　意地でもついていくからなぁ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0014",
+   "off": "0x04D0",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「暑苦しい男‥‥。ワビサビが微塵も感じられないわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0015",
+   "off": "0x050A",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}がこういう男だってのは、わかってたことだッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0016",
+   "off": "0x0541",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ずいぶんな言い方じゃないか、ふたりとも！　それが同じ班の態度かよぉ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0017",
+   "off": "0x058F",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「うるさいわね。騒がしいだけの男は嫌われるわよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0018",
+   "off": "0x05C7",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「いーじゃん。みんなで楽しくまわろうよ。修学旅行なんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0019",
+   "off": "0x060B",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『わーったよ！　そんなに俺が邪魔なら、ふたりで行ってこい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0020",
+   "off": "0x064D",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺だって、おまえらのおもりなんてゴメンだぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0021",
+   "off": "0x0683",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なによ、冗談でいってるのに、怒ることないでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0022",
+   "off": "0x06BD",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『冗談にしてはタチが悪すぎるんだよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0023",
+   "off": "0x06E9",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ムキになっちゃって、かわいいわね。おほほほほほ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0024",
+   "off": "0x0723",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「はは‥‥行こうよ、舞ちゃん。騒ぐと迷惑になるよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0025",
+   "off": "0x075B",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうね。じゃあ{given}君、おとなしく待っててね～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0026",
+   "off": "0x078E",
+   "ptr": [
+    "0x0180"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ちょ、本当に置いて行きやがった！　つめてぇ女どもだな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0027",
+   "off": "0x07CE",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「‥‥みっともねぇなぁ。男なら女を引っ張るぐらいしねぇとなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0028",
+   "off": "0x0812",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだとぉ？　てめぇー‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0029",
+   "off": "0x0836",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ひいいいい！　だ、誰？　‥‥時代劇の俳優さん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0030",
+   "off": "0x086E",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「早く来い、覇王丸。とっとと撮影を終わらせろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0031",
+   "off": "0x08A2",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「ははっ、悪いなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV078/0032",
+   "off": "0x08BC",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『び‥‥びっくりしたぁ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

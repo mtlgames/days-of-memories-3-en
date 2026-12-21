@@ -1,0 +1,190 @@
+{
+ "file": "7/snr/EV063.sbd",
+ "size": 836,
+ "code_end": "0x00EB",
+ "pool_size": 601,
+ "entries": [
+  {
+   "id": "7/EV063/0000",
+   "off": "0x00EB",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「おまえ様たちっ！　カラオケでもいかがかしら！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0001",
+   "off": "0x0121",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あ、じゃあアテナの歌聞きたい～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0002",
+   "off": "0x014B",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「そういうわけですので、アテナお嬢さん、歌ってもよろしくてよっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0003",
+   "off": "0x0193",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「え、えーと‥‥じゃ、{given}くんがいっしょに歌ってくれるなら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0004",
+   "off": "0x01D2",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「デュエットなんて、悪くないっですわっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0005",
+   "off": "0x0202",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「そこのスカした学生くん！　歌いますわよねっ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0006",
+   "off": "0x0238",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（断りづらいな‥‥これ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0007",
+   "off": "0x025A",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ごめんね。どうしてもイヤだったらいいよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0008",
+   "off": "0x028A",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ。いや。そんな嫌ってわけでもないから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0009",
+   "off": "0x02BA",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ありがとう！　うれしい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0010",
+   "off": "0x02DC",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「それではミュージックスタート！　ですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0011",
+   "off": "0x030E",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}♪♪♪{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV063/0012",
+   "off": "0x0318",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ま、たまにはこういうのも悪くないか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

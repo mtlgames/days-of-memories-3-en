@@ -1,0 +1,274 @@
+{
+ "file": "7/snr/EV185.sbd",
+ "size": 1046,
+ "code_end": "0x0114",
+ "pool_size": 770,
+ "entries": [
+  {
+   "id": "7/EV185/0000",
+   "off": "0x0114",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「クーラ、Ｋ´といっしょの部屋がいい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0001",
+   "off": "0x0142",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『何を騒いでるんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0002",
+   "off": "0x015C",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アタシだって、{given}ちゃんの部屋で寝るから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0003",
+   "off": "0x018D",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥勝手なこというなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0004",
+   "off": "0x01AD",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『またケンカか、このふたりは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0005",
+   "off": "0x01D5",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "ほっとく#なだめる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0006",
+   "off": "0x01E7",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『くだらない争いに巻き込まれてたまるか。俺は部屋へ行く』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0007",
+   "off": "0x0225",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}、つめたい！　ヒトデナシ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0008",
+   "off": "0x024A",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「男らしくないぞ、{given}ちゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0009",
+   "off": "0x026D",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんでそういうときは団結するんだ‥‥。頼むから、休ませてくれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0010",
+   "off": "0x02B3",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「じゃあ、アタシが{given}ちゃんについていこっと！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0011",
+   "off": "0x02E6",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『だから、休めないんだって‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0012",
+   "off": "0x030C",
+   "ptr": [
+    "0x00E4"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『騒ぐな。おまえら同じ部屋だろ？　仲良く寝とけ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0013",
+   "off": "0x0342",
+   "ptr": [
+    "0x00EA"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0014",
+   "off": "0x0354",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これ以上もめたら、先生に強制送還してもらう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0015",
+   "off": "0x0388",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そ、それは困るゥ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0016",
+   "off": "0x03A4",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なら、部屋にゴー。いっしょにいれば、前みたいに戻れるだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0017",
+   "off": "0x03E6",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥そーかなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV185/0018",
+   "off": "0x03FE",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ま、がんばれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

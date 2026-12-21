@@ -1,0 +1,540 @@
+{
+ "file": "9/snr/EV156.sbd",
+ "size": 2627,
+ "code_end": "0x01DD",
+ "pool_size": 2150,
+ "entries": [
+  {
+   "id": "9/EV156/0000",
+   "off": "0x01DD",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あそこにいるの、アーデルハイドかな？　あいつ、一般の店にも来るんだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0001",
+   "off": "0x022F",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『って、麻宮さんとツーショット！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0002",
+   "off": "0x0259",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いつの間に仲良くなってたんだ、あの２人。よーし、ここはひとつ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0003",
+   "off": "0x029F",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 43,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "仲間に入れてもらおう#こっそり邪魔してやろう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0004",
+   "off": "0x02CB",
+   "ptr": [
+    "0x0071"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さん、なんの話をしていたの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0005",
+   "off": "0x02F5",
+   "ptr": [
+    "0x0080"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「あ、{surname}くん。図書館で読んでいた本の話よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0006",
+   "off": "0x0324",
+   "ptr": [
+    "0x0086"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ふーん。アーデルハイドは本もたくさん読むんだね。さすが貴族、頭も良いね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0007",
+   "off": "0x0374",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「私にとって読書は娯楽だ。勉強ばかりしているわけではない、買いかぶらないでくれ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0008",
+   "off": "0x03CA",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（読書を娯楽だって言う時点で、もう別世界の人間なんだけど）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0009",
+   "off": "0x040A",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『で、なんの本について話をしていたの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0010",
+   "off": "0x0438",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「フリーマンの詩集。ちょっと訳が難解なの。イギリス英語ってクセがあるし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0011",
+   "off": "0x0486",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「イギリスは父の手伝いで良く行かされていた。少しはお手伝いができるかと思ってね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0012",
+   "off": "0x04DC",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥お手上げの話題だ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0013",
+   "off": "0x04FA",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「それで、この部分は＜愛ある殺戮＞っていう意味でいいのかしら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0014",
+   "off": "0x0540",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そうだ。それが先ほどの＜極上の死に感謝＞の部分につながっている。わかるだろう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0015",
+   "off": "0x0598",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いやいや、わからないって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0016",
+   "off": "0x05BA",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『和訳を聞いただけでちんぷんかんぷんだ。ちゃんとやってよ、アーデルハイド』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0017",
+   "off": "0x060A",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「む‥‥う。ニュアンスが難しい単語が多くてね。すまない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0018",
+   "off": "0x0648",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ははっ。図々しいなあ、{surname}くんは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0019",
+   "off": "0x066F",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（貴族兄め、学園のアイドルを独り占めなんてズルイぞ。‥‥邪魔してやる！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0020",
+   "off": "0x06BD",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（横の席に移動して‥‥と。さーて、どうしてやろうか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0021",
+   "off": "0x06F7",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「妹に電話を入れておこう。少し待っていてくれ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0022",
+   "off": "0x072B",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「うん。私、ドリンクのおかわり取ってくるから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0023",
+   "off": "0x075F",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（よし、２人とも席を立ったな。チャンス！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0024",
+   "off": "0x078F",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（貴族兄の飲み物は‥‥トマトジュースか。よーし、赤トウガラシのソースをいっぱい混ぜてやる！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0025",
+   "off": "0x07F1",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥完了！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0026",
+   "off": "0x0805",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「ふう。ローズのわがままにも困ったものだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0027",
+   "off": "0x0835",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「お詫びに帰りに別荘のひとつでも買って帰るか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0028",
+   "off": "0x086D",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（サラリーマンの夢を寄り道がてらに買うなよ！　貴族め！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0029",
+   "off": "0x08AB",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（さっさとトウガラシジュース飲んでもだえろ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0030",
+   "off": "0x08DF",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}パリン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0031",
+   "off": "0x08E9",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「っ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0032",
+   "off": "0x08F9",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ジュースのグラスが割れた？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0033",
+   "off": "0x091D",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「大丈夫、アデルくん！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0034",
+   "off": "0x093D",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「あ、ああ。勝手にグラスが割れた‥‥。いったいなぜ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0035",
+   "off": "0x097B",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「席を立つ前とジュースの色が違ったような気がしたの。きっと飲まなくて良かったんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0036",
+   "off": "0x09D5",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そうか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV156/0037",
+   "off": "0x09E9",
+   "ptr": [
+    "0x01DA"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（くそー、作戦失敗！　しかしなんなんだ、今のは。貴族には守護霊でもついてるのか！？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,862 @@
+{
+ "file": "7/snr/EV130.sbd",
+ "size": 3324,
+ "code_end": "0x0345",
+ "pool_size": 2487,
+ "entries": [
+  {
+   "id": "7/EV130/0000",
+   "off": "0x0345",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「美しい街並みね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0001",
+   "off": "0x035D",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわわ～！　先生、なんか凄く絵になってる‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0002",
+   "off": "0x0395",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「いや、ほんまやわ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0003",
+   "off": "0x03B3",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0004",
+   "off": "0x03BF",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「あ、ごめんなさい。私、そこの貸衣装屋の者なんですけど！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0005",
+   "off": "0x03FF",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「お姉さん、舞妓体験していきはりません？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0006",
+   "off": "0x042F",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「えっ！？　でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0007",
+   "off": "0x044B",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:26}{c1B}「お姉さんみたいにおキレイな方がしてくれはったら、ええ宣伝になるさかい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0008",
+   "off": "0x0499",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:26}{c1B}「お代はよろしいから、お願いできませんやろか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0009",
+   "off": "0x04CF",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「先生‥‥いいなぁ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0010",
+   "off": "0x04ED",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「申し訳ありません。私は教師ですので‥‥教え子のほうというわけにはいきませんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0011",
+   "off": "0x0545",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「先生‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0012",
+   "off": "0x0557",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2F}{c1B}「う～ん‥‥先生さんが良かったんですけどもねぇ‥‥まあ、いいですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0013",
+   "off": "0x05A1",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「やややややっやったー！　先生、ありがとー！　貸衣装屋さんも、ありがとー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0014",
+   "off": "0x05F3",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 31,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "良かったな神鷺#先生優しいですね",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0015",
+   "off": "0x0613",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『良かったな神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0016",
+   "off": "0x062B",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0017",
+   "off": "0x063B",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「よう、なんか盛り上がってるじゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0018",
+   "off": "0x0665",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「きょきょきょきょ‥‥草薙君！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0019",
+   "off": "0x068B",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（心の中では名前呼びなわけね‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0020",
+   "off": "0x06B3",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「草薙君‥‥アッシュ君とＫ´君は？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0021",
+   "off": "0x06DD",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「近くにいますよ。今トイレみたいです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0022",
+   "off": "0x0709",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「‥‥そう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0023",
+   "off": "0x071F",
+   "ptr": [
+    "0x0155"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（本当か‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0024",
+   "off": "0x0735",
+   "ptr": [
+    "0x0173"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:27}{c1B}「いや！　男前の学生さんやねえ！　お嬢さんと一緒に、写真撮らせてもろてもよろしい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0025",
+   "off": "0x078F",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ツーショット！　はわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0026",
+   "off": "0x07AF",
+   "ptr": [
+    "0x0188"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0027",
+   "off": "0x07C1",
+   "ptr": [
+    "0x01A6"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「いいですよ。神鷺、早く着替えてこい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0028",
+   "off": "0x07ED",
+   "ptr": [
+    "0x01B5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うんっ！　ウレシー！　ヤッター」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0029",
+   "off": "0x0815",
+   "ptr": [
+    "0x01CA"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「～♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0030",
+   "off": "0x0823",
+   "ptr": [
+    "0x01D0"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なにか企んでるな京‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0031",
+   "off": "0x0843",
+   "ptr": [
+    "0x01D6"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「べっつに～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0032",
+   "off": "0x0857",
+   "ptr": [
+    "0x0200"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「おおおおおおおお待たせ‥‥っ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0033",
+   "off": "0x087F",
+   "ptr": [
+    "0x0218"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「きれいよ、神鷺さん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0034",
+   "off": "0x089B",
+   "ptr": [
+    "0x021E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:27}{c1B}『ほな撮りますえ～。はい、チーズ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0035",
+   "off": "0x08C3",
+   "ptr": [
+    "0x022A"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0036",
+   "off": "0x08D1",
+   "ptr": [
+    "0x0230"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（あ～あ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0037",
+   "off": "0x08E5",
+   "ptr": [
+    "0x0236"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:27}{c1B}「あの、お兄さん困ります‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0038",
+   "off": "0x0909",
+   "ptr": [
+    "0x023C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「カータイこと言うなって♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0039",
+   "off": "0x092B",
+   "ptr": [
+    "0x0242"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「く、くしゃなぎ君が、ひょうう言うなら‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0040",
+   "off": "0x095D",
+   "ptr": [
+    "0x0248"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（それでいいのか、神鷺‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0041",
+   "off": "0x097F",
+   "ptr": [
+    "0x024E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「‥‥草薙君、旅行が終わったら反省文です‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0042",
+   "off": "0x09B3",
+   "ptr": [
+    "0x0254"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥でも、草薙君に触ってもらえた‥‥ちょっと幸せ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0043",
+   "off": "0x09F1",
+   "ptr": [
+    "0x025A"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥神鷺、スゲーよお前‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0044",
+   "off": "0x0A15",
+   "ptr": [
+    "0x027F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ウィップ先生優しいですね。さすが敏腕教師』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0045",
+   "off": "0x0A47",
+   "ptr": [
+    "0x02A0"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「きょ、教師をからかうものじゃありません！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0046",
+   "off": "0x0A79",
+   "ptr": [
+    "0x02A6"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（からかったつもりはないんだが‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0047",
+   "off": "0x0AA3",
+   "ptr": [
+    "0x02BE"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「じゃあ、向こうで写真撮ってもらってくるね～！　先生ありがとー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0048",
+   "off": "0x0AEB",
+   "ptr": [
+    "0x02D3"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「あれ、ウィップ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0049",
+   "off": "0x0B05",
+   "ptr": [
+    "0x02D9"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「あ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0050",
+   "off": "0x0B15",
+   "ptr": [
+    "0x02DF"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（だれだろう、この人‥‥デケエ花魁だな‥‥188はあるぞ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0051",
+   "off": "0x0B56",
+   "ptr": [
+    "0x02E5"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:25}{c1B}「修学旅行生が来てるとは聞いてたけど、こんなところで会うなんてな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0052",
+   "off": "0x0B9E",
+   "ptr": [
+    "0x02EB"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:25}{c1B}「女優やめたときはびっくりしたけど、元気そうでなによりだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0053",
+   "off": "0x0BDE",
+   "ptr": [
+    "0x02F1"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「‥‥ええ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0054",
+   "off": "0x0BF4",
+   "ptr": [
+    "0x0306"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:11}{c1B}「なにをしている。早く戻れ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0055",
+   "off": "0x0C16",
+   "ptr": [
+    "0x0312"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:25}{c1B}「チッ。うるさいオトコだ‥‥それじゃウィップ。また」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0056",
+   "off": "0x0C50",
+   "ptr": [
+    "0x0321"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0057",
+   "off": "0x0C62",
+   "ptr": [
+    "0x0327"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『先生？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0058",
+   "off": "0x0C72",
+   "ptr": [
+    "0x0336"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ごめんなさい、ぼーっとしちゃって。神鷺さんのところへ行きましょうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0059",
+   "off": "0x0CBE",
+   "ptr": [
+    "0x033C"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、ハイ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV130/0060",
+   "off": "0x0CD4",
+   "ptr": [
+    "0x0342"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ウィップ先生って謎が多いな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

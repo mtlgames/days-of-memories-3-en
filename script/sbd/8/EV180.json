@@ -1,0 +1,106 @@
+{
+ "file": "8/snr/EV180.sbd",
+ "size": 482,
+ "code_end": "0x005E",
+ "pool_size": 388,
+ "entries": [
+  {
+   "id": "8/EV180/0000",
+   "off": "0x005E",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うーん、今日も気持ちいい空気！　京都は本当、いい所だよなー。永住したくなっちまうぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV180/0001",
+   "off": "0x00BA",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「‥‥ふん。まだ首を縦に振らぬ気か。拒めば拒むほど、我が手に入れたくなる‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV180/0002",
+   "off": "0x010E",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ん？　なんの話だ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV180/0003",
+   "off": "0x012A",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「この街もろとも、ハワード財団が買い占める」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV180/0004",
+   "off": "0x015C",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「そのためなら多少荒っぽいことをしてもいいぞ、ビリー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV180/0005",
+   "off": "0x0198",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:39}{c1B}「はっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV180/0006",
+   "off": "0x01A8",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あの校長ですら欲しがる土地、京都‥‥おそろしい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "file": "7/snr/EV256.sbd",
+ "size": 134,
+ "code_end": "0x002E",
+ "pool_size": 88,
+ "entries": [
+  {
+   "id": "7/EV256/0000",
+   "off": "0x002E",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いい旅館だな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV256/0001",
+   "off": "0x0048",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『将来は、こんな場所でゆっくりできたら幸せだろうな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,876 @@
+{
+ "file": "7/snr/EV114.sbd",
+ "size": 3573,
+ "code_end": "0x044D",
+ "pool_size": 2472,
+ "entries": [
+  {
+   "id": "7/EV114/0000",
+   "off": "0x044D",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「いや～色んなモノがひしめき合ってるね～！　絶景絶景♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0001",
+   "off": "0x048B",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『たしかに目の保養になるものがいっぱいだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0002",
+   "off": "0x04BD",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわ～！　見て見て！　キレイな扇子がたくさんだよ～！　か、買っちゃおうかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0003",
+   "off": "0x0515",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ねえねえ！　扇子よりずっとみさとに似合うものが売ってるよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0004",
+   "off": "0x0559",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「なに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0005",
+   "off": "0x0569",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ホラ、あそこのアニメショップにみさとが欲しそうなものがたーっくさん♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0006",
+   "off": "0x05B7",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ううう‥‥アンヘルちゃん、ヒドイ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0007",
+   "off": "0x05E5",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ジョーダンだって！　にゃはは～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0008",
+   "off": "0x060F",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ほどほどにしておけよ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0009",
+   "off": "0x0631",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ありゃりゃっ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0010",
+   "off": "0x0649",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「どうしたのアンヘルちゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0011",
+   "off": "0x066B",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あっちのほうで、殺陣講習やってるにゃ！　アタシあれやってみたい～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0012",
+   "off": "0x06B7",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なら行ってみるか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0013",
+   "off": "0x06D5",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ああっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0014",
+   "off": "0x06E7",
+   "ptr": [
+    "0x012D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「んっ？　どしたどした～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0015",
+   "off": "0x0709",
+   "ptr": [
+    "0x0145"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「む、むむむむむむむむむむ向こうに、きょ、恐竜がいる‥‥っ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0016",
+   "off": "0x074D",
+   "ptr": [
+    "0x014B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『特撮の湖だな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0017",
+   "off": "0x0767",
+   "ptr": [
+    "0x0151"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（子どもに人気のアトラクションだけど‥‥たしかに良くできた恐竜だな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0018",
+   "off": "0x07B5",
+   "ptr": [
+    "0x0157"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（どっちに行こうか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0019",
+   "off": "0x07CF",
+   "ptr": [
+    "0x015D"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "殺陣講習#特撮の湖",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0020",
+   "off": "0x07E1",
+   "ptr": [
+    "0x017F"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『殺陣講習に行ってみるか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0021",
+   "off": "0x0801",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そうこなくっちゃ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0022",
+   "off": "0x081D",
+   "ptr": [
+    "0x01AF"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:35}{c1B}「ようこそ、殺陣講習へ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0023",
+   "off": "0x083B",
+   "ptr": [
+    "0x01BE"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「こちらこそ～☆　とおー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0024",
+   "off": "0x085D",
+   "ptr": [
+    "0x01DC"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}バシッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0025",
+   "off": "0x0869",
+   "ptr": [
+    "0x01E2"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『バカ、いきなり斬り掛かるヤツがあるか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0026",
+   "off": "0x0899",
+   "ptr": [
+    "0x01E8"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:35}{c1B}「あら、あなたスジがいいのね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0027",
+   "off": "0x08BD",
+   "ptr": [
+    "0x01EE"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あったりまえよ～！　結局最後に勝つのはアタシなのよね～！　とあー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0028",
+   "off": "0x0909",
+   "ptr": [
+    "0x01F4"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『もうそのへんにしておけ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0029",
+   "off": "0x092D",
+   "ptr": [
+    "0x021E"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「おもしろかったにゃ！　スッキリスッキリ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0030",
+   "off": "0x095F",
+   "ptr": [
+    "0x0224"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん！　やってみたら楽しかったよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0031",
+   "off": "0x0989",
+   "ptr": [
+    "0x023C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「でもまだモノ足りないのよね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0032",
+   "off": "0x09B1",
+   "ptr": [
+    "0x0242"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0033",
+   "off": "0x09BF",
+   "ptr": [
+    "0x0269"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「茶屋まで来て喧嘩ふっかけるたぁ、上等じゃねえか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0034",
+   "off": "0x09F9",
+   "ptr": [
+    "0x026F"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「‥‥貴様がそのつもりなら‥‥殺ス！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0035",
+   "off": "0x0A25",
+   "ptr": [
+    "0x028D"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ドガッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0036",
+   "off": "0x0A2F",
+   "ptr": [
+    "0x02AB"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}バキッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0037",
+   "off": "0x0A39",
+   "ptr": [
+    "0x02B1"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今日は一段と物騒だな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0038",
+   "off": "0x0A5B",
+   "ptr": [
+    "0x02D5"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そうだっ！　あの人たちにまぜてもらおうっと！　大暴れしたいのにゃ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0039",
+   "off": "0x0AA9",
+   "ptr": [
+    "0x02DB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お、おい‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0040",
+   "off": "0x0ABF",
+   "ptr": [
+    "0x02E1"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ピュー{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0041",
+   "off": "0x0AC9",
+   "ptr": [
+    "0x02ED"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『行ってしまった‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0042",
+   "off": "0x0AE5",
+   "ptr": [
+    "0x0305"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ねぇんねぇん☆　おふたりさ～ん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0043",
+   "off": "0x0B0F",
+   "ptr": [
+    "0x031D"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「こらこらお嬢さん。そばに来たら怪我じゃすまなくなっちまうぜ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0044",
+   "off": "0x0B53",
+   "ptr": [
+    "0x0335"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「血を見たくなければ失せろ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0045",
+   "off": "0x0B79",
+   "ptr": [
+    "0x034D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アッハッハ～！　凄いセリフだよ、このヒト！　ウケる～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0046",
+   "off": "0x0BB9",
+   "ptr": [
+    "0x0365"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ビキッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0047",
+   "off": "0x0BC5",
+   "ptr": [
+    "0x036B"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「貴様‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0048",
+   "off": "0x0BD9",
+   "ptr": [
+    "0x0377"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「きゃっは～！　コワイコワイ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0049",
+   "off": "0x0C01",
+   "ptr": [
+    "0x037D"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「待たんかッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0050",
+   "off": "0x0C17",
+   "ptr": [
+    "0x0383"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アンヘルちゃんの逃げ足に勝てるっかにゃ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0051",
+   "off": "0x0C4B",
+   "ptr": [
+    "0x0389"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}バタバタバタバタ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0052",
+   "off": "0x0C63",
+   "ptr": [
+    "0x03A7"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわ‥‥アンヘルちゃん、スゴイ‥‥ッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0053",
+   "off": "0x0C93",
+   "ptr": [
+    "0x03AD"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ある意味ではな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0054",
+   "off": "0x0CAF",
+   "ptr": [
+    "0x03C9"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『特撮の湖にしようか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0055",
+   "off": "0x0CCB",
+   "ptr": [
+    "0x03EA"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ヤッター！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0056",
+   "off": "0x0CDF",
+   "ptr": [
+    "0x041A"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「すっごかったねー！　近くで見ると迫力満点だった！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0057",
+   "off": "0x0D1B",
+   "ptr": [
+    "0x0420"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「まさか火まで吹くと思わなかったにゃ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0058",
+   "off": "0x0D4B",
+   "ptr": [
+    "0x0426"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわわ～強くておっきくてカッコイイ‥‥そして炎‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0059",
+   "off": "0x0D87",
+   "ptr": [
+    "0x043E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「草薙君思い出しちゃう～ふにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0060",
+   "off": "0x0DAF",
+   "ptr": [
+    "0x0444"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「みさとはおめでたいヤツだ～ね～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV114/0061",
+   "off": "0x0DD7",
+   "ptr": [
+    "0x044A"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘルが言うか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

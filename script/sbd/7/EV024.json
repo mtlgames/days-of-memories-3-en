@@ -1,0 +1,820 @@
+{
+ "file": "7/snr/EV024.sbd",
+ "size": 2952,
+ "code_end": "0x02E5",
+ "pool_size": 2211,
+ "entries": [
+  {
+   "id": "7/EV024/0000",
+   "off": "0x02E5",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「まったく、かったるいよな。修学旅行にテーマもなにもないだろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0001",
+   "off": "0x0329",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「ばっと行って、がっと楽しんで、ざっと帰ってくればいいんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0002",
+   "off": "0x036D",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『とりあえず、なんか見つけて終わらせればいいさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0003",
+   "off": "0x03A3",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『レオナも修学旅行のテーマ探しだろ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0004",
+   "off": "0x03CF",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥ええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0005",
+   "off": "0x03E1",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「ふうん。で、なに探してんだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0006",
+   "off": "0x0407",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「あ、ちょっと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0007",
+   "off": "0x041D",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「なんだ、これ？　工場萌えの写真集かよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0008",
+   "off": "0x044B",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥返して」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0009",
+   "off": "0x045F",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「女の子らしくない趣味だよな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0010",
+   "off": "0x0483",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0011",
+   "off": "0x0495",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「そうだ。いい工場なら俺が教えてやるぜ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0012",
+   "off": "0x04C3",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「車の工場でロボットが並んでいるからかっこいいんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0013",
+   "off": "0x04FD",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「本当？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0014",
+   "off": "0x050D",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「ああ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0015",
+   "off": "0x051B",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「お土産も？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0016",
+   "off": "0x052F",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あるある。なんと十回行くと、タイヤが一個もらえる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0017",
+   "off": "0x0569",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おい、いいかげんなことを言うな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0018",
+   "off": "0x0591",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥嘘なのね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0019",
+   "off": "0x05A7",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "京を叱る#レオナをフォローする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0020",
+   "off": "0x05C5",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『からかうのはやめろよ、京』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0021",
+   "off": "0x05E7",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「いや、まさか、こんな子供だましを信じるとは思わなくて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0022",
+   "off": "0x0625",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥子供で悪かったわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0023",
+   "off": "0x0643",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おい、レオナ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0024",
+   "off": "0x0659",
+   "ptr": [
+    "0x0179"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あ～あ。短気だな、レオナは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0025",
+   "off": "0x067D",
+   "ptr": [
+    "0x017F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今のは京が悪いだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0026",
+   "off": "0x069B",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「{given}が俺を責めるからだろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0027",
+   "off": "0x06BA",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『人のせいにするな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0028",
+   "off": "0x06D4",
+   "ptr": [
+    "0x0191"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「はい、はい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0029",
+   "off": "0x06E8",
+   "ptr": [
+    "0x0197"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（気分悪くしただろうな、レオナ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0030",
+   "off": "0x070E",
+   "ptr": [
+    "0x019D"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（けど、京の性格はなおらないか‥‥。耐えてくれ、レオナ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0031",
+   "off": "0x074C",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『タイヤはムリだけど、ほかに何かあるかもしれないから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0032",
+   "off": "0x0788",
+   "ptr": [
+    "0x01DA"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「まさか、信じるとは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0033",
+   "off": "0x07A4",
+   "ptr": [
+    "0x0204"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「ぐっ。あにすんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0034",
+   "off": "0x07C0",
+   "ptr": [
+    "0x020A"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『京はふざけすぎだ。あっちの方でも調べてろ。バイクの本もあったぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0035",
+   "off": "0x0808",
+   "ptr": [
+    "0x0222"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「おっ、マジかよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0036",
+   "off": "0x0822",
+   "ptr": [
+    "0x0237"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「お土産はないのね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0037",
+   "off": "0x083C",
+   "ptr": [
+    "0x023D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お土産のある工場がいいんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0038",
+   "off": "0x0860",
+   "ptr": [
+    "0x0243"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥ええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0039",
+   "off": "0x0872",
+   "ptr": [
+    "0x0249"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『工場じゃなくても、お土産もらえるところならあるが』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0040",
+   "off": "0x08AC",
+   "ptr": [
+    "0x0258"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥工場以外でお土産がもらえるなんて知らなかったわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0041",
+   "off": "0x08E8",
+   "ptr": [
+    "0x025E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そっか。でも結構あると思うけどな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0042",
+   "off": "0x0912",
+   "ptr": [
+    "0x0264"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『体験教室とかでも、もらえるところはあるし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0043",
+   "off": "0x0944",
+   "ptr": [
+    "0x0273"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥体験教室」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0044",
+   "off": "0x095A",
+   "ptr": [
+    "0x0279"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（あれ、テンション低いな。やっぱ、工場がいいのか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0045",
+   "off": "0x0992",
+   "ptr": [
+    "0x027F"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なあ、レオナってお土産と工場ならどっちが好きなんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0046",
+   "off": "0x09D0",
+   "ptr": [
+    "0x028E"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「そ、それは‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0047",
+   "off": "0x09E8",
+   "ptr": [
+    "0x0294"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（わ、なんか、すごい難しい顔をしてる）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0048",
+   "off": "0x0A14",
+   "ptr": [
+    "0x029A"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（そんな究極の選択なのか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0049",
+   "off": "0x0A34",
+   "ptr": [
+    "0x02A9"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「すぐに、答えられない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0050",
+   "off": "0x0A52",
+   "ptr": [
+    "0x02AF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいよ。そこまで真剣にならなくても』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0051",
+   "off": "0x0A7E",
+   "ptr": [
+    "0x02B5"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0052",
+   "off": "0x0A90",
+   "ptr": [
+    "0x02BB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだ。京都のお土産ってテーマもいいかもな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0053",
+   "off": "0x0AC4",
+   "ptr": [
+    "0x02CA"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥おもしろそう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0054",
+   "off": "0x0ADE",
+   "ptr": [
+    "0x02D0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃ、俺はそのテーマにしとくか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0055",
+   "off": "0x0B06",
+   "ptr": [
+    "0x02D6"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それでレオナが好きそうなのがあったら教えるかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0056",
+   "off": "0x0B3E",
+   "ptr": [
+    "0x02DC"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥ありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV024/0057",
+   "off": "0x0B56",
+   "ptr": [
+    "0x02E2"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（レオナにお礼言われるのは悪い気がしないな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

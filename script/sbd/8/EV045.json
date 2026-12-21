@@ -1,0 +1,50 @@
+{
+ "file": "8/snr/EV045.sbd",
+ "size": 190,
+ "code_end": "0x0034",
+ "pool_size": 138,
+ "entries": [
+  {
+   "id": "8/EV045/0000",
+   "off": "0x0034",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あれ、知り合いが誰もいねえ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV045/0001",
+   "off": "0x0058",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まさか俺にナイショでどこかで遊んでやがるのか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV045/0002",
+   "off": "0x0090",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなこと、まかりとおらせねえぞ！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

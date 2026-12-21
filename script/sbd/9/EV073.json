@@ -1,0 +1,1016 @@
+{
+ "file": "9/snr/EV073.sbd",
+ "size": 5098,
+ "code_end": "0x03EA",
+ "pool_size": 4096,
+ "entries": [
+  {
+   "id": "9/EV073/0000",
+   "off": "0x03EA",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「よく来たな、諸君」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0001",
+   "off": "0x0404",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええ。一応、合同課題ですし。えーっと、今日はいったいどんな内容で‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0002",
+   "off": "0x0454",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「今日、諸君が調査するのは我が町の歴史だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0003",
+   "off": "0x0484",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『葵花町の歴史？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0004",
+   "off": "0x049C",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「歴史をさぐり、我が覇天高校と星翔学園の秘密をつかむのだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0005",
+   "off": "0x04DC",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『秘密‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0006",
+   "off": "0x04F0",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「それでは、健闘を祈る！　ハッハッハ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0007",
+   "off": "0x0522",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「ふたつの学校に隠された秘密‥‥いったいなんなのでしょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0008",
+   "off": "0x0562",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「きっと、血塗られた過去があるのですね。対立しなければならないような過去が」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0009",
+   "off": "0x05B4",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「俺と京のようにか‥‥フン、面白い。それなら探してやらんでもない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0010",
+   "off": "0x05FC",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え‥‥そんな恐ろしい秘密なのか？　この課題は』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0011",
+   "off": "0x0632",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「けがらわしい‥‥。わたくし、そんなおぞましい課題には関わりませんから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0012",
+   "off": "0x0680",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんな秘密だと決まったわけじゃないよ、まだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0013",
+   "off": "0x06B4",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「どんな秘密にしても、学校の過去になど興味ありません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0014",
+   "off": "0x06F0",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「気にならないのですか？　自分たちの学校も関係しているんですよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0015",
+   "off": "0x0736",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしには関係ないことでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0016",
+   "off": "0x0762",
+   "ptr": [
+    "0x0106"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「バーンシュタイン家と無関係とは言い切れませんよ。そちらも暗い噂があるようですし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0017",
+   "off": "0x07BA",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「我が一族を愚弄する気？　許しませんわよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0018",
+   "off": "0x07EC",
+   "ptr": [
+    "0x0124"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「まさか。巨大な力を持ってることは、素晴らしいことじゃないですか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0019",
+   "off": "0x0834",
+   "ptr": [
+    "0x012A"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おい、話が変な方向に行ってるぞ。まだどんな秘密かもわからないんだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0020",
+   "off": "0x0882",
+   "ptr": [
+    "0x0130"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『とりあえず、どうやって探すかを考えないとだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0021",
+   "off": "0x08B8",
+   "ptr": [
+    "0x013F"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「そうですね。闇雲に探すのは効率が悪いですから、方向を絞った方がいいかもしれません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0022",
+   "off": "0x0912",
+   "ptr": [
+    "0x0145"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『絞るって、なにに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0023",
+   "off": "0x092E",
+   "ptr": [
+    "0x0154"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「町内で起こった事件についてだけ調べるとか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0024",
+   "off": "0x0964",
+   "ptr": [
+    "0x015A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『やっぱりそっち方向なのか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0025",
+   "off": "0x098A",
+   "ptr": [
+    "0x0160"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え、えっと、ローズはどうしたらいいと思う？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0026",
+   "off": "0x09BE",
+   "ptr": [
+    "0x016F"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「知りません。町の歴史を調べたいなら、町長にでもたずねればいいでしょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0027",
+   "off": "0x0A0C",
+   "ptr": [
+    "0x0175"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なるほど、それはたしかに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0028",
+   "off": "0x0A2E",
+   "ptr": [
+    "0x017B"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「そうですね、町長もグルという可能性もありますし‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0029",
+   "off": "0x0A6A",
+   "ptr": [
+    "0x0181"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だから話をややこしくしない！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0030",
+   "off": "0x0A90",
+   "ptr": [
+    "0x0187"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「覇天高校の人間って、本当に野蛮な人ばかりなんですね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0031",
+   "off": "0x0ACC",
+   "ptr": [
+    "0x018D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくし、とてもついていけません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0032",
+   "off": "0x0AF6",
+   "ptr": [
+    "0x019C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「ならば、弱者は巣へ帰るがいい。目ざわりだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0033",
+   "off": "0x0B28",
+   "ptr": [
+    "0x01A2"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「な、なんですってぇ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0034",
+   "off": "0x0B48",
+   "ptr": [
+    "0x01A8"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ‥‥早くこの人たちをまとめないと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0035",
+   "off": "0x0B7A",
+   "ptr": [
+    "0x01AE"
+   ],
+   "raw_len": 33,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "犯罪・事故を調べる#町長に話を聞く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0036",
+   "off": "0x0B9C",
+   "ptr": [
+    "0x01C7"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『よ、よし！　高嶺さんがそこまで言うなら、事件の線で調べてみよう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0037",
+   "off": "0x0BE6",
+   "ptr": [
+    "0x01EE"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あなたまでそんな考えなの？　正気を疑いますわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0038",
+   "off": "0x0C1C",
+   "ptr": [
+    "0x01F4"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まぁまぁ。なにも見つからなければ安心できるじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0039",
+   "off": "0x0C5A",
+   "ptr": [
+    "0x0203"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「では、みなさんで図書室へ行きますか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0040",
+   "off": "0x0C86",
+   "ptr": [
+    "0x0209"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしは遠慮します！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0041",
+   "off": "0x0CA6",
+   "ptr": [
+    "0x0218"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「俺も単独で行動させてもらう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0042",
+   "off": "0x0CCA",
+   "ptr": [
+    "0x021E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はぁ‥‥結局バラバラか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0043",
+   "off": "0x0CEA",
+   "ptr": [
+    "0x0239"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥えーっと、学校の事件について書かれた本なんてあるかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0044",
+   "off": "0x0D2C",
+   "ptr": [
+    "0x0248"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「{surname}さん、ありがとうございます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0045",
+   "off": "0x0D51",
+   "ptr": [
+    "0x024E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なにが？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0046",
+   "off": "0x0D63",
+   "ptr": [
+    "0x0254"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「私の意見を尊重してくださって。早く秘密が見つかるといいです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0047",
+   "off": "0x0DA7",
+   "ptr": [
+    "0x025A"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕はあまり見つかってほしくないけどね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0048",
+   "off": "0x0DD5",
+   "ptr": [
+    "0x0260"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「平和主義ですね、{surname}さん。昔はそうは見えませんでしたけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0049",
+   "off": "0x0E14",
+   "ptr": [
+    "0x0266"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕は生まれたときから気の小さい平和主義者だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0050",
+   "off": "0x0E4A",
+   "ptr": [
+    "0x0275"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「‥‥つまらないです。本気になってほしいのですけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0051",
+   "off": "0x0E84",
+   "ptr": [
+    "0x027B"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なにを期待しているのかわからないけど、変な期待はしないでくれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0052",
+   "off": "0x0ECC",
+   "ptr": [
+    "0x029F"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「‥‥で、憔悴しきった顔で戻ってきて、どうしたのだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0053",
+   "off": "0x0F06",
+   "ptr": [
+    "0x02A5"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥すみません。あらゆる犯罪資料に目を通したのですが、見つかりませんでした』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0054",
+   "off": "0x0F5A",
+   "ptr": [
+    "0x02C3"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「だから言ったでしょう！　つまらない妄想にとらわれるから、こうなるんですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0055",
+   "off": "0x0FAE",
+   "ptr": [
+    "0x02C9"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「フン‥‥紙の中を探しても、なにも見つかりはしない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0056",
+   "off": "0x0FE8",
+   "ptr": [
+    "0x02DE"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「探し方が甘かったようですね。今度は私も本気で挑みます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0057",
+   "off": "0x1026",
+   "ptr": [
+    "0x02E4"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、そういう問題でもないような‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0058",
+   "off": "0x1054",
+   "ptr": [
+    "0x0300"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ここはローズの言うように、町長さんに聞くのが確実だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0059",
+   "off": "0x1092",
+   "ptr": [
+    "0x0318"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ホホホ！　当然ですわ、わたくしの案が一番に決まってます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0060",
+   "off": "0x10D2",
+   "ptr": [
+    "0x0327"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「そうですね。町長なら、町で起きた事件にもくわしいでしょうし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0061",
+   "off": "0x1116",
+   "ptr": [
+    "0x032D"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、事件って決まったわけじゃ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0062",
+   "off": "0x1142",
+   "ptr": [
+    "0x0342"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「ならば俺も町長とやらに挨拶してやろうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0063",
+   "off": "0x1172",
+   "ptr": [
+    "0x0348"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そ、それは‥‥八神にはちょっと控えていてもらおうかな。はは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0064",
+   "off": "0x11B6",
+   "ptr": [
+    "0x0366"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「下民の出番はなくってよ。このわたくしが直々に解決してさしあげますから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0065",
+   "off": "0x1206",
+   "ptr": [
+    "0x038A"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「‥‥で、話しは聞けたんだろうな。我が校の秘密とやらを」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0066",
+   "off": "0x1244",
+   "ptr": [
+    "0x03A8"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「当然ですわ。覇天高校と星翔学園は、もとは同じ学校だった。真相はこれでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0067",
+   "off": "0x129A",
+   "ptr": [
+    "0x03AE"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしとしては、この野蛮な学校と同じだったなど、信じたくもありませんけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0068",
+   "off": "0x12EE",
+   "ptr": [
+    "0x03C6"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:07}{c1B}「どうして分裂したんでしょうね。‥‥やはり事件が裏にあるのでしょうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0069",
+   "off": "0x133A",
+   "ptr": [
+    "0x03CC"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「フン‥‥人がいれば、争いは起こる。俺と京のような人間がいれば、なおさらな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0070",
+   "off": "0x138C",
+   "ptr": [
+    "0x03D2"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まぁ、とりあえず課題をクリアできてよかったよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV073/0071",
+   "off": "0x13C2",
+   "ptr": [
+    "0x03E7"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ちゃんとわたくしに感謝なさい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

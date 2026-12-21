@@ -1,0 +1,92 @@
+{
+ "file": "7/snr/EV070.sbd",
+ "size": 436,
+ "code_end": "0x0091",
+ "pool_size": 291,
+ "entries": [
+  {
+   "id": "7/EV070/0000",
+   "off": "0x0091",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「バスガイドさん！　こっちでお話しようよぉ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV070/0001",
+   "off": "0x00C5",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「ごめんくださいまし。こちらのお客様が先ですわっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV070/0002",
+   "off": "0x00FF",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「え～。いっしょに遊ぼうよ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV070/0003",
+   "off": "0x0125",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『クーラ、ムチャいうな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV070/0004",
+   "off": "0x0143",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「じゃあ{given}、ヒマだからバスの外の風景を解説してよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV070/0005",
+   "off": "0x017A",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『くっ‥‥。旅行委員はバスガイドまでやらされるのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

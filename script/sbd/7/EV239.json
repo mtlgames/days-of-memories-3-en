@@ -1,0 +1,246 @@
+{
+ "file": "7/snr/EV239.sbd",
+ "size": 964,
+ "code_end": "0x00F2",
+ "pool_size": 722,
+ "entries": [
+  {
+   "id": "7/EV239/0000",
+   "off": "0x00F2",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}♪～♪～{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0001",
+   "off": "0x00FE",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥もう少し音量を下げないか、アンヘル』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0002",
+   "off": "0x012E",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「エー？　これぐらいじゃないと、迫力ないじゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0003",
+   "off": "0x0164",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いやでも、真横で歌われる身にも‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0004",
+   "off": "0x0190",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「次は{given}ちゃんの番だよ？　熱～いラブソング、お願いね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0005",
+   "off": "0x01CD",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はぁ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0006",
+   "off": "0x01DF",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「にゃはは！　やった、高得点！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0007",
+   "off": "0x0205",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんなにくっつくなって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0008",
+   "off": "0x0225",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 78,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「昨日、クーラと来たときは負けちゃったからね。今度こそ{given}ちゃんに勝つぞー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0009",
+   "off": "0x0274",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『聞いてない‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0010",
+   "off": "0x028C",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ふん。おまえが勝てるか。俺を誰だと思ってる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0011",
+   "off": "0x02C0",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「うにゃ？　{given}ちゃん、本気で歌ってくれるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0012",
+   "off": "0x02F3",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ。カラオケもいらない。俺の声だけあればいい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0013",
+   "off": "0x032B",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『魂ぶつけて歌うから、覚悟して聴けよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0014",
+   "off": "0x0357",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これからも、ずっとな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0015",
+   "off": "0x0379",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「全部のエンディングを見てくれたんだね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV239/0016",
+   "off": "0x03A9",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「Congratulations！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

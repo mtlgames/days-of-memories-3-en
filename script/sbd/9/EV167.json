@@ -1,0 +1,582 @@
+{
+ "file": "9/snr/EV167.sbd",
+ "size": 2248,
+ "code_end": "0x0213",
+ "pool_size": 1717,
+ "entries": [
+  {
+   "id": "9/EV167/0000",
+   "off": "0x0213",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「あら、{given}くん。あなたも一緒にいかが？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0001",
+   "off": "0x0240",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『こんにちは、舞さん‥‥って、そんなにいっぱいお汁粉注文してどうするの！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0002",
+   "off": "0x0292",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ここのポイントカードが埋まったから、好きなものを思う存分食べてやろうと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0003",
+   "off": "0x02E8",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それにしても極端すぎるんじゃないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0004",
+   "off": "0x0316",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そうよね。少しはおはぎに回せば良かったわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0005",
+   "off": "0x0348",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あくまで甘味にこだわるんだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0006",
+   "off": "0x0370",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「手伝ってあげようか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0007",
+   "off": "0x038E",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アテナちゃん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0008",
+   "off": "0x03A4",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「いいわねぇ、ジャパニーズ・デザート！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0009",
+   "off": "0x03D2",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「アテナちゃんのスイーツレーダーがピコピコ鳴ってるよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0010",
+   "off": "0x0410",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「頼もしいわねえ。じゃあ、一緒にどうぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0011",
+   "off": "0x043E",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 33,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "僕も一緒に食べる#僕は応援に回るよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0012",
+   "off": "0x0460",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕もご一緒させてもらおうかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0013",
+   "off": "0x0486",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（舞さんと一緒の席に座れるしね）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0014",
+   "off": "0x04AC",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「じゃあ、{given}くんはどこからどこまで食べる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0015",
+   "off": "0x04DD",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「私はここからここまで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0016",
+   "off": "0x04FD",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥これはなかなかに暴力的な量だな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0017",
+   "off": "0x0529",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥グ、グググ。これ以上は、もう‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0018",
+   "off": "0x0557",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「し・あ・わ・せ♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0019",
+   "off": "0x0571",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「今日だけダイエットのことは忘れるわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0020",
+   "off": "0x059F",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「次はどれにする？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0021",
+   "off": "0x05B9",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「えっとねー、次はパフェ系がいいかなー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0022",
+   "off": "0x05E7",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まだ食べるの！？　女の子の別腹って違う宇宙につながってるのか‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0023",
+   "off": "0x0633",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕は応援に回らせてもらうよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0024",
+   "off": "0x0657",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ねえねえ。せっかく応援してくれるんだし、競争してみない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0025",
+   "off": "0x0699",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0026",
+   "off": "0x06A7",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「どっちがより早くお汁粉を平らげられるか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0027",
+   "off": "0x06D9",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「受けて立つわ。早食いってことね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0028",
+   "off": "0x0703",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『な、なんだか話が過激な方向に‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0029",
+   "off": "0x072D",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「審判はお願いね、{given}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0030",
+   "off": "0x074C",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「私が美人だからって、ひいきしちゃダメよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0031",
+   "off": "0x077E",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『わかったよ。じゃあ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0032",
+   "off": "0x079E",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『レディ・ゴー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0033",
+   "off": "0x07B6",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ガバッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0034",
+   "off": "0x07C0",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ごちそうさまー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0035",
+   "off": "0x07DA",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ちょ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0036",
+   "off": "0x07EE",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ひと呑みかよ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0037",
+   "off": "0x0806",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「私の勝ちだね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0038",
+   "off": "0x081E",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも、味わって食べないと、もったいなくない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0039",
+   "off": "0x0854",
+   "ptr": [
+    "0x0201"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「お汁粉を愛している私には、ああいう食べ方は、ちょっと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV167/0040",
+   "off": "0x0896",
+   "ptr": [
+    "0x0210"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「あ、あれ。試合に勝って勝負に負けた感じ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

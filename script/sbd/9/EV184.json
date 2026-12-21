@@ -1,0 +1,554 @@
+{
+ "file": "9/snr/EV184.sbd",
+ "size": 2213,
+ "code_end": "0x01A1",
+ "pool_size": 1796,
+ "entries": [
+  {
+   "id": "9/EV184/0000",
+   "off": "0x01A1",
+   "ptr": [
+    "0x0038"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（玲奈の彼氏になるってことは、据え膳を前にして断食するようなもんだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0001",
+   "off": "0x01EB",
+   "ptr": [
+    "0x003E"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥まあ、慣れてくると、それはそれで楽しいと思えるから、人間ってすごい）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0002",
+   "off": "0x023B",
+   "ptr": [
+    "0x0044"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（やっぱり僕、マゾだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0003",
+   "off": "0x0259",
+   "ptr": [
+    "0x004A"
+   ],
+   "raw_len": 14,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「{given}ー♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0004",
+   "off": "0x0268",
+   "ptr": [
+    "0x0068"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ねえねえ。これ、読んでちょうだい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0005",
+   "off": "0x0292",
+   "ptr": [
+    "0x006E"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥お前、授業中だぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0006",
+   "off": "0x02B0",
+   "ptr": [
+    "0x0074"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「あれ、{given}が急に真面目だー。生意気ー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0007",
+   "off": "0x02DB",
+   "ptr": [
+    "0x007A"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんで席が真後ろの奴から毎日ラブレターをもらわなくちゃいけないんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0008",
+   "off": "0x0329",
+   "ptr": [
+    "0x0080"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『しかも毎日一緒に登下校までしてるのに。よく書くことあるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0009",
+   "off": "0x036B",
+   "ptr": [
+    "0x0086"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「いいじゃない。楽しいんだもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0010",
+   "off": "0x0391",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『楽しいならいいけどさ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0011",
+   "off": "0x03B3",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「いつもありがとう、{given}。アタシのわがまま聞いてくれて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0012",
+   "off": "0x03F2",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「今は信用してるよ。アタシと同じくらい、アンタがアタシのこと愛してくれてるって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0013",
+   "off": "0x0448",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ちょ‥‥本当やめて。恥ずかしい。授業中だから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0014",
+   "off": "0x047E",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それともこれ、新手のマゾプレイ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0015",
+   "off": "0x04A8",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アタシを愛してくれる{given}と一緒にいると‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0016",
+   "off": "0x04D9",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「キスくらいは、いいかなって思えてきたよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0017",
+   "off": "0x0509",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『マジでっ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0018",
+   "off": "0x051F",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「静かにしろ、この雑魚が！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0019",
+   "off": "0x0541",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『すんませんっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0020",
+   "off": "0x0559",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ははは、怒られてやんの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0021",
+   "off": "0x0579",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（くそー。今に見てろよ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0022",
+   "off": "0x0597",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（僕がどれだけスケベなのか、思い知らせてやる！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0023",
+   "off": "0x05CD",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥当分、いや、だいぶ先のことになりそうだけど‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0024",
+   "off": "0x0609",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（玲奈の彼氏になるってことは、据え膳を前にして断食するようなもんだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0025",
+   "off": "0x0653",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（当然、僕には耐えられるはずもなく‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0026",
+   "off": "0x0681",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あっという間に僕らの関係は終わった）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0027",
+   "off": "0x06AD",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（だけど‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0028",
+   "off": "0x06C1",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「おはよっ、ヘタレスケベ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0029",
+   "off": "0x06E3",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それをあだ名で定着させるなー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0030",
+   "off": "0x070B",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「でもヘタレでスケベでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0031",
+   "off": "0x072F",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『くっ、反論できない！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0032",
+   "off": "0x074D",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（玲奈との関係は、付き合っていた頃となにも変わらない）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0033",
+   "off": "0x0789",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（むしろ気兼ねしなくなって、前より仲が良くなったかもしれない）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0034",
+   "off": "0x07CD",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「今日、帰り道に新しいアイスクリームショップ見つけてさー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0035",
+   "off": "0x080D",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいねえ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0036",
+   "off": "0x081F",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「行こう、行こう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0037",
+   "off": "0x0839",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（本当、友情と愛情の違いってなんだったんだろう？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV184/0038",
+   "off": "0x0871",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（楽しい毎日だけど、それがなんだか淋しい‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

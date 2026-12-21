@@ -1,0 +1,582 @@
+{
+ "file": "7/snr/EV124.sbd",
+ "size": 2206,
+ "code_end": "0x01FB",
+ "pool_size": 1699,
+ "entries": [
+  {
+   "id": "7/EV124/0000",
+   "off": "0x01FB",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『静かだな‥‥。偉い人じゃないと来れない町なんだろうな。祗園』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0001",
+   "off": "0x023F",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「何もなくてつまんなーい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0002",
+   "off": "0x025F",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『つまんなくはないだろ。舞妓さんもいるし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0003",
+   "off": "0x028F",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「なんであんな白く塗ってるの？　ナチュラルメイクの方がかわいいのに～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0004",
+   "off": "0x02DB",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ガキには舞妓の美しさがわからんのだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0005",
+   "off": "0x0307",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ここは舞妓の衣装の貸し出しもあるらしいが、おまえたちには無用だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0006",
+   "off": "0x0351",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「やる！　クーラも舞妓になるー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0007",
+   "off": "0x0379",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アタシアタシ！　アタシの方が似合うって！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0008",
+   "off": "0x03AB",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『できるのはひとりだけだ。ここは譲り合って‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0009",
+   "off": "0x03E1",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ヤダヤダ！　クーラがやりたい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0010",
+   "off": "0x0409",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アタシだってやりたい！　ひとりだけなんてズルイー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0011",
+   "off": "0x0445",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥やっぱり、こうなるのか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0012",
+   "off": "0x0469",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これは、ちゃんと仲直りをするチャンスだ。譲った方がかっこいいぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0013",
+   "off": "0x04B1",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「譲るなんてイヤ！　クーラが着る！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0014",
+   "off": "0x04DB",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「クーラなんかより、アタシ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0015",
+   "off": "0x04FF",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「サイテー！　アンヘルなんて大ッ嫌い！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0016",
+   "off": "0x052D",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「クーラのワガママ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0017",
+   "off": "0x0549",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ダメだこりゃ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0018",
+   "off": "0x0563",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 13,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "怒る#ほっとく",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0019",
+   "off": "0x0571",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いい加減にしろよ、ふたりとも！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0020",
+   "off": "0x0599",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『修学旅行に来てまで、もめるな！　高校生だろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0021",
+   "off": "0x05CF",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「‥‥うぅ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0022",
+   "off": "0x05E1",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ふたりが譲らないなら、ジャンケンだ。勝ったほうが舞妓になれる。それでいいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0023",
+   "off": "0x0635",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0024",
+   "off": "0x0647",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ワーイ！　クーラの勝ち～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0025",
+   "off": "0x0669",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「クゥゥ～、ぐやじいいーー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0026",
+   "off": "0x068B",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これはしょうがないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0027",
+   "off": "0x06A9",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ねぇねぇ、似合ってる？　{given}、似合ってる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0028",
+   "off": "0x06DA",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はいはい、似合ってる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0029",
+   "off": "0x06F8",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「もー、ちゃんと言ってよ、この服けっこうキツイんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0030",
+   "off": "0x0738",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『もういい。ふたりで決めろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0031",
+   "off": "0x075A",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ぜったいクーラが着る～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0032",
+   "off": "0x077C",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アンタには譲んないから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0033",
+   "off": "0x079E",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「いい加減にしろ‥‥ガキどもが」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0034",
+   "off": "0x07C4",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0035",
+   "off": "0x07D0",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（うっ‥‥。こんなところでも‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0036",
+   "off": "0x07F8",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『す、すいません』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0037",
+   "off": "0x0810",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「なんだーい、いい男なのに器量が小さいぞー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0038",
+   "off": "0x0844",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ソーダ、ソーダ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0039",
+   "off": "0x085E",
+   "ptr": [
+    "0x01F2"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「‥‥もう、殺ス！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV124/0040",
+   "off": "0x0878",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『！！　おまえら、逃げるぞっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

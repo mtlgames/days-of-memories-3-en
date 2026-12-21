@@ -1,0 +1,302 @@
+{
+ "file": "8/snr/EV174.sbd",
+ "size": 1253,
+ "code_end": "0x0135",
+ "pool_size": 944,
+ "entries": [
+  {
+   "id": "8/EV174/0000",
+   "off": "0x0135",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「倉庫の掃除もすんだ？　リムルル」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0001",
+   "off": "0x015D",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「うん！　ちゃーんとキレイにしてきたよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0002",
+   "off": "0x018D",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「私は今から買出しに行くけど、旅館のこと、お願いね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0003",
+   "off": "0x01C7",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「最近、よくない気がこの近くに立ち込めてるから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0004",
+   "off": "0x0201",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「うん。旅館のみんなはリムルルが守るから、姉様も気をつけてね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0005",
+   "off": "0x0245",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「ええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0006",
+   "off": "0x0253",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだ？　よくない気って』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0007",
+   "off": "0x0275",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「{given}さん、聞いてたんですか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0008",
+   "off": "0x0296",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ああ‥‥なにかよくないことでも起きたのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0009",
+   "off": "0x02CA",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「なんでもないよ、おにーさん！　気にしないで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0010",
+   "off": "0x02FE",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "わかった#気にする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0011",
+   "off": "0x0310",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そっか。ならいーけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0012",
+   "off": "0x032E",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「よかったー。おにーさんが単純で安心したよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0013",
+   "off": "0x0360",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へえ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0014",
+   "off": "0x0370",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「リムルル！　なんてこと言うの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0015",
+   "off": "0x0398",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「ごめんなさい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0016",
+   "off": "0x03B2",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なにがなにやら‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0017",
+   "off": "0x03CE",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いや、気になるって！　なにかあったんなら、ちゃんと話してくれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0018",
+   "off": "0x0416",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥ごめんなさい。まだ話せることではないのです。この町の問題なのです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0019",
+   "off": "0x0464",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 88,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『みずくせーな！　困ってんだったら、はっきり言えよ！　この{given}様が助けてやるからな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV174/0020",
+   "off": "0x04BD",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥はい。ありがとうございます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

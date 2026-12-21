@@ -1,0 +1,106 @@
+{
+ "file": "8/snr/EV055.sbd",
+ "size": 452,
+ "code_end": "0x007F",
+ "pool_size": 325,
+ "entries": [
+  {
+   "id": "8/EV055/0000",
+   "off": "0x007F",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『シャオロン、楽しんでるか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV055/0001",
+   "off": "0x00A3",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「はい、楽しんでおります。京都は素晴らしい町ですね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV055/0002",
+   "off": "0x00DD",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「よかったらカラオケはいかがですか？　デュエットもできますよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV055/0003",
+   "off": "0x0123",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そんな、私の歌なんてとても‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV055/0004",
+   "off": "0x014B",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いいじゃねぇか。いっしょに歌おうぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV055/0005",
+   "off": "0x0177",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さま‥‥どうなっても知りませんよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV055/0006",
+   "off": "0x01A2",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そ、そんなにヘタなのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

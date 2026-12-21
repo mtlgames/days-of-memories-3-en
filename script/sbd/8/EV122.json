@@ -1,0 +1,470 @@
+{
+ "file": "8/snr/EV122.sbd",
+ "size": 2248,
+ "code_end": "0x01D1",
+ "pool_size": 1783,
+ "entries": [
+  {
+   "id": "8/EV122/0000",
+   "off": "0x01D1",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『きもちいい風だな！　なんだか男のロマンを感じるぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0001",
+   "off": "0x020D",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ふふ。{given}君はかわいらしいこと言うわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0002",
+   "off": "0x023A",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おまえは、いちいち俺を子供あつかいするな！　同い年のくせに！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0003",
+   "off": "0x0280",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「だって、アンディ先生と比べると、やっぱり子供なんだもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0004",
+   "off": "0x02C0",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『またアンディ先生かよ！　フラれてるくせに、しつこい女だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0005",
+   "off": "0x0302",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「不吉なこと言わないでよ！　そんな性格だからモテないのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0006",
+   "off": "0x0344",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うるせぇ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0007",
+   "off": "0x0358",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「あの、そんなことありません‥‥{given}さまは‥‥けして子供では‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0008",
+   "off": "0x039D",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ん？　シャオロンちゃんは{given}君が大人の男だと思うの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0009",
+   "off": "0x03D8",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そ、その‥‥素晴らしい人だと‥‥思います‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0010",
+   "off": "0x040E",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「まぁ！　モテてるわよ、{given}君！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0011",
+   "off": "0x0433",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『からかうなよ、舞！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0012",
+   "off": "0x044F",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わたしの恋心をからかったのは{given}君じゃない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0013",
+   "off": "0x0480",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君は、好きな人がいないから、そういう気持ちがわからないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0014",
+   "off": "0x04C5",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 11,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "いない#いる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0015",
+   "off": "0x04D1",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うぐ、たしかに‥‥いないからわからないのかもしれねぇな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0016",
+   "off": "0x0511",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ダメよ～、恋はしないと。目の前にこんな魅力的な女性がいるんだから、簡単でしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0017",
+   "off": "0x0569",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『は？　俺が舞のこと好きになってもいいのかよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0018",
+   "off": "0x059F",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「恋にいいも悪いもないじゃない。自然とわきあがるものでしょう。ね、シャオロン？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0019",
+   "off": "0x05F5",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「わ、私にはわかりません‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0020",
+   "off": "0x061B",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、俺にだって好きなヤツぐらいいるぜ‥‥！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0021",
+   "off": "0x064F",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「本当！？　誰よ、誰なのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0022",
+   "off": "0x0673",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「不知火さん、ムリに聞いてはいけません‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0023",
+   "off": "0x06A5",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 88,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうね。{given}君の恋だもの。失敗する可能性高いんだから、デリケートにあつかわないとね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0024",
+   "off": "0x06FE",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どこまで失礼なんだよ、おまえは！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0025",
+   "off": "0x0728",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「案外‥‥シャオロンだったりして？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0026",
+   "off": "0x0752",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「な、なにを言うんですか、不知火さん！　そんなわけありません！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0027",
+   "off": "0x0798",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わかんないじゃーん。シャオロンちゃん、チャンスよ、チャンス」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0028",
+   "off": "0x07DC",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「からかわないでください！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0029",
+   "off": "0x07FE",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「こういうときは男から告白するもんだぞ、坊主！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0030",
+   "off": "0x0834",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0031",
+   "off": "0x0842",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「めんこいおなごに言い寄られて、断る男がいるか？　あぁ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV122/0032",
+   "off": "0x0882",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いきなり出てきてなんなんですか！　勝手に会話に入るなーーー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

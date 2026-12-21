@@ -1,0 +1,554 @@
+{
+ "file": "7/snr/EV157.sbd",
+ "size": 2116,
+ "code_end": "0x0243",
+ "pool_size": 1537,
+ "entries": [
+  {
+   "id": "7/EV157/0000",
+   "off": "0x0243",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『絶景だな‥‥。ちょっと高すぎる気もするが』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0001",
+   "off": "0x0275",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃん、高いトコ苦手なの～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0002",
+   "off": "0x029C",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『苦手なヤツの方が多いだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0003",
+   "off": "0x02BE",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アタシは平気だにゃ～。ほらほら、もっと景色を見ようよ、{given}ちゃ～ん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0004",
+   "off": "0x0307",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『バカ、押すな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0005",
+   "off": "0x031F",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「危ないわ‥‥ふたりとも」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0006",
+   "off": "0x033F",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『レオナ、助けてくれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0007",
+   "off": "0x035B",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥ほんと、キレイね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0008",
+   "off": "0x0379",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「売店でお菓子も買ってきたから、食べようぜ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0009",
+   "off": "0x03AD",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「ええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0010",
+   "off": "0x03BB",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥ふぅ。やっと解放された』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0011",
+   "off": "0x03DF",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥このまま、どこにも着かなければいいのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0012",
+   "off": "0x0413",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？　なんだって？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0013",
+   "off": "0x042F",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥このまま、３人でお菓子を食べながら、電車で揺られたい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0014",
+   "off": "0x0471",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「楽しいもの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0015",
+   "off": "0x0489",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『レオナ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0016",
+   "off": "0x049D",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「何いってんのレオナ。それはダメだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0017",
+   "off": "0x04C9",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0018",
+   "off": "0x04D5",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「みんながレオナを待ってるんだから。帰ったら、早くプールに戻らないと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0019",
+   "off": "0x0521",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「遊んでばっかじゃダメっしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0020",
+   "off": "0x0547",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0021",
+   "off": "0x0559",
+   "ptr": [
+    "0x0127"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おい、アンヘル‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0022",
+   "off": "0x0575",
+   "ptr": [
+    "0x012D"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}もそう思うでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0023",
+   "off": "0x0592",
+   "ptr": [
+    "0x0133"
+   ],
+   "raw_len": 13,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "思う#思わない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0024",
+   "off": "0x05A0",
+   "ptr": [
+    "0x0155"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そうだな。今も楽しいけど、レオナには戻る場所があるからな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0025",
+   "off": "0x05E6",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「私‥‥戻れるかな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0026",
+   "off": "0x0600",
+   "ptr": [
+    "0x017C"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「戻れるに決まってんじゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0027",
+   "off": "0x0624",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「いいねぇ。青春だねぇ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0028",
+   "off": "0x0642",
+   "ptr": [
+    "0x0197"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ‥‥映画の』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0029",
+   "off": "0x0658",
+   "ptr": [
+    "0x019D"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「お嬢ちゃん、いい友達持ってるじゃねぇか。ケガなんかに負けるなよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0030",
+   "off": "0x06A0",
+   "ptr": [
+    "0x01BB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥は、はい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0031",
+   "off": "0x06B6",
+   "ptr": [
+    "0x01C1"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（怖そうだけど、案外優しい人なんだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0032",
+   "off": "0x06E2",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『旅行中ぐらい、水泳のことは忘れよう。今が楽しければいいだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0033",
+   "off": "0x0726",
+   "ptr": [
+    "0x01FE"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「えぇ～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0034",
+   "off": "0x0738",
+   "ptr": [
+    "0x0204"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥うん。今は、ふたりといっしょにいることが、一番楽しいから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0035",
+   "off": "0x077E",
+   "ptr": [
+    "0x020A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そりゃ、アタシも楽しいけどさ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0036",
+   "off": "0x07A6",
+   "ptr": [
+    "0x0222"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「アンヘルも、クーラと仲直りしたらいいのに。ケンカは楽しくないでしょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0037",
+   "off": "0x07F4",
+   "ptr": [
+    "0x023A"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ウッ‥‥そりゃそうだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV157/0038",
+   "off": "0x0816",
+   "ptr": [
+    "0x0240"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（レオナもけっこう、言うようになったな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "file": "7/snr/EV109.sbd",
+ "size": 2458,
+ "code_end": "0x0234",
+ "pool_size": 1894,
+ "entries": [
+  {
+   "id": "7/EV109/0000",
+   "off": "0x0234",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『時代劇に興味はないけど、ひとつの町を見せられると圧巻だな。なぁ、ふたりとも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0001",
+   "off": "0x0288",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥クーラ、面白くないもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0002",
+   "off": "0x02AC",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「別に‥‥普通じゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0003",
+   "off": "0x02C8",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥いい加減にしろ、ふたりとも。修学旅行中、そうしてるつもりか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0004",
+   "off": "0x0310",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「だって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0005",
+   "off": "0x0324",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0006",
+   "off": "0x0336",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『わかった。とりあえず何か食べに行こう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0007",
+   "off": "0x0364",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そこに茶屋がある。何が食べたい？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0008",
+   "off": "0x038E",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あんみつー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0009",
+   "off": "0x03A4",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あんみつー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0010",
+   "off": "0x03BA",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥息もピッタリで、気が合うじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0011",
+   "off": "0x03EA",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ち、ちがうもん。クーラ、あんみつなんか食べない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0012",
+   "off": "0x0424",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アタシだって、そんなガキの食べるもの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0013",
+   "off": "0x0456",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『強情だな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0014",
+   "off": "0x046C",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 31,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "おみやげを買いに行く#茶屋に行く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0015",
+   "off": "0x048C",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『食べたくないなら、おみやげ屋にでも行くか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0016",
+   "off": "0x04BE",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「う‥‥お茶屋、行かないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0017",
+   "off": "0x04E2",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あんみつ、食べないんだろ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0018",
+   "off": "0x0506",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「イ、イイじゃん、行っても‥‥。お茶ぐらい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0019",
+   "off": "0x0538",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンへルは食べたいのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0020",
+   "off": "0x055A",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そんなこといってない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0021",
+   "off": "0x057A",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんな態度じゃダメだ。茶屋には行かない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0022",
+   "off": "0x05AA",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「エェ～、そんなぁ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0023",
+   "off": "0x05C8",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「なんで{given}ちゃんがそんなこと決めるのさ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0024",
+   "off": "0x05F7",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ケンカに付き合わされる身になれ。ふたりだって、こんなのつまらないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0025",
+   "off": "0x0645",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ウ‥‥そりゃ、そうだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0026",
+   "off": "0x066B",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 22,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}、コワイよぉ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0027",
+   "off": "0x0682",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ケンカしないなら、茶屋に行ってもいい。‥‥仲良くするか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0028",
+   "off": "0x06C4",
+   "ptr": [
+    "0x0155"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「はぅぅ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0029",
+   "off": "0x06D8",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『甘いものでも食べれば、少しは仲良くなるか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0030",
+   "off": "0x070E",
+   "ptr": [
+    "0x0180"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}てくてくてく‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0031",
+   "off": "0x0722",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ん、映画の撮影？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0032",
+   "off": "0x073C",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「今日の酒はまた、格別にうめぇな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0033",
+   "off": "0x0764",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「貴様がいなければ、うまかったかもしれん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0034",
+   "off": "0x0794",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「辛気くせえこと、いうなって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0035",
+   "off": "0x07B8",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今日は茶屋での撮影か。‥‥まるで、本物の侍だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0036",
+   "off": "0x07F0",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「キャー！　カッコイイ～☆」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0037",
+   "off": "0x0812",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「エーッ、ぜんぜんカッコよくない～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0038",
+   "off": "0x083C",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おい、静かにしないと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0039",
+   "off": "0x085E",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「この男らしさがわからないなんて、まだまだガキんちょネ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0040",
+   "off": "0x089C",
+   "ptr": [
+    "0x01FE"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「クーラ、子どもじゃないもん！　アンヘルの趣味がヘンなんだもん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0041",
+   "off": "0x08E4",
+   "ptr": [
+    "0x0204"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おまえら‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0042",
+   "off": "0x08FA",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「貴様ら、やかましいぞ‥‥殺ス！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0043",
+   "off": "0x0922",
+   "ptr": [
+    "0x0225"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「イヤーン☆　屈強な男に追いかけられてる～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0044",
+   "off": "0x0954",
+   "ptr": [
+    "0x022B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「喜ばないでよ、アンヘルのバカ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV109/0045",
+   "off": "0x097C",
+   "ptr": [
+    "0x0231"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『最悪な修学旅行だ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

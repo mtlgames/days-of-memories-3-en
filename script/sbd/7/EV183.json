@@ -1,0 +1,540 @@
+{
+ "file": "7/snr/EV183.sbd",
+ "size": 1985,
+ "code_end": "0x0228",
+ "pool_size": 1433,
+ "entries": [
+  {
+   "id": "7/EV183/0000",
+   "off": "0x0228",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あ、{given}だ！　ねえ、今トランプで恋占いしてるの。やってかない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0001",
+   "off": "0x026D",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『断る』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0002",
+   "off": "0x027B",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「そういわないでさあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0003",
+   "off": "0x0297",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥嫌がっているわ。やめなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0004",
+   "off": "0x02BF",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「だってＫ´との占い結果があたっているかどうかのサンプルがほしいの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0005",
+   "off": "0x0309",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺はサンプル要員か』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0006",
+   "off": "0x0325",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「そうだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0007",
+   "off": "0x0337",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（言い切ったな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0008",
+   "off": "0x0351",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、占ってもいいぜ。ただし一回だけな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0009",
+   "off": "0x0383",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「オッケー！　それじゃあ、どっちと占う？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0010",
+   "off": "0x03B3",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「クーラとの相性？　レオナとの相性？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0011",
+   "off": "0x03DF",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "クーラとの相性#レオナとの相性",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0012",
+   "off": "0x03FD",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、クーラとでいいよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0013",
+   "off": "0x041F",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「じゃあ、占うよ。くるっと！　くるくるっと！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0014",
+   "off": "0x0453",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どんな占いだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0015",
+   "off": "0x046B",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「いいの。クーラ流なんだから。はい{given}、一枚引いて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0016",
+   "off": "0x04A2",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ。えっと、スペードのクイーン』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0017",
+   "off": "0x04CC",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「きゃはは！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0018",
+   "off": "0x04E0",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0019",
+   "off": "0x04F2",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}はクーラの尻にしかれるって出たよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0020",
+   "off": "0x051D",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「クーラ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0021",
+   "off": "0x0531",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『大丈夫。クーラには近寄らないから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0022",
+   "off": "0x055B",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ひっどーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0023",
+   "off": "0x0571",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、レオナとがいい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0024",
+   "off": "0x0591",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ちぇ、クーラとは占いたくもないのね。いいわよ。占ったげる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0025",
+   "off": "0x05D3",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「え、ワタシはそんな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0026",
+   "off": "0x05F3",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「いいの。レオナとどんな相性かクーラも見たいもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0027",
+   "off": "0x062B",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃ、よろしく』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0028",
+   "off": "0x0643",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ハーイ！　占うよ。くるっと！　くるくるっと！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0029",
+   "off": "0x0679",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どんな占いだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0030",
+   "off": "0x0691",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「いいの。クーラ流なんだから。はい{given}、一枚引いて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0031",
+   "off": "0x06C8",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ。えっとハートのジャックだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0032",
+   "off": "0x06F0",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「へえ～。結構いいよ。{given}ってレオナのこと好きなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0033",
+   "off": "0x0729",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『バ、バカ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0034",
+   "off": "0x073D",
+   "ptr": [
+    "0x0201"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「そうよ。ワタシを好きになる人なんていないわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0035",
+   "off": "0x0771",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それも、ないけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0036",
+   "off": "0x078B",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「え‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV183/0037",
+   "off": "0x079B",
+   "ptr": [
+    "0x0225"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「なんか、ふたりともあやしい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

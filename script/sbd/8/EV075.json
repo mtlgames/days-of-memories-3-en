@@ -1,0 +1,106 @@
+{
+ "file": "8/snr/EV075.sbd",
+ "size": 504,
+ "code_end": "0x0076",
+ "pool_size": 386,
+ "entries": [
+  {
+   "id": "8/EV075/0000",
+   "off": "0x0076",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『もうすぐ旅行も終わりだな。最後までバテるなよ、シャオロン』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV075/0001",
+   "off": "0x00B8",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「いつも優しくしていただいて、ありがとうございます、{given}さま」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV075/0002",
+   "off": "0x00F9",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥なんだ？　かしこまって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV075/0003",
+   "off": "0x011D",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私に構うと、大きな災いが起きます‥‥あなたを不幸にしたくありません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV075/0004",
+   "off": "0x0169",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おいおい、今さら、そんなこと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV075/0005",
+   "off": "0x018F",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「どうされたのですか？　気分が悪いのですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV075/0006",
+   "off": "0x01C3",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「いえ‥‥ただ、傷つけたくないのです。{given}さまを」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

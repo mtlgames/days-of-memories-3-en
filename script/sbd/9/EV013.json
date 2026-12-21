@@ -1,0 +1,344 @@
+{
+ "file": "9/snr/EV013.sbd",
+ "size": 1611,
+ "code_end": "0x012C",
+ "pool_size": 1311,
+ "entries": [
+  {
+   "id": "9/EV013/0000",
+   "off": "0x012C",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あれ、草薙と話してるのは舞さん？　こっちに来てたんだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0001",
+   "off": "0x016A",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「今んとこ決まってる班はこんな感じだな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0002",
+   "off": "0x0198",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「意外と進んでないのね。覇天はもうほとんど決めちゃってるわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0003",
+   "off": "0x01DC",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『班の打ち合わせ？　草薙、僕がどの子と組むか決まってるんなら教えてよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0004",
+   "off": "0x0228",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「悪いな、トップシークレットだ。発表までのお楽しみだぜ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0005",
+   "off": "0x0266",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「{surname}くん、こっちもまだ秘密よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0006",
+   "off": "0x0289",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「本当は教えてあげたいんだけど、ほかの生徒と不公平になっちゃうものね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0007",
+   "off": "0x02D5",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "こっそり教えて#仕方ないな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0008",
+   "off": "0x02EF",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ちぇ。なんだか置いてけぼりにされてる気がするなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0009",
+   "off": "0x0329",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「そう言うなって。悪い結果にするつもりはねえさ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0010",
+   "off": "0x035F",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『草薙と舞さんは知ってるんでしょ？　それがすでに不公平じゃない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0011",
+   "off": "0x03A7",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だったら僕にこっそり教えてくれても‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0012",
+   "off": "0x03D7",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「冗談じゃないわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0013",
+   "off": "0x03F1",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「私たちはこのイベントのために色々駆け回っているのよ！　班決めだって公平に考えているわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0014",
+   "off": "0x0451",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「班決めくらいで不公平だなんて、なにもやってない人に言われたくない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0015",
+   "off": "0x049D",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ご、ごめんなさい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0016",
+   "off": "0x04BB",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「ま、そういうこった。おとなしく発表を待っててくれよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0017",
+   "off": "0x04F7",
+   "ptr": [
+    "0x00F3"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『気にはなるけど、だったら仕方ないよな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0018",
+   "off": "0x0529",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「大丈夫よ。あなたの班、どっちもかわいい女の子だから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0019",
+   "off": "0x0565",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えっ、そうなの？　誰だろう‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0020",
+   "off": "0x058D",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『覇天高校だったら‥‥舞さんとか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0021",
+   "off": "0x05B7",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「やだ、お上手ね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0022",
+   "off": "0x05D1",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「でも、肯定も否定もしないでおくわ。これ以上ヒントを出したら不公平ですもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV013/0023",
+   "off": "0x0623",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（美人だって自覚はあるんだな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

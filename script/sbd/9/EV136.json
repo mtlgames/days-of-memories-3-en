@@ -1,0 +1,554 @@
+{
+ "file": "9/snr/EV136.sbd",
+ "size": 2099,
+ "code_end": "0x01D4",
+ "pool_size": 1631,
+ "entries": [
+  {
+   "id": "9/EV136/0000",
+   "off": "0x01D4",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「{given}くん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0001",
+   "off": "0x01E5",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、舞さん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0002",
+   "off": "0x01F9",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「おかずを作りすぎたから、食べてもらおうかと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0003",
+   "off": "0x0233",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お、サンキュ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0004",
+   "off": "0x024B",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ちょっと、待ったああ！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0005",
+   "off": "0x026D",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うわ、玲奈！　なになに？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0006",
+   "off": "0x028F",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アタシ、夕飯を作りにきてあげたんだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0007",
+   "off": "0x02BF",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「残念だけど、今日はもう私がおかずを作ってきたから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0008",
+   "off": "0x02F9",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「それ、お・か・ず・だけでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0009",
+   "off": "0x0321",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「やっぱり、お味噌汁とかサラダとかもほしいと思うのよねえ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0010",
+   "off": "0x0363",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「それにアタシ、相当料理がうまいから満足させられるんだから、絶対、きっと、たぶん、おおむね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0011",
+   "off": "0x03C5",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんな話、初めて聞いたぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0012",
+   "off": "0x03E7",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「料理の腕前なら引き下がれないわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0013",
+   "off": "0x0411",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「私、今までに味で負けたことなんてないのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0014",
+   "off": "0x0443",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「へ～、よっぽどまわりは料理下手なやつばっかりだったわけね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0015",
+   "off": "0x0485",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そんなことない。{given}くん、私の料理が日本一おいしいわよね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0016",
+   "off": "0x04C6",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0017",
+   "off": "0x04D4",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「{given}！　どっちの手料理が食べたい？　今決めて。すぐ決めて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0018",
+   "off": "0x0513",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 7,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "舞#玲奈",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0019",
+   "off": "0x051B",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『舞さんのがいいかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0020",
+   "off": "0x0539",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「答えは出たようね。やっぱり日本一の料理上手は私よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0021",
+   "off": "0x0573",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ふん。ヘタレに作ってやる料理なんか最初からないから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0022",
+   "off": "0x05B1",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「怒らせちゃったね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0023",
+   "off": "0x05CB",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『明日にはケロリだと思うよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0024",
+   "off": "0x05ED",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それより、おかず、ありがとう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0025",
+   "off": "0x0613",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「うん。また作ってあげるから。いくらでも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0026",
+   "off": "0x0647",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『玲奈のを食べてみたいかな？　まだ食べたことないし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0027",
+   "off": "0x0681",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「やった！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0028",
+   "off": "0x0693",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そうね。怖いもの見たさもあるだろうから、今日はゆずるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0029",
+   "off": "0x06D3",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（なんで、僕が料理してるんだろ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0030",
+   "off": "0x06F9",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ねえ、まだ～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0031",
+   "off": "0x0711",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今、焼いてるところだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0032",
+   "off": "0x0733",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ごめんね。結局、作ってもらっちゃって。てへ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0033",
+   "off": "0x0767",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0034",
+   "off": "0x0777",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あのまま作らせてたら、マンションが燃え上がるところだったからな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0035",
+   "off": "0x07BF",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「怒ってない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0036",
+   "off": "0x07D5",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「サービスに脚線美見せてあげるから、ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0037",
+   "off": "0x0803",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『タッチはなし？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV136/0038",
+   "off": "0x081B",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「タッチはなし！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

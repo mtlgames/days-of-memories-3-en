@@ -1,0 +1,568 @@
+{
+ "file": "7/snr/EV013.sbd",
+ "size": 2137,
+ "code_end": "0x0207",
+ "pool_size": 1618,
+ "entries": [
+  {
+   "id": "7/EV013/0000",
+   "off": "0x0207",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『スポーツ組は、今日も元気だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0001",
+   "off": "0x022D",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}～。そんなすみっこでサボってないで、遊ぼうにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0002",
+   "off": "0x0268",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺はいい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0003",
+   "off": "0x027A",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「たまには体動かせよー。運動できる方でしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0004",
+   "off": "0x02AE",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まともに張り合って、プロにかなうわけないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0005",
+   "off": "0x02E4",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「にゃはは♪　よくわかってんじゃ～ん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0006",
+   "off": "0x0310",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あ、レオナも見学～？　{given}がつまんないからレオナ入りなよ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0007",
+   "off": "0x0351",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「遠慮するわ。ワタシは、この体だから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0008",
+   "off": "0x0381",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「少しは動かないと、ケガにも悪いじゃん。治っても泳げなかったら、どーすんの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0009",
+   "off": "0x03D5",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0010",
+   "off": "0x03E7",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「だから、レオナにもできるスポーツで遊ぼう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0011",
+   "off": "0x0419",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『レオナでもって、何があるんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0012",
+   "off": "0x0441",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「いいの‥‥。ワタシにできることは、何もないから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0013",
+   "off": "0x0479",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「レオナの体は、早く動きたいってゆってるよん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0014",
+   "off": "0x04AF",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0015",
+   "off": "0x04BB",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 33,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "軽いスポーツなら#ケガしたら危険だ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0016",
+   "off": "0x04DD",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『軽いものなら大丈夫じゃないか？　レオナ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0017",
+   "off": "0x050D",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥でも」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0018",
+   "off": "0x051F",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ほらレオナ、パース！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0019",
+   "off": "0x053D",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ポーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0020",
+   "off": "0x0547",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0021",
+   "off": "0x0557",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ガシッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0022",
+   "off": "0x0561",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ホラ！　ちゃんとボール受け止めれんじゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0023",
+   "off": "0x0595",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「あ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0024",
+   "off": "0x05A5",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「こっち！　パスパス！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0025",
+   "off": "0x05C3",
+   "ptr": [
+    "0x0155"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0026",
+   "off": "0x05D5",
+   "ptr": [
+    "0x016D"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ポーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0027",
+   "off": "0x05DF",
+   "ptr": [
+    "0x0173"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ガシッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0028",
+   "off": "0x05E9",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「にゃはは！　いいコントロールしてるじゃん、レオにゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0029",
+   "off": "0x0629",
+   "ptr": [
+    "0x0188"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（けっこう、いいコンビかもな。このふたり）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0030",
+   "off": "0x0659",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『無責任なこというなよ、アンヘル。ケガが悪化したらどうする』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0031",
+   "off": "0x069B",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「んにゃ？　{given}はかたいこと言うにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0032",
+   "off": "0x06C6",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おまえもわかるだろ。選手にとって、ケガがどれだけ大変なものか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0033",
+   "off": "0x070C",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「‥‥そりゃそうだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0034",
+   "off": "0x072A",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:04}{c1B}「‥‥ありがとう、ふたりとも。ワタシのことなら大丈夫だから、心配しないで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0035",
+   "off": "0x077A",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0036",
+   "off": "0x078C",
+   "ptr": [
+    "0x01F2"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あーあ。{given}ちゃんがつめたいことゆーから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0037",
+   "off": "0x07BB",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『当然のことしか言ってないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0038",
+   "off": "0x07E1",
+   "ptr": [
+    "0x01FE"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ジメジメしてたら、心までサビついちゃうよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV013/0039",
+   "off": "0x0815",
+   "ptr": [
+    "0x0204"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「体より心のほうが、治すのに時間がかかると思うんだけどにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

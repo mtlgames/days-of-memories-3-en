@@ -1,0 +1,428 @@
+{
+ "file": "9/snr/EV007.sbd",
+ "size": 2024,
+ "code_end": "0x015F",
+ "pool_size": 1673,
+ "entries": [
+  {
+   "id": "9/EV007/0000",
+   "off": "0x015F",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あれ‥‥なんだかいい匂いがするな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0001",
+   "off": "0x0189",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「たった１分で、紅茶がこんなにおいしくなるなんて‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0002",
+   "off": "0x01C7",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「良質の茶葉と新鮮な水、そして温度‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0003",
+   "off": "0x01F5",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「カップを温め、蒸らす時間を取ることで、紅茶の風味は飛躍的に増すのだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0004",
+   "off": "0x0243",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アーデルハイドじゃないか。なんでまたスタジオでお茶会してんの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0005",
+   "off": "0x028B",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「{surname}か。麻宮さんに誘われて、少しな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0006",
+   "off": "0x02B4",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ふふ。休憩中に飲む紅茶を自分で作ってみようと思って、道具を持ってきていたの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0007",
+   "off": "0x0308",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「どうせティーポットで作るんだから、お客様がいるくらいがちょうどいいかなと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0008",
+   "off": "0x0360",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「それで、アデルくんに声をかけたの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0009",
+   "off": "0x038A",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そしたら、淹れ方を色々と教えてもらっちゃって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0010",
+   "off": "0x03C0",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アーデルハイドって紅茶に詳しいんだね。さすが貴族』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0011",
+   "off": "0x03FA",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「貴族というわけではないが、まあ、紳士のたしなみとしてな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0012",
+   "off": "0x043A",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そういうたしなみを身につけられるのが、貴族だと思うんだけど）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0013",
+   "off": "0x047E",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 41,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "僕にも一杯くれないか#僕はコーヒー党なんだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0014",
+   "off": "0x04A8",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんなにおいしいんなら、僕も一杯ほしいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0015",
+   "off": "0x04DA",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「いいとも。どうぞ‥‥む、もうないな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0016",
+   "off": "0x0506",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええーっ。なんだよ、もう‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0017",
+   "off": "0x052C",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「もう一杯くらいは残っていると思ったのだが、おかしいな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0018",
+   "off": "0x056A",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ご‥‥ごめんなさい。あんまりおいしいから、おかわりしちゃったの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0019",
+   "off": "0x05B2",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さーん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0020",
+   "off": "0x05CA",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「今度紅茶を淹れるときは{surname}くんを招待するから、許してくれないかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0021",
+   "off": "0x0613",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（おっ、こいつは思わぬ幸運！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0022",
+   "off": "0x0637",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕はコーヒー党なんだ。どうせならコーヒーが良かったな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0023",
+   "off": "0x0675",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そんなこと言われても‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0024",
+   "off": "0x0697",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そうか。それならコーヒーも用意させよう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0025",
+   "off": "0x06C7",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「スカイノアに一式揃っているはずだ。よかったらどうだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0026",
+   "off": "0x0705",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「じゃあ私はそろそろレッスンに戻るね。ごちそうさま、アデルくん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0027",
+   "off": "0x074D",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 24,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「さあ、行こうか{surname}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0028",
+   "off": "0x0766",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥あれ？　いつの間にかアデルと一緒になっちゃった）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV007/0029",
+   "off": "0x07A2",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（麻宮さんのレッスンのほうを見たいのに‥‥どうしてこうなるの？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

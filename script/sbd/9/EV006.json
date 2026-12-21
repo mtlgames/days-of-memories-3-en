@@ -1,0 +1,582 @@
+{
+ "file": "9/snr/EV006.sbd",
+ "size": 2607,
+ "code_end": "0x01C8",
+ "pool_size": 2151,
+ "entries": [
+  {
+   "id": "9/EV006/0000",
+   "off": "0x01C8",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「よっ、{surname}。お前もメシか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0001",
+   "off": "0x01E9",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うん。ちょっと小腹が空いてきたから、なにか軽いものでも頼もうと思って』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0002",
+   "off": "0x0237",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「じゃあ、俺が頼んだ料理を少し分けてやるよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0003",
+   "off": "0x026B",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいって、自分で頼むから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0004",
+   "off": "0x028D",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「いいからお前も食えよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0005",
+   "off": "0x02AB",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「実はこないだのレースで新記録が出てな。お祝いしてるんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0006",
+   "off": "0x02EB",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「うまいぞー、ここのスペシャルコースは。けっこうボリュームもあるしな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0007",
+   "off": "0x0337",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そういえば草薙はレーサーだったな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0008",
+   "off": "0x0361",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（気分で順位が激変するっていうけど、調子がいいときはすごいらしいからな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0009",
+   "off": "0x03AF",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おめでとう。それじゃご相伴に預かりましょうかね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0010",
+   "off": "0x03E7",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「おう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0011",
+   "off": "0x03F7",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「スペシャルコースごときで喜ぶなんて、下民の幸福はじつに安上がりですこと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0012",
+   "off": "0x0447",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしのランチは毎日特注のウルトラスペシャルコースですのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0013",
+   "off": "0x048F",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「なにい？　ローズ‥‥てめえ、金持ちだからって調子乗ってんじゃねえぞ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0014",
+   "off": "0x04DD",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 43,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "草薙、相手にするな#ローズから昼食をもらおう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0015",
+   "off": "0x0509",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『草薙、相手にするなよ。ああいうのは怒れば怒るほど喜ぶタイプなんだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0016",
+   "off": "0x0557",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「‥‥そうだな。気にすることねえか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0017",
+   "off": "0x0581",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あらっ？　うらやましいとは思いませんの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0018",
+   "off": "0x05B3",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「かわいそうに‥‥スペシャルコースのさらに上なんて、きっと想像もつかないのでしょうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0019",
+   "off": "0x060F",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「下民は下民ゆえに下民並みの想像力しか持てないなんて‥‥みじめ、かつ、あわれ、ですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0020",
+   "off": "0x066B",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「{surname}。やっぱりあいつ殴ってきていいか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0021",
+   "off": "0x0698",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『やめとけ。手を出したらあとでなにがあるか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0022",
+   "off": "0x06CE",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ僕はローズから昼食をもらおうかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0023",
+   "off": "0x06FE",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 20,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「{surname}、お前‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0024",
+   "off": "0x0713",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいからいいから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0025",
+   "off": "0x072D",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ねえローズ、ウルトラスペシャルコース、そんなに豪華ならちょっと分けてほしいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0026",
+   "off": "0x0783",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「どうしてわたくしがあなたに施しなど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0027",
+   "off": "0x07B3",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんなにたくさんあるのに分けてくれないんだ。貴族って心が狭いなぁー』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0028",
+   "off": "0x07FF",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「下民にバーンシュタインの器を量らせはしませんわ。仕方ありませんわね‥‥いいですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0029",
+   "off": "0x0859",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ありがとう！　せっかくだからスプーンで食べさせてほしいなぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0030",
+   "off": "0x089D",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「どうしてわたくしがあなたに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0031",
+   "off": "0x08C5",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『貴族って心が狭いなぁー』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0032",
+   "off": "0x08E5",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「仕方ありませんわね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0033",
+   "off": "0x0905",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ありがとう！　せっかくだから口移しで‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0034",
+   "off": "0x0937",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「どうしてわたくしがあなたに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0035",
+   "off": "0x095F",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『貴族って心が狭いなぁー』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0036",
+   "off": "0x097F",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「仕方ありませんわね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0037",
+   "off": "0x099F",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「って、仕方なくないですわっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0038",
+   "off": "0x09C5",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ビシイッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0039",
+   "off": "0x09D3",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いてて‥‥なにもビンタしなくても‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV006/0040",
+   "off": "0x0A01",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「いや、ビンタされて当然だろう、今のは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

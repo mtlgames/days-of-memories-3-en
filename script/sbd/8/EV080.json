@@ -1,0 +1,372 @@
+{
+ "file": "8/snr/EV080.sbd",
+ "size": 1501,
+ "code_end": "0x01B0",
+ "pool_size": 1069,
+ "entries": [
+  {
+   "id": "8/EV080/0000",
+   "off": "0x01B0",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「わ～！　いかにも修学旅行って感じのところだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0001",
+   "off": "0x01E6",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はわわ！　絵馬がいっぱい並んでるよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0002",
+   "off": "0x0214",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あはは！　やっぱり恋の願いごとが多いんだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0003",
+   "off": "0x0248",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺も書こうかな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0004",
+   "off": "0x0264",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はわっ！　{given}も好きな人いるの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0005",
+   "off": "0x028D",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "もちろん#‥‥できたらいいな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0006",
+   "off": "0x02A9",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『もちろん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0007",
+   "off": "0x02BB",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はわー！　ステキステキ！　誰～！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0008",
+   "off": "0x02E7",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥まだ見ぬ、妻』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0009",
+   "off": "0x0301",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「‥‥それって、妄想ってコト‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0010",
+   "off": "0x032B",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『希望的観測と言ってくれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0011",
+   "off": "0x034B",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「絵馬にはなんて書くの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0012",
+   "off": "0x036B",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥理想のお嫁さんが、コウノトリに運ばれてやってきますように』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0013",
+   "off": "0x03B1",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「‥‥{given}って、天然？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0014",
+   "off": "0x03CC",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「はっきりバカって言っちゃっていいッチよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0015",
+   "off": "0x03FC",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『できたらいいな、とは思ってる‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0016",
+   "off": "0x0426",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「もう、なにそれー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0017",
+   "off": "0x0442",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「なんや{given}、好きな人もおらんのか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0018",
+   "off": "0x046B",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『げ。ロバート先生‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0019",
+   "off": "0x0489",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「げ、ってなんやねん。失礼なやっちゃな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0020",
+   "off": "0x04B7",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「ま、ええわ。ユリちゃん、一緒に絵馬書こうな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0021",
+   "off": "0x04ED",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「ずっと一緒にいられますように、ってヤツ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0022",
+   "off": "0x051F",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「な、なに言ってるッチ！　そんなの絶対書かないッチよ！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0023",
+   "off": "0x055F",
+   "ptr": [
+    "0x0198"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はわ～ふたりのロマンス‥‥ステキ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0024",
+   "off": "0x058F",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そこ！　うっとりするの禁止ッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV080/0025",
+   "off": "0x05B9",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『初日から賑やかな班だぜ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

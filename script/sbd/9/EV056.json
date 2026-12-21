@@ -1,0 +1,1282 @@
+{
+ "file": "9/snr/EV056.sbd",
+ "size": 6613,
+ "code_end": "0x048F",
+ "pool_size": 5446,
+ "entries": [
+  {
+   "id": "9/EV056/0000",
+   "off": "0x048F",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「集まったか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0001",
+   "off": "0x04A7",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『は、はい。えーっと、いったい課題ってなんなんですか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0002",
+   "off": "0x04E5",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「おまえたちに課せられた使命は、これだ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0003",
+   "off": "0x0517",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ピラッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0004",
+   "off": "0x0521",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『使命って‥‥写真？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0005",
+   "off": "0x053D",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥わぁ、キレイなチャイナ服の女の子。でもこれ‥‥普通の写真じゃないような」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0006",
+   "off": "0x0591",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「そうだ。それは人物写真ではない。肖像画を撮影したものだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0007",
+   "off": "0x05D1",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はぁ、絵画の写真ですか。で、これがどうしたんですか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0008",
+   "off": "0x060F",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「その絵は、この町のどこかに隠されている。それを探し出してこい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0009",
+   "off": "0x0655",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えぇー！　この町のどこかって‥‥それ、規模デカすぎませんか？　場所のヒントは？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0010",
+   "off": "0x06AD",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「そんなものがあるか！　己の力で探しだせ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0011",
+   "off": "0x06DF",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うへぇ‥‥ムチャクチャな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0012",
+   "off": "0x0705",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 105,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「でもこれ、とっても美しい絵よ。きっとプロが描いたものね。それなら、金持ちの家を探せば見つかるかも」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0013",
+   "off": "0x076F",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「おう！　俺もそう思ったところだぜ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0014",
+   "off": "0x079B",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まぁ、それじゃあ力を合わせて探し出すとするか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0015",
+   "off": "0x07D5",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも牙刀先生、どうして課題がこの絵なんですか？　なにか秘密が隠されてる絵だとか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0016",
+   "off": "0x0831",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「くだらんことを聞くな。なにも考えず、死ぬ気で探しだしてこい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0017",
+   "off": "0x0877",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええ‥‥質問もナシですか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0018",
+   "off": "0x089D",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『とりあえず探し出すしかない‥‥トホホ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0019",
+   "off": "0x08CB",
+   "ptr": [
+    "0x0112"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『――さて、手がかりはこの写真１枚か』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0020",
+   "off": "0x08F7",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「先に美術館を回る？　今のところ、この絵をこの町で見た記憶もないし‥‥みんなは？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0021",
+   "off": "0x094F",
+   "ptr": [
+    "0x013F"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「私もないわね。こんな上品な絵を通りで見たら、記憶に残ると思うけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0022",
+   "off": "0x0999",
+   "ptr": [
+    "0x0145"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「俺も、こんなベッピンの絵を見たら、２度と忘れないぜ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0023",
+   "off": "0x09D7",
+   "ptr": [
+    "0x014B"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『てことは‥‥町の外じゃなくて、建物の中にある可能性が圧倒的に大だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0024",
+   "off": "0x0A23",
+   "ptr": [
+    "0x0151"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さんの言うとおり、美術館へ向かおう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0025",
+   "off": "0x0A53",
+   "ptr": [
+    "0x0160"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「でも、美術館に置いてる絵をわざわざ持ってこいって言う？　あの牙刀先生が」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0026",
+   "off": "0x0AA3",
+   "ptr": [
+    "0x016F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「ああ、そんなストレートな課題のわけねーぜ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0027",
+   "off": "0x0AD5",
+   "ptr": [
+    "0x0175"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だとしたら、どこから手をつけていいのか‥‥。見当つかないぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0028",
+   "off": "0x0B19",
+   "ptr": [
+    "0x017B"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ヤミクモに探しても時間がかかるだけだし‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0029",
+   "off": "0x0B4D",
+   "ptr": [
+    "0x018A"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「情報は足でかせぐんだろ、足で！　町中の人間に聞きまくるしかないぜ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0030",
+   "off": "0x0B99",
+   "ptr": [
+    "0x0190"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「俺の黄金のカカトがあればすぐわかるって！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0031",
+   "off": "0x0BCB",
+   "ptr": [
+    "0x0196"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『たしかに、それが捜査の基本と言えば基本だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0032",
+   "off": "0x0BFD",
+   "ptr": [
+    "0x01A5"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「それなら、絵画に詳しい友人がいるから、その女性に聞いてみるわ。この写真のこと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0033",
+   "off": "0x0C53",
+   "ptr": [
+    "0x01AB"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『本当？　それなら、すぐわかるかもしれないな。助かった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0034",
+   "off": "0x0C91",
+   "ptr": [
+    "0x01BA"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ねぇ、もうちょっとじっくり考えてみない？　これは、本当に絵を探し出す課題なのかしら‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0035",
+   "off": "0x0CF1",
+   "ptr": [
+    "0x01C0"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え、どういうこと？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0036",
+   "off": "0x0D0D",
+   "ptr": [
+    "0x01CF"
+   ],
+   "raw_len": 82,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「アテナちゃんは慎重だなぁ～。サッサと聞いて終わらせちゃおうぜ！　なぁ、{surname}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0037",
+   "off": "0x0D60",
+   "ptr": [
+    "0x01D5"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "舞の案で#アテナの案で",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0038",
+   "off": "0x0D76",
+   "ptr": [
+    "0x01EE"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうだな‥‥今の僕たちが考えるより、詳しい人に聞くのが一番だと思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0039",
+   "off": "0x0DC2",
+   "ptr": [
+    "0x0206"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「そうよね？　それじゃあ、写真を持って聞きに行きましょう。こっちよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0040",
+   "off": "0x0E0C",
+   "ptr": [
+    "0x020C"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「オッシャー！　それなら俺様の出番だろ！　この黄金の脚で誰よりも早く聞きに行ってやるぜ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0041",
+   "off": "0x0E6C",
+   "ptr": [
+    "0x0212"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「写真はこれだな？　オラオラオラーッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0042",
+   "off": "0x0E9A",
+   "ptr": [
+    "0x0218"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}バシッ　{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0043",
+   "off": "0x0EA6",
+   "ptr": [
+    "0x0224"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ダダダダーッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0044",
+   "off": "0x0EB8",
+   "ptr": [
+    "0x0233"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ちょっと！　まだ場所も言ってないでしょ！　どこ突っ走ってんのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0045",
+   "off": "0x0F02",
+   "ptr": [
+    "0x0239"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥行っちゃった。仕方ないな、ここはジョーに任せて、僕たちは学校で帰りを待ってるか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0046",
+   "off": "0x0F5E",
+   "ptr": [
+    "0x0257"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ひとりで大丈夫かしら‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0047",
+   "off": "0x0F80",
+   "ptr": [
+    "0x027B"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥で、手ぶらのまま戻ってきて、どうした。約束の絵はどこにある」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0048",
+   "off": "0x0FC8",
+   "ptr": [
+    "0x0281"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それが‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0049",
+   "off": "0x0FDC",
+   "ptr": [
+    "0x029F"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「たはは、走ってる途中で写真を落っことしちまって、探すに探せなくって‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0050",
+   "off": "0x102E",
+   "ptr": [
+    "0x02A8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0051",
+   "off": "0x1040",
+   "ptr": [
+    "0x02AE"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0052",
+   "off": "0x1052",
+   "ptr": [
+    "0x02BA"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「この愚か者がーーー！！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0053",
+   "off": "0x1074",
+   "ptr": [
+    "0x02C0"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あああ～、やっぱり‥‥！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0054",
+   "off": "0x1098",
+   "ptr": [
+    "0x02DC"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうだな。麻宮さんの言うように、もう一度写真を見て考えてみよう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0055",
+   "off": "0x10E0",
+   "ptr": [
+    "0x02E2"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あの先生の出す課題だ。ただ探せばいいという問題でもないかもしれない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0056",
+   "off": "0x112C",
+   "ptr": [
+    "0x02FA"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ええ。きっと、力を合わせて推理すれば、牙刀先生の真意も見えてくるはずよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0057",
+   "off": "0x117C",
+   "ptr": [
+    "0x0309"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「写真を見てねぇ。この古い写真からなにかわかることあるかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0058",
+   "off": "0x11C0",
+   "ptr": [
+    "0x030F"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『古い写真‥‥そうだな。この写真は黄ばんでるし、相当昔に撮られたように見えるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0059",
+   "off": "0x1216",
+   "ptr": [
+    "0x031E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そうね。１０年以上前に撮られたものだと思う」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0060",
+   "off": "0x124A",
+   "ptr": [
+    "0x0324"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥ひょっとしたら、この絵はもうこの世にないのかもしれない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0061",
+   "off": "0x128E",
+   "ptr": [
+    "0x032A"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え！？　それなら、探し出すなんて絶対に不可能じゃないか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0062",
+   "off": "0x12D0",
+   "ptr": [
+    "0x0339"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「１０年前に戻って持ってこいとでも言うの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0063",
+   "off": "0x1304",
+   "ptr": [
+    "0x033F"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「牙刀先生は、私たちに発想する力を身につけてほしいんじゃないかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0064",
+   "off": "0x134E",
+   "ptr": [
+    "0x0345"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ないんだとしたら、この絵を描けばいいのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0065",
+   "off": "0x1380",
+   "ptr": [
+    "0x034B"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『描く？　キャンバスにチャイナ服の女の子を？　いいのかなぁ‥‥それで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0066",
+   "off": "0x13CC",
+   "ptr": [
+    "0x035A"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「見つからなかったらなにも提出できないけど、描けば提出を果たすことはできるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0067",
+   "off": "0x1420",
+   "ptr": [
+    "0x0369"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「あはは、面白そう！　私、その案に乗ったわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0068",
+   "off": "0x1454",
+   "ptr": [
+    "0x036F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「俺も面白いならなんでもするぜー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0069",
+   "off": "0x147E",
+   "ptr": [
+    "0x0375"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥そうだな。町中を探すより作った方が楽しいし、そうしよう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0070",
+   "off": "0x14C4",
+   "ptr": [
+    "0x0390"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥じっとしててね、舞さん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0071",
+   "off": "0x14E8",
+   "ptr": [
+    "0x0396"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「もっちろん！　モデルになるのなんてはじめてだから、緊張するわぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0072",
+   "off": "0x1530",
+   "ptr": [
+    "0x039C"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥しかし、写真の絵は幼い少女なのに、舞さんをモデルに描いていいの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0073",
+   "off": "0x157E",
+   "ptr": [
+    "0x03A2"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「なにか文句あるの、{given}くん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0074",
+   "off": "0x15A1",
+   "ptr": [
+    "0x03A8"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「ずいぶんケバい絵画になっちまうな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0075",
+   "off": "0x15CB",
+   "ptr": [
+    "0x03AE"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ジョー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0076",
+   "off": "0x15DD",
+   "ptr": [
+    "0x03B4"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥麻宮さん、アイドルの仕事や勉強だけじゃなく、絵も描けるんだね。すごいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0077",
+   "off": "0x1631",
+   "ptr": [
+    "0x03BA"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「もう、誉めてる場合じゃないでしょ。早く仕上げないと、時間がなくなっちゃうわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0078",
+   "off": "0x1685",
+   "ptr": [
+    "0x03C0"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『う、うん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0079",
+   "off": "0x169B",
+   "ptr": [
+    "0x03E1"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥ほう。これがおまえたちが見つけ出した絵か。写真と少し違うようだが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0080",
+   "off": "0x16ED",
+   "ptr": [
+    "0x03E7"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『は、はい。僕たちに見つけられる絵は、それしかありませんでした』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0081",
+   "off": "0x1733",
+   "ptr": [
+    "0x03F6"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥ふん。まぁいい。これで今回の課題は良しとしてやろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0082",
+   "off": "0x1773",
+   "ptr": [
+    "0x0414"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「やったー！　描いて正解だったんだー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0083",
+   "off": "0x17A1",
+   "ptr": [
+    "0x041A"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「牙刀先生、その絵はこの町には存在しない絵ですよね。どうしてそれを私たちに探し出せと？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0084",
+   "off": "0x17FF",
+   "ptr": [
+    "0x042F"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥俺が子供の頃に燃えてなくなった。絵が存在しない中、おまえたちの行動が見たかった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0085",
+   "off": "0x185B",
+   "ptr": [
+    "0x0435"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まったく、いじわるな課題を出しますねぇ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0086",
+   "off": "0x188B",
+   "ptr": [
+    "0x0453"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥描かれていた少女は、牙刀先生の大事な人だったのですね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0087",
+   "off": "0x18CF",
+   "ptr": [
+    "0x0462"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥関係のないことだ。用が済んだのなら、早く立ち去れ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0088",
+   "off": "0x190D",
+   "ptr": [
+    "0x0480"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「なによ、相変わらずそっけないわねぇ。絵のモデルを誉めてくれたっていいのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0089",
+   "off": "0x195F",
+   "ptr": [
+    "0x0486"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「いいじゃない。きっと‥‥深い思い出のある絵だったんだわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV056/0090",
+   "off": "0x199F",
+   "ptr": [
+    "0x048C"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうだな‥‥しかし、麻宮さんのカンは鋭いなぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

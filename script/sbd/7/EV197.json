@@ -1,0 +1,554 @@
+{
+ "file": "7/snr/EV197.sbd",
+ "size": 2060,
+ "code_end": "0x01FE",
+ "pool_size": 1550,
+ "entries": [
+  {
+   "id": "7/EV197/0000",
+   "off": "0x01FE",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ナコルルさんとリムルルさんとウィップ先生。そろってなにか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0001",
+   "off": "0x0242",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「それが、落し物があって、持ち主を探しているんです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0002",
+   "off": "0x027C",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「落としている場所から考えてうちの生徒のはずなのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0003",
+   "off": "0x02B6",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『落し物？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0004",
+   "off": "0x02C8",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「そうなの。これ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0005",
+   "off": "0x02E0",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『だるま？　の、ケータイストラップかなにかか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0006",
+   "off": "0x0314",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}君は心当たりない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0007",
+   "off": "0x0331",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0008",
+   "off": "0x033F",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そう。これから手分けして探すんだけど一緒に来てくれる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0009",
+   "off": "0x037F",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別に構わないけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0010",
+   "off": "0x0399",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それじゃあ、ナコルルさんと私、どっちと一緒に行く？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0011",
+   "off": "0x03D5",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "ナコルル#ウィップ先生",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0012",
+   "off": "0x03EB",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、ナコルルさんとまわろうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0013",
+   "off": "0x0415",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうすれば、学校のことは俺がわかるから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0014",
+   "off": "0x0445",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そうね。じゃあ、私はリムルルさんとまわるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0015",
+   "off": "0x0479",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「じゃあ、私はウィップ先生とだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0016",
+   "off": "0x04A1",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「行きましょうか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0017",
+   "off": "0x04BB",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0018",
+   "off": "0x04C9",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「かっこいい人ばかりの学校ですね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0019",
+   "off": "0x04F1",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『芸能人が多いからな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0020",
+   "off": "0x050D",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「でも話してみると、みんな普通の高校生な面もあって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0021",
+   "off": "0x0547",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『みんな、うれしいみたいだよ。普通のことができて』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0022",
+   "off": "0x057F",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「それだけいつもが大変なんですね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0023",
+   "off": "0x05A7",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、宿を切り盛りしているほうがよっぽどえらい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0024",
+   "off": "0x05DF",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「そんなことありません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0025",
+   "off": "0x05FD",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（結局ストラップの持ち主はわからなかった）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0026",
+   "off": "0x062D",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（けど、一生懸命働く人のすごさが見れてよかったかもな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0027",
+   "off": "0x0669",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、ウィップ先生と行きます』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0028",
+   "off": "0x0691",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そう、助かるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0029",
+   "off": "0x06A9",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「それじゃあ、私たちは女子の方をまわりますね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0030",
+   "off": "0x06DD",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「任せて！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0031",
+   "off": "0x06EF",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『だるまか、誰のだろう？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0032",
+   "off": "0x070F",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「絶対持ってない人なら想像がつくんだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0033",
+   "off": "0x073F",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺はどっち？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0034",
+   "off": "0x0755",
+   "ptr": [
+    "0x01DA"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そうね。{surname}君は、意外とかわいいものも似合いそう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0035",
+   "off": "0x078C",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それって、ガキってこと？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0036",
+   "off": "0x07AE",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そこまでは言ってないでしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0037",
+   "off": "0x07D2",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まあ、いいけどさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV197/0038",
+   "off": "0x07EC",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（俺はまだまだってわけだ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

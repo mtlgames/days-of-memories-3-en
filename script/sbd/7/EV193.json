@@ -1,0 +1,498 @@
+{
+ "file": "7/snr/EV193.sbd",
+ "size": 1701,
+ "code_end": "0x01F2",
+ "pool_size": 1203,
+ "entries": [
+  {
+   "id": "7/EV193/0000",
+   "off": "0x01F2",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「こらっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0001",
+   "off": "0x0204",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ビシィッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0002",
+   "off": "0x0212",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（うわっ！　な、なんだ？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0003",
+   "off": "0x0232",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「神鷺さん‥‥あなた私に隠し事してないかしら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0004",
+   "off": "0x0268",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「しししししししししっしてません！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0005",
+   "off": "0x0290",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}先生に隠し事なんて‥‥滅相もない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0006",
+   "off": "0x02BA",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「本当かしら？　あ、{surname}君。{surname}君から見てどう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0007",
+   "off": "0x02EC",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どうっていうと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0008",
+   "off": "0x0308",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「神鷺さん、いつもと違うと思わない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0009",
+   "off": "0x0334",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『う～ん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0010",
+   "off": "0x0348",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 37,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "みさとを凝視する#先生のほうが気になる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0011",
+   "off": "0x036E",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『う～ん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0012",
+   "off": "0x0382",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}じっ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0013",
+   "off": "0x038A",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あの、あんまり見られると私‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0014",
+   "off": "0x03B2",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥いつもと違うような‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0015",
+   "off": "0x03D6",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「やっぱり{surname}君もそう思う？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0016",
+   "off": "0x03F7",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うううううう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0017",
+   "off": "0x0411",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ちょっとゆっくり考えたいんで、神鷺借ります』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0018",
+   "off": "0x0445",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}グイッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0019",
+   "off": "0x044F",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ちょっと、{surname}君‥‥っ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0020",
+   "off": "0x046E",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんとか、まけたみたいだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0021",
+   "off": "0x0492",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あの、ありがとう{surname}君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0022",
+   "off": "0x04B3",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、たいしたことじゃねぇし。じゃあな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0023",
+   "off": "0x04E3",
+   "ptr": [
+    "0x0155"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0024",
+   "off": "0x04F1",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（まったく‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0025",
+   "off": "0x0507",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まあ俺は先生のほうが気になるけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0026",
+   "off": "0x0531",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「な、なにを言ってるの、{surname}君！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0027",
+   "off": "0x0556",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『先生の私服なんて滅多に見られないし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0028",
+   "off": "0x0582",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「もういいです！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0029",
+   "off": "0x059A",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『怒らせちゃったかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0030",
+   "off": "0x05B6",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そんなことないと思うよ！　{surname}君、見事なタラシっぷりだったもん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0031",
+   "off": "0x05FD",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥タラシ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0032",
+   "off": "0x0613",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「先生すっごく照れてたもん！　師匠と呼びたいくらいだよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0033",
+   "off": "0x0653",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『残念だが、神鷺‥‥。俺は、弟子はとらない主義なんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV193/0034",
+   "off": "0x068F",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あはは、残念」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,1142 @@
+{
+ "file": "9/snr/EV117.sbd",
+ "size": 4490,
+ "code_end": "0x03E1",
+ "pool_size": 3497,
+ "entries": [
+  {
+   "id": "9/EV117/0000",
+   "off": "0x03E1",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「これより、課題を発表する！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0001",
+   "off": "0x0405",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「最近巷を妖が跋扈しているらしい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0002",
+   "off": "0x042D",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「タヌキの妖怪や狼の暴走も報告されている」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0003",
+   "off": "0x045D",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「その妖を鎮めよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0004",
+   "off": "0x0477",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥これ、僕たちのする仕事？　町の便利屋じゃないんだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0005",
+   "off": "0x04B9",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「タヌキや狼‥‥オレは見たことないな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0006",
+   "off": "0x04E5",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「私、タヌキなら見たことあるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0007",
+   "off": "0x050B",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『本当？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0008",
+   "off": "0x051B",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん、修学旅行にもいた、小さな女の子が連れてたわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0009",
+   "off": "0x0555",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃんかー』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0010",
+   "off": "0x056F",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あかりちゃんなら、説得すればわかってくれるよね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0011",
+   "off": "0x05A7",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どうやって見つけるかが問題だけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0012",
+   "off": "0x05D1",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「みんなで町中を探す？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0013",
+   "off": "0x05EF",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うーん、それだと時間がかかるし‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0014",
+   "off": "0x061B",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「みんなで魔物を召喚してみない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0015",
+   "off": "0x0643",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『召喚？　魔物？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0016",
+   "off": "0x065B",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「あかりちゃんって、陰陽道の子でしょう？　バケモノがいれば飛んでくると思うの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0017",
+   "off": "0x06AF",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そりゃそうかもしれないけれど、バケモノ召喚なんて、非現実的だなぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0018",
+   "off": "0x06F9",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「アテナちゃん、そんなことができるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0019",
+   "off": "0x0727",
+   "ptr": [
+    "0x0100"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「みんなで黒魔術でも唱えれば、きっと禍々しいパワーが高まるよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0020",
+   "off": "0x076B",
+   "ptr": [
+    "0x0106"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『怖い方法だな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0021",
+   "off": "0x0785",
+   "ptr": [
+    "0x010C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも、ちょっと面白そうではある』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0022",
+   "off": "0x07AD",
+   "ptr": [
+    "0x011B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「狼のほうはどうするんだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0023",
+   "off": "0x07CF",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ、もう一匹いたんだったね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0024",
+   "off": "0x07F5",
+   "ptr": [
+    "0x0136"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「それも、魔物がいれば飛んでくるって！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0025",
+   "off": "0x0823",
+   "ptr": [
+    "0x013C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『同じ妖だから、ってことか‥‥でも、魔物って‥‥うーん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0026",
+   "off": "0x0861",
+   "ptr": [
+    "0x0142"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「召喚が嫌だったら、降霊術は？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0027",
+   "off": "0x0887",
+   "ptr": [
+    "0x0148"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どんどんオカルトに行ってるぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0028",
+   "off": "0x08AF",
+   "ptr": [
+    "0x0157"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「大丈夫、天使のアテナちゃんがいれば、間違いは起きないから♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0029",
+   "off": "0x08F3",
+   "ptr": [
+    "0x015D"
+   ],
+   "raw_len": 13,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "召喚術#降霊術",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0030",
+   "off": "0x0901",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『召喚ね‥‥本当にそんなことできるの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0031",
+   "off": "0x092F",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「よーし！　じゃあ、見せてあげよう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0032",
+   "off": "0x095B",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0033",
+   "off": "0x096D",
+   "ptr": [
+    "0x01AF"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ブツ‥‥ブツブツブツ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0034",
+   "off": "0x098F",
+   "ptr": [
+    "0x01B5"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『本当になにか唱えてるよ。グラウンドに魔方陣なんて書いて』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0035",
+   "off": "0x09CF",
+   "ptr": [
+    "0x01BB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ゴゴ、ゴゴゴゴ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0036",
+   "off": "0x09E5",
+   "ptr": [
+    "0x01C1"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おおおお！　なにか出てきた！　黒いものがぁぁ！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0037",
+   "off": "0x0A1F",
+   "ptr": [
+    "0x01DF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うう、こわいよぉ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0038",
+   "off": "0x0A39",
+   "ptr": [
+    "0x01E5"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「信じられねぇ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0039",
+   "off": "0x0A53",
+   "ptr": [
+    "0x01EB"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「あなたたち！　なんてことをしてるの！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0040",
+   "off": "0x0A83",
+   "ptr": [
+    "0x01FA"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「あ、本当に来た！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0041",
+   "off": "0x0A9D",
+   "ptr": [
+    "0x020F"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルルさんだ！　ナコルルさんが狼の持ち主だったんだね！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0042",
+   "off": "0x0ADF",
+   "ptr": [
+    "0x0215"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「私たち、あなたに話があったの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0043",
+   "off": "0x0B07",
+   "ptr": [
+    "0x021B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『怒らないで聞いてくれ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0044",
+   "off": "0x0B27",
+   "ptr": [
+    "0x023C"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「なに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0045",
+   "off": "0x0B37",
+   "ptr": [
+    "0x0242"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『実は、町中で妖怪が跋扈しているって苦情になっているんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0046",
+   "off": "0x0B77",
+   "ptr": [
+    "0x0248"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『その、今みたいに狼が町中をうろつくなんて異常なんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0047",
+   "off": "0x0BB5",
+   "ptr": [
+    "0x024E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥こんなところで魔物を呼び出すほうが異常だと思うけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0048",
+   "off": "0x0BF5",
+   "ptr": [
+    "0x0254"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それはすみません‥‥会う方法がわからなかったので』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0049",
+   "off": "0x0C2F",
+   "ptr": [
+    "0x025A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥とりあえず、事情はわかったわ。それじゃあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0050",
+   "off": "0x0C65",
+   "ptr": [
+    "0x0266"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥行ってしまった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0051",
+   "off": "0x0C81",
+   "ptr": [
+    "0x0275"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「えーっと、召喚はもういいのかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0052",
+   "off": "0x0CAB",
+   "ptr": [
+    "0x027B"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もういいです！　早くその黒いものを魔界へ返してください！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0053",
+   "off": "0x0CED",
+   "ptr": [
+    "0x0281"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ナコルルさんといい、アテナちゃんといい、いったい何者なんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0054",
+   "off": "0x0D35",
+   "ptr": [
+    "0x029D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『降霊術って、どんなのだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0055",
+   "off": "0x0D59",
+   "ptr": [
+    "0x02A3"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ＯＫ、降霊術ね！　じゃあ、広い場所へ移動しよう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0056",
+   "off": "0x0D93",
+   "ptr": [
+    "0x02C7"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ブツブツ、ブツブツ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0057",
+   "off": "0x0DB3",
+   "ptr": [
+    "0x02CD"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥あの、アテナちゃん。呪文を唱えるのはいいんだけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0058",
+   "off": "0x0DF1",
+   "ptr": [
+    "0x02D3"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どうして魔方陣の中心に僕を置くんですか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0059",
+   "off": "0x0E23",
+   "ptr": [
+    "0x02F1"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「{surname}に霊が憑くのか。どんな霊なんだろうな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0060",
+   "off": "0x0E52",
+   "ptr": [
+    "0x02F7"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うう、こわいよぉ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0061",
+   "off": "0x0E6C",
+   "ptr": [
+    "0x02FD"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんで僕なんだよーー！　イヤだーー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0062",
+   "off": "0x0E9A",
+   "ptr": [
+    "0x0312"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ブツブツブツブツ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0063",
+   "off": "0x0EB8",
+   "ptr": [
+    "0x0318"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『う、う、あああああ‥‥！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0064",
+   "off": "0x0EDC",
+   "ptr": [
+    "0x0336"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0F}{c1B}「おい、{surname}の様子がおかしいぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0065",
+   "off": "0x0EFF",
+   "ptr": [
+    "0x033C"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「本当に霊が{given}に！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0066",
+   "off": "0x0F1A",
+   "ptr": [
+    "0x0342"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「怨霊退散～！　ハーーーッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0067",
+   "off": "0x0F3E",
+   "ptr": [
+    "0x034E"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}バチバチバチッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0068",
+   "off": "0x0F52",
+   "ptr": [
+    "0x0354"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ギヤアアアアア！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0069",
+   "off": "0x0F6C",
+   "ptr": [
+    "0x0363"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「あんたら、なんちゅー危ない遊びしとんねん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0070",
+   "off": "0x0FA0",
+   "ptr": [
+    "0x0381"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「あの、あかりさんが来てくれるのを待ってたんです！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0071",
+   "off": "0x0FDA",
+   "ptr": [
+    "0x0387"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ウチを？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0072",
+   "off": "0x0FEC",
+   "ptr": [
+    "0x038D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「町中で、妖術を使うことがあるでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0073",
+   "off": "0x101C",
+   "ptr": [
+    "0x0393"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「それを怖がる人がいるの。だから、控えめにしてほしいなって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0074",
+   "off": "0x105E",
+   "ptr": [
+    "0x0399"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「しゃあないなあ。あいむあんですたんど、や」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0075",
+   "off": "0x1090",
+   "ptr": [
+    "0x03A8"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「よかった！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0076",
+   "off": "0x10A4",
+   "ptr": [
+    "0x03B7"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「おねーちゃんたちも、危ない遊びはえぬじーやで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0077",
+   "off": "0x10DA",
+   "ptr": [
+    "0x03BD"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「降霊中の霊は、ウチのきっついお札で消滅させたけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0078",
+   "off": "0x1114",
+   "ptr": [
+    "0x03C3"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん、ありがとう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0079",
+   "off": "0x1130",
+   "ptr": [
+    "0x03D8"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「やった、大成功だね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV117/0080",
+   "off": "0x114E",
+   "ptr": [
+    "0x03DE"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥おまえたち、もうちょっと僕の体を労われ～～！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

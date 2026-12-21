@@ -1,0 +1,134 @@
+{
+ "file": "7/snr/EV051.sbd",
+ "size": 591,
+ "code_end": "0x00C7",
+ "pool_size": 392,
+ "entries": [
+  {
+   "id": "7/EV051/0000",
+   "off": "0x00C7",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「やっと旅行だね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV051/0001",
+   "off": "0x00DF",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV051/0002",
+   "off": "0x00ED",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「なんだかほっとするな。準備まで気がはりつめてたから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV051/0003",
+   "off": "0x0129",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「あら、旅行はこれからですのよ！　今から疲れてもらっては困りますわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV051/0004",
+   "off": "0x0175",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「え！？　あ、はい、ごめんなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV051/0005",
+   "off": "0x019D",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「わかればよろしいですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV051/0006",
+   "off": "0x01BD",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんか凄いガイドさんだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV051/0007",
+   "off": "0x01E3",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「でも、あんなふうにハッキリものが言えるなんて、なんだか羨ましいな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV051/0008",
+   "off": "0x022D",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そういう意見もあるか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

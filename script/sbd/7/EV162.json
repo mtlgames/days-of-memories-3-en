@@ -1,0 +1,624 @@
+{
+ "file": "7/snr/EV162.sbd",
+ "size": 2496,
+ "code_end": "0x028E",
+ "pool_size": 1842,
+ "entries": [
+  {
+   "id": "7/EV162/0000",
+   "off": "0x028E",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『また寺か。正直、寺はもう飽きたな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0001",
+   "off": "0x02B8",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「またバチあたりなこといって。ここにはステキな言い伝えがあるのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0002",
+   "off": "0x0300",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいつたえ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0003",
+   "off": "0x0316",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「この法曜寺の上の七重塔で抱き合った恋人同士には、しあわせが訪れるんですって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0004",
+   "off": "0x036A",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ロマンチックだよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0005",
+   "off": "0x0386",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『女はそういう話が好きだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0006",
+   "off": "0x03AC",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「他人事みたいに言っちゃって。{given}は誰と抱き合うの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0007",
+   "off": "0x03E5",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺はそんなことしない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0008",
+   "off": "0x0403",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「クーラはダメだよ？　モテモテなんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0009",
+   "off": "0x0433",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『頼んでないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0010",
+   "off": "0x044B",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「クーラちゃんは、誰かと塔の上で抱き合うの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0011",
+   "off": "0x047F",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「え‥‥クーラはいないよ、そんな人」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0012",
+   "off": "0x04A9",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「本当？　Ｋ´くんを探してるんじゃないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0013",
+   "off": "0x04DB",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「Ｋ´は仲間だもん。そんなの、必要ないよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0014",
+   "off": "0x050B",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『本当か？　無理するなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0015",
+   "off": "0x052B",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「本当だもん！　クーラにはそんなおまじない、必要ないもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0016",
+   "off": "0x056B",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あっそ‥‥。麻宮は？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0017",
+   "off": "0x0589",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「わたしも、そんな人いるわけないじゃない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0018",
+   "off": "0x05B9",
+   "ptr": [
+    "0x0100"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なら、塔にあがる必要もないな。ゆっくりしよう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0019",
+   "off": "0x05EF",
+   "ptr": [
+    "0x0118"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「{given}くんも、それでいいの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0020",
+   "off": "0x0610",
+   "ptr": [
+    "0x011E"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "寺にいる#塔へ行く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0021",
+   "off": "0x0622",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいに決まってる。塔をのぼるなんて、疲れるだけだしな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0022",
+   "off": "0x0660",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「おじさんくさーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0023",
+   "off": "0x067C",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ほっとけ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0024",
+   "off": "0x068E",
+   "ptr": [
+    "0x016D"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ガチャン！　ガキンッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0025",
+   "off": "0x06A8",
+   "ptr": [
+    "0x0173"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ん？　なんだ、この音‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0026",
+   "off": "0x06CA",
+   "ptr": [
+    "0x019A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「へっ。ここがおまえの墓穴か。たいそうなこった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0027",
+   "off": "0x0700",
+   "ptr": [
+    "0x01A0"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「阿呆ゥが！　ここはキサマの墓穴よ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0028",
+   "off": "0x072C",
+   "ptr": [
+    "0x01A6"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}キンッ！　ザシュッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0029",
+   "off": "0x0744",
+   "ptr": [
+    "0x01B8"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『こんなところで真剣勝負‥‥！？　映画のクライマックスシーンか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0030",
+   "off": "0x078A",
+   "ptr": [
+    "0x01D0"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ワ～、刀がキラキラ光って、キレ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0031",
+   "off": "0x07B4",
+   "ptr": [
+    "0x01D6"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ほんと。真剣勝負は見とれるわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0032",
+   "off": "0x07DC",
+   "ptr": [
+    "0x01DC"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ロマンもへったくれもないな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0033",
+   "off": "0x0804",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥一応、近くで見てみるか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0034",
+   "off": "0x0828",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「フーン。{given}、誰かとハグするつもりなんだー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0035",
+   "off": "0x0859",
+   "ptr": [
+    "0x021F"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『塔を見に行くだけだ。中までは行かない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0036",
+   "off": "0x0887",
+   "ptr": [
+    "0x0225"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「そうね。せっかくだし、見に行きましょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0037",
+   "off": "0x08B7",
+   "ptr": [
+    "0x023D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥こうして見上げると、やっぱり壮観だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0038",
+   "off": "0x08E9",
+   "ptr": [
+    "0x0255"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ほんと‥‥恋人たちがロマンチックな気持ちになるのも、わかるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0039",
+   "off": "0x092F",
+   "ptr": [
+    "0x025B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「でも、風が吹き下ろしてきて、さむい～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0040",
+   "off": "0x095D",
+   "ptr": [
+    "0x0261"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ぎゅっ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0041",
+   "off": "0x0967",
+   "ptr": [
+    "0x0267"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『だ、抱きつくな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0042",
+   "off": "0x0981",
+   "ptr": [
+    "0x027F"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「アハハ！　{given}、耳まで真っ赤～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV162/0043",
+   "off": "0x09A6",
+   "ptr": [
+    "0x0285"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『からかうなよ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

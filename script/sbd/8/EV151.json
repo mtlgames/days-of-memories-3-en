@@ -1,0 +1,358 @@
+{
+ "file": "8/snr/EV151.sbd",
+ "size": 1467,
+ "code_end": "0x011D",
+ "pool_size": 1182,
+ "entries": [
+  {
+   "id": "8/EV151/0000",
+   "off": "0x011D",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:12}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0001",
+   "off": "0x012F",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こんなとこでなにしてんだ、八神』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0002",
+   "off": "0x0157",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:12}{c1B}「水を飲みに来ただけだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0003",
+   "off": "0x0175",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『のどがかわいたなら、そこに自販機があるだろ。俺も買うとこだったから、一緒に飲もうぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0004",
+   "off": "0x01D1",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:12}{c1B}「いらん‥‥俺は水でいい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0005",
+   "off": "0x01F1",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥相変わらず、そっけないヤツだぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0006",
+   "off": "0x021D",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0007",
+   "off": "0x022F",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ん？　どうした、シャオロン。八神のことを見たりして』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0008",
+   "off": "0x026B",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥八神さまはさみしくないのでしょうか。いつもひとりで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0009",
+   "off": "0x02AB",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『さみしいなんて、思ったことないんじゃないか？　あいつは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0010",
+   "off": "0x02EB",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥すごい人」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0011",
+   "off": "0x0301",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "うらやましいか？#すごくない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0012",
+   "off": "0x031D",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『シャオロンは八神がうらやましいのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0013",
+   "off": "0x034B",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「うらやましいというか‥‥、わたしにはできそうもありません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0014",
+   "off": "0x038D",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなにひとりがさみしかったのなら、そう言えよ！　バッカだなぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0015",
+   "off": "0x03D5",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「う‥‥でも、私はそんなことを望んではいけない身‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0016",
+   "off": "0x0411",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『望んじゃいけないヤツなんていないって！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0017",
+   "off": "0x0441",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも、でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0018",
+   "off": "0x0459",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（はぁ。そうとう根の深い問題だなぁ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0019",
+   "off": "0x0483",
+   "ptr": [
+    "0x00EA"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『別にすごくないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0020",
+   "off": "0x049F",
+   "ptr": [
+    "0x00F9"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「どういう意味ですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0021",
+   "off": "0x04BD",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ひとりが平気になったら、いけないんじゃねぇか？　人間はひとりじゃ生きていけないんだし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0022",
+   "off": "0x051B",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥さみしく思っていても、いいのでしょうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0023",
+   "off": "0x054F",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ああ。でもそれより、人に話しかけるほうがいいと思うけどな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV151/0024",
+   "off": "0x0593",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥ふふ。そうかもしれませんね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

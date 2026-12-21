@@ -1,0 +1,302 @@
+{
+ "file": "7/snr/EV248.sbd",
+ "size": 1200,
+ "code_end": "0x0172",
+ "pool_size": 830,
+ "entries": [
+  {
+   "id": "7/EV248/0000",
+   "off": "0x0172",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あ～！　やっと着いたな！　いい宿じゃねぇか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0001",
+   "off": "0x01A6",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだな。自然を感じる落ち着く宿だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0002",
+   "off": "0x01D2",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「みなさん、旅館の方から挨拶があります。疲れていると思いますが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0003",
+   "off": "0x021C",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ビシッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0004",
+   "off": "0x0228",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「しっかり聞くように！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0005",
+   "off": "0x0246",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「初めまして、星翔学園の皆様」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0006",
+   "off": "0x026A",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「当旅館の女将、ナコルルと申します」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0007",
+   "off": "0x0294",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「そのお手伝いをさせて頂いております、妹のリムルルと申しますっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0008",
+   "off": "0x02DC",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「長旅の疲れを少しでも癒せたらと思います。どうぞ皆様、ごゆっくりとおくつろぎ下さいませ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0009",
+   "off": "0x033A",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ざわざわ‥‥{cr}{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0010",
+   "off": "0x034B",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1C}{c1B}「ワオ！　彼女がジャパニーズ女将か！　ワンダフル！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0011",
+   "off": "0x0385",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1C}{c1B}「妹もすっごい可愛いぞ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0012",
+   "off": "0x03A7",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「で？　{given}はどっち狙いなんだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0013",
+   "off": "0x03CC",
+   "ptr": [
+    "0x00EE"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥あのなあ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0014",
+   "off": "0x03E6",
+   "ptr": [
+    "0x00F4"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「くっ、草薙君は、どっちが好みなのっ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0015",
+   "off": "0x0416",
+   "ptr": [
+    "0x011B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あ‥‥俺もう行くわ。じゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0016",
+   "off": "0x0438",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ピュッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0017",
+   "off": "0x0442",
+   "ptr": [
+    "0x0136"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えっ、ちょっと待って草薙君‥‥っ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0018",
+   "off": "0x046C",
+   "ptr": [
+    "0x0154"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}バッターン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0019",
+   "off": "0x047C",
+   "ptr": [
+    "0x0160"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥大丈夫か？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV248/0020",
+   "off": "0x0494",
+   "ptr": [
+    "0x016F"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うう‥‥草薙君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

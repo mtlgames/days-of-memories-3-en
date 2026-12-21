@@ -1,0 +1,4866 @@
+{
+ "file": "7/snr/EV229.sbd",
+ "size": 16203,
+ "code_end": "0x0DA2",
+ "pool_size": 12713,
+ "entries": [
+  {
+   "id": "7/EV229/0000",
+   "off": "0x0DA2",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0001",
+   "off": "0x0DB0",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君？　はわわ～、ごめん、急いでるんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0002",
+   "off": "0x0DE7",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、少しでいい。あのさ、今日俺と一緒に最終日まわらないか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0003",
+   "off": "0x0E2B",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「へっ！？　ええと、あの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0004",
+   "off": "0x0E4F",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ダメか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0005",
+   "off": "0x0E61",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ダメというか‥‥ええと、その‥‥は、はわわ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0006",
+   "off": "0x0E99",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『やっぱり京が良かった？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0007",
+   "off": "0x0EB9",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほほほほほほほほほほほほほえ！？{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0008",
+   "off": "0x0EE1",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}なななななんでそれを‥‥っ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0009",
+   "off": "0x0F07",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんでって‥‥見てたらわかるって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0010",
+   "off": "0x0F31",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そ、そっか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0011",
+   "off": "0x0F49",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あのさ、こういうのはどう？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0012",
+   "off": "0x0F6D",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0013",
+   "off": "0x0F7B",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『京を神鷺が誘って、断られたら俺とまわる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0014",
+   "off": "0x0FAB",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そ‥‥そんなの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0015",
+   "off": "0x0FC7",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君に、わるい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0016",
+   "off": "0x0FE2",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいからいいから。俺が好きで言ってるんだし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0017",
+   "off": "0x1016",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「良くないよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0018",
+   "off": "0x102C",
+   "ptr": [
+    "0x00F4"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「だって、それで{surname}君は平気なの‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0019",
+   "off": "0x1057",
+   "ptr": [
+    "0x00FA"
+   ],
+   "raw_len": 23,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "平気#平気なわけじゃない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0020",
+   "off": "0x106F",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別に平気だって。深く考えるようなことじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0021",
+   "off": "0x10A5",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0022",
+   "off": "0x10BB",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『もっと気軽に考えてくれていい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0023",
+   "off": "0x10E1",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「私にとっては‥‥軽くないんだもん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0024",
+   "off": "0x110F",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、いや。別に軽いわけじゃないんだけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0025",
+   "off": "0x1143",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（気を遣ったつもりが、逆効果だったかな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0026",
+   "off": "0x1175",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まあ、気にしなくていいってこと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0027",
+   "off": "0x119D",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0028",
+   "off": "0x11AF",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、俺、待ってるから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0029",
+   "off": "0x11D1",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0030",
+   "off": "0x11E3",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥決めた」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0031",
+   "off": "0x11F7",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「私、{surname}君と最終日まわる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0032",
+   "off": "0x1218",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？　変な遠慮なんてしなくていいんだぞ。京に聞いてからで‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0033",
+   "off": "0x125E",
+   "ptr": [
+    "0x016D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「遠慮なんてしてないよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0034",
+   "off": "0x127E",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「今日は{surname}君と‥‥一緒に過ごしたいと思ったの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0035",
+   "off": "0x12B1",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0036",
+   "off": "0x12C3",
+   "ptr": [
+    "0x0191"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃ、どこ行くか決めようか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0037",
+   "off": "0x12E7",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『もちろん、平気なわけじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0038",
+   "off": "0x130D",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥だよね‥‥だったらやっぱり‥‥そんなことできないよ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0039",
+   "off": "0x1351",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『でも、可能性にかけたいんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0040",
+   "off": "0x1375",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0041",
+   "off": "0x1383",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『わずかな可能性でもかけたいって思ったんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0042",
+   "off": "0x13B5",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0043",
+   "off": "0x13C7",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺がそう思わせてくれたから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0044",
+   "off": "0x13ED",
+   "ptr": [
+    "0x01F2"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「私？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0045",
+   "off": "0x13FB",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いつもまっすぐ京に突き進む神鷺を見てて、俺もそういう風になりたいって思った』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0046",
+   "off": "0x144F",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そ、そんないいもんじゃないよ。私は‥‥なんかいつも空回りで。迷惑ばっかりかけてて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0047",
+   "off": "0x14AD",
+   "ptr": [
+    "0x020D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ううん。神鷺は凄いよ。俺にはないものを持ってる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0048",
+   "off": "0x14E5",
+   "ptr": [
+    "0x0213"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0049",
+   "off": "0x14F6",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『だから気にせず京に聞いて来いよ。待ってるから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0050",
+   "off": "0x152C",
+   "ptr": [
+    "0x021F"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0051",
+   "off": "0x153E",
+   "ptr": [
+    "0x0225"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥決めた」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0052",
+   "off": "0x1552",
+   "ptr": [
+    "0x022B"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0053",
+   "off": "0x1560",
+   "ptr": [
+    "0x023A"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「私、{surname}君と最終日まわる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0054",
+   "off": "0x1581",
+   "ptr": [
+    "0x0240"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『変な遠慮はしなくていいんだぞ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0055",
+   "off": "0x15A9",
+   "ptr": [
+    "0x024F"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「遠慮なんてしてないよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0056",
+   "off": "0x15C9",
+   "ptr": [
+    "0x0255"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「今日は{surname}君と‥‥まわりたいと思ったの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0057",
+   "off": "0x15F6",
+   "ptr": [
+    "0x025B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ありがとうな、神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0058",
+   "off": "0x1612",
+   "ptr": [
+    "0x026A"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0059",
+   "off": "0x1622",
+   "ptr": [
+    "0x0270"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それじゃ神鷺。どこに行きたい？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0060",
+   "off": "0x164A",
+   "ptr": [
+    "0x0288"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あのね、私、行きたいところが、あるんだ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0061",
+   "off": "0x167E",
+   "ptr": [
+    "0x028E"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『行きたいところ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0062",
+   "off": "0x1698",
+   "ptr": [
+    "0x0294"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0063",
+   "off": "0x16AA",
+   "ptr": [
+    "0x029A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあそこ行こ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0064",
+   "off": "0x16C2",
+   "ptr": [
+    "0x02A0"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君は行きたいところないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0065",
+   "off": "0x16E7",
+   "ptr": [
+    "0x02A6"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺と行くってこと以外なにも考えてなかったからな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0066",
+   "off": "0x1725",
+   "ptr": [
+    "0x02B5"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥はわ‥‥{surname}君、それズルイ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0067",
+   "off": "0x174E",
+   "ptr": [
+    "0x02BB"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺なんか変なこと言ったか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0068",
+   "off": "0x1772",
+   "ptr": [
+    "0x02C1"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「う、ううん。だ、大丈夫‥‥だよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0069",
+   "off": "0x179A",
+   "ptr": [
+    "0x02C7"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それじゃ、そろそろ出ようか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0070",
+   "off": "0x17BE",
+   "ptr": [
+    "0x02CD"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0071",
+   "off": "0x17CC",
+   "ptr": [
+    "0x0300"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『行きたいとこって‥‥神閣寺？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0072",
+   "off": "0x17F2",
+   "ptr": [
+    "0x0306"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん。あのね。すごく勝手なんだけど‥‥ケリをつけたくて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0073",
+   "off": "0x1832",
+   "ptr": [
+    "0x030C"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ケリ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0074",
+   "off": "0x1842",
+   "ptr": [
+    "0x031B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥これ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0075",
+   "off": "0x1854",
+   "ptr": [
+    "0x0321"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0076",
+   "off": "0x185C",
+   "ptr": [
+    "0x0327"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それ‥‥初日に買ってたお守り？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0077",
+   "off": "0x1884",
+   "ptr": [
+    "0x032D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「今さら‥‥意味ないから。お寺に返そうと思って‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0078",
+   "off": "0x18BE",
+   "ptr": [
+    "0x0333"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0079",
+   "off": "0x18D0",
+   "ptr": [
+    "0x0339"
+   ],
+   "raw_len": 15,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "止める#止めない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0080",
+   "off": "0x18E0",
+   "ptr": [
+    "0x0352"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ちょっと待てよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0081",
+   "off": "0x18F8",
+   "ptr": [
+    "0x0358"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「なんで？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0082",
+   "off": "0x190A",
+   "ptr": [
+    "0x035E"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『捨てることないだろ。まだフラれたって決まったわけじゃないんだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0083",
+   "off": "0x1954",
+   "ptr": [
+    "0x0364"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「決まったようなもんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0084",
+   "off": "0x1974",
+   "ptr": [
+    "0x036A"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『京にちゃんと告白してないんだろ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0085",
+   "off": "0x199E",
+   "ptr": [
+    "0x0379"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「できるわけないじゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0086",
+   "off": "0x19BC",
+   "ptr": [
+    "0x0388"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あんなに拒否されてるのに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0087",
+   "off": "0x19E2",
+   "ptr": [
+    "0x038E"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『気づいてたのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0088",
+   "off": "0x19FA",
+   "ptr": [
+    "0x0394"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そりゃ分かるよ。草薙君が迷惑がってることくらい‥‥それでも止められなかっただけ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0089",
+   "off": "0x1A52",
+   "ptr": [
+    "0x039A"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そんなにバカじゃないよ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0090",
+   "off": "0x1A76",
+   "ptr": [
+    "0x03A0"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0091",
+   "off": "0x1A88",
+   "ptr": [
+    "0x03B3"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そっか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0092",
+   "off": "0x1A98",
+   "ptr": [
+    "0x03B9"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0093",
+   "off": "0x1AAA",
+   "ptr": [
+    "0x03BF"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}‥‥グッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0094",
+   "off": "0x1AB6",
+   "ptr": [
+    "0x03C5"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まだ捨てないのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0095",
+   "off": "0x1AD2",
+   "ptr": [
+    "0x03CB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「う‥‥い、今捨てようと思ってたんだもん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0096",
+   "off": "0x1B06",
+   "ptr": [
+    "0x03D1"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0097",
+   "off": "0x1B18",
+   "ptr": [
+    "0x03D7"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0098",
+   "off": "0x1B2A",
+   "ptr": [
+    "0x03DD"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0099",
+   "off": "0x1B40",
+   "ptr": [
+    "0x03E3"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0100",
+   "off": "0x1B5A",
+   "ptr": [
+    "0x03E9"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『やっぱり捨てられないんだろ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0101",
+   "off": "0x1B80",
+   "ptr": [
+    "0x03F8"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そ、そんなことないもん！　い、今捨てようと思ってたんだもん！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0102",
+   "off": "0x1BC8",
+   "ptr": [
+    "0x03FE"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『10分前も同じこと言ってたぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0103",
+   "off": "0x1BEC",
+   "ptr": [
+    "0x040D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥う‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0104",
+   "off": "0x1C00",
+   "ptr": [
+    "0x0413"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ムリすんなって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0105",
+   "off": "0x1C18",
+   "ptr": [
+    "0x0419"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0106",
+   "off": "0x1C29",
+   "ptr": [
+    "0x041F"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『京を呼ぼう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0107",
+   "off": "0x1C3D",
+   "ptr": [
+    "0x0437"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「くっくくくくくく草薙君を呼ぶ！？{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0108",
+   "off": "0x1C65",
+   "ptr": [
+    "0x043D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}や、やめてよ、そんなの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0109",
+   "off": "0x1C85",
+   "ptr": [
+    "0x0443"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ここで俺たちふたりで話してたって解決しないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0110",
+   "off": "0x1CBD",
+   "ptr": [
+    "0x0452"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そ、そりゃそうだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0111",
+   "off": "0x1CDB",
+   "ptr": [
+    "0x0458"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今日で修学旅行は終わりなんだぞ？　神鷺はこのままで帰れるのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0112",
+   "off": "0x1D23",
+   "ptr": [
+    "0x045E"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「それは‥‥その‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0113",
+   "off": "0x1D3F",
+   "ptr": [
+    "0x0464"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『イヤだろ？　だから決着つけよう。{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0114",
+   "off": "0x1D67",
+   "ptr": [
+    "0x046A"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}‥‥俺もついてるから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0115",
+   "off": "0x1D83",
+   "ptr": [
+    "0x0479"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0116",
+   "off": "0x1D94",
+   "ptr": [
+    "0x047F"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『な』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0117",
+   "off": "0x1DA0",
+   "ptr": [
+    "0x0485"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0118",
+   "off": "0x1DB2",
+   "ptr": [
+    "0x048B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥わかった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0119",
+   "off": "0x1DC8",
+   "ptr": [
+    "0x04A3"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「こうなったら白黒ハッキリしてやる！　ウジウジ悩むなんて私らしくないもん！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0120",
+   "off": "0x1E1C",
+   "ptr": [
+    "0x04A9"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0121",
+   "off": "0x1E2E",
+   "ptr": [
+    "0x04AF"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ちゃんとケジメつけたい！　{surname}君、草薙君呼んで下さい！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0122",
+   "off": "0x1E6D",
+   "ptr": [
+    "0x04B5"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0123",
+   "off": "0x1E7B",
+   "ptr": [
+    "0x04D6"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「どうしたんだ{given}。急に呼び出したりして。俺がそんなに恋しかったか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0124",
+   "off": "0x1EC4",
+   "ptr": [
+    "0x04DC"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『返答に困る質問はやめろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0125",
+   "off": "0x1EE4",
+   "ptr": [
+    "0x04EB"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「はははは！　冗談だって！　なんか深刻そうな顔してるからさ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0126",
+   "off": "0x1F28",
+   "ptr": [
+    "0x04FA"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「で？　ハナシってなんだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0127",
+   "off": "0x1F4A",
+   "ptr": [
+    "0x0500"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『話は、神鷺からだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0128",
+   "off": "0x1F64",
+   "ptr": [
+    "0x0506"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「神鷺？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0129",
+   "off": "0x1F74",
+   "ptr": [
+    "0x0524"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ごめんね、急に呼び出したりして‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0130",
+   "off": "0x1FA0",
+   "ptr": [
+    "0x052A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「‥‥神鷺」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0131",
+   "off": "0x1FB2",
+   "ptr": [
+    "0x0530"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「イ、イイイイイヤだと思うんだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0132",
+   "off": "0x1FDC",
+   "ptr": [
+    "0x0536"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}ちょっとだけ、時間、下さい‥‥っ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0133",
+   "off": "0x2006",
+   "ptr": [
+    "0x053C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0134",
+   "off": "0x2018",
+   "ptr": [
+    "0x0542"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ぽんぽん{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0135",
+   "off": "0x2024",
+   "ptr": [
+    "0x055A"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0136",
+   "off": "0x2032",
+   "ptr": [
+    "0x0572"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「イヤじゃねえよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0137",
+   "off": "0x204A",
+   "ptr": [
+    "0x0593"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「草薙君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0138",
+   "off": "0x205E",
+   "ptr": [
+    "0x0599"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「行こうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0139",
+   "off": "0x2070",
+   "ptr": [
+    "0x059F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0140",
+   "off": "0x207E",
+   "ptr": [
+    "0x05B4"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『サンキュ、京』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0141",
+   "off": "0x2094",
+   "ptr": [
+    "0x05C3"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「全然！　それじゃ、あとでな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0142",
+   "off": "0x20B8",
+   "ptr": [
+    "0x05C9"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0143",
+   "off": "0x20C6",
+   "ptr": [
+    "0x05D5"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（うまくいくといいけどな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0144",
+   "off": "0x20E6",
+   "ptr": [
+    "0x05DB"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（俺って結構お人好しだったんだな‥‥はは。意外な発見だ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0145",
+   "off": "0x2124",
+   "ptr": [
+    "0x05F0"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どうなったかな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0146",
+   "off": "0x2140",
+   "ptr": [
+    "0x05F6"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、京』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0147",
+   "off": "0x2150",
+   "ptr": [
+    "0x060E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「お待たせ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0148",
+   "off": "0x2162",
+   "ptr": [
+    "0x0614"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0149",
+   "off": "0x2170",
+   "ptr": [
+    "0x061A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0150",
+   "off": "0x2182",
+   "ptr": [
+    "0x0620"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0151",
+   "off": "0x2194",
+   "ptr": [
+    "0x0626"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「頑張れよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0152",
+   "off": "0x21A6",
+   "ptr": [
+    "0x062C"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ポン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0153",
+   "off": "0x21AE",
+   "ptr": [
+    "0x0632"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥ああ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0154",
+   "off": "0x21C4",
+   "ptr": [
+    "0x063E"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『しかし遅いな‥‥神鷺、大丈夫か‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0155",
+   "off": "0x21F2",
+   "ptr": [
+    "0x0644"
+   ],
+   "raw_len": 9,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "探す#待つ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0156",
+   "off": "0x21FC",
+   "ptr": [
+    "0x065D"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『さすがに遅いな。ちょっと探してみるか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0157",
+   "off": "0x222A",
+   "ptr": [
+    "0x066F"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『う～ん。この辺にはいないみたいだな‥‥もう少し遠くへ行ってみるか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0158",
+   "off": "0x2278",
+   "ptr": [
+    "0x0675"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「お待たせ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0159",
+   "off": "0x228C",
+   "ptr": [
+    "0x068D"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0160",
+   "off": "0x229A",
+   "ptr": [
+    "0x069C"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「へへ、もしかして私のこと、探してくれてた？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0161",
+   "off": "0x22CE",
+   "ptr": [
+    "0x06A2"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "肯定する#否定する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0162",
+   "off": "0x22E0",
+   "ptr": [
+    "0x06B2"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ。神鷺なかなか帰ってこないからさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0163",
+   "off": "0x230E",
+   "ptr": [
+    "0x06C1"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ごめんね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0164",
+   "off": "0x2320",
+   "ptr": [
+    "0x06DD"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、別に』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0165",
+   "off": "0x2334",
+   "ptr": [
+    "0x06E3"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そっか～。じゃあ{surname}君は、落とし物でもした？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0166",
+   "off": "0x2367",
+   "ptr": [
+    "0x06E9"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『してないけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0167",
+   "off": "0x2381",
+   "ptr": [
+    "0x06EF"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「だって、ずっとキョロキョロしてたよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0168",
+   "off": "0x23AF",
+   "ptr": [
+    "0x06F5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『見てたのか‥‥シュミ悪いぞ神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0169",
+   "off": "0x23D7",
+   "ptr": [
+    "0x0704"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ごめんごめん。あわてる{surname}君って珍しいから、声かけづらくって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0170",
+   "off": "0x241A",
+   "ptr": [
+    "0x070A"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そりゃ‥‥神鷺がいなくなったら慌てるし、心配もするだろ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0171",
+   "off": "0x245E",
+   "ptr": [
+    "0x0719"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そ、そっか‥‥ありがと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0172",
+   "off": "0x2482",
+   "ptr": [
+    "0x072C"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『もう少し待つか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0173",
+   "off": "0x249E",
+   "ptr": [
+    "0x073E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「お待たせ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0174",
+   "off": "0x24B0",
+   "ptr": [
+    "0x0756"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺。遅かったな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0175",
+   "off": "0x24CA",
+   "ptr": [
+    "0x075C"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えへへ。ごめんごめん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0176",
+   "off": "0x24E8",
+   "ptr": [
+    "0x0762"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0177",
+   "off": "0x24FA",
+   "ptr": [
+    "0x0771"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥で、どうだった？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0178",
+   "off": "0x2518",
+   "ptr": [
+    "0x0777"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「どうって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0179",
+   "off": "0x252C",
+   "ptr": [
+    "0x077D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、その‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0180",
+   "off": "0x2544",
+   "ptr": [
+    "0x078C"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「へへっ！　もちろん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0181",
+   "off": "0x2564",
+   "ptr": [
+    "0x079B"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「フラれたよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0182",
+   "off": "0x2578",
+   "ptr": [
+    "0x07A1"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0183",
+   "off": "0x258C",
+   "ptr": [
+    "0x07B0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわっ！　そんな顔しないで！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0184",
+   "off": "0x25B4",
+   "ptr": [
+    "0x07B6"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0185",
+   "off": "0x25C6",
+   "ptr": [
+    "0x07C5"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「自分の気持ちをまじめに伝えられたから。それでじゅうぶんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0186",
+   "off": "0x260A",
+   "ptr": [
+    "0x07CB"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうか‥‥じゃあ俺から言うことはなにもないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0187",
+   "off": "0x2640",
+   "ptr": [
+    "0x07DA"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「それで、ちょっとお願いがあるんだけどいいかな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0188",
+   "off": "0x2676",
+   "ptr": [
+    "0x07E0"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お願い？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0189",
+   "off": "0x2688",
+   "ptr": [
+    "0x07E6"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0190",
+   "off": "0x2696",
+   "ptr": [
+    "0x07EC"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「このお守り‥‥やっぱり神社に返したいんだ。そばで見ててくれないかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0191",
+   "off": "0x26E6",
+   "ptr": [
+    "0x07F2"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0192",
+   "off": "0x26F8",
+   "ptr": [
+    "0x0801"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あっあの、もちろん先に行っててくれていいよ！　別にたいしたことじゃないし‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0193",
+   "off": "0x274E",
+   "ptr": [
+    "0x0807"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、付き合うよ。‥‥付き合わせて欲しい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0194",
+   "off": "0x2780",
+   "ptr": [
+    "0x0816"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥ありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0195",
+   "off": "0x2798",
+   "ptr": [
+    "0x081C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『で、このお守りはどうするんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0196",
+   "off": "0x27C0",
+   "ptr": [
+    "0x0822"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うん。ここから見える的に向かって投げるんだ‥‥用が済んだお守りは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0197",
+   "off": "0x280A",
+   "ptr": [
+    "0x0828"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『用が済んだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0198",
+   "off": "0x2822",
+   "ptr": [
+    "0x0834"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えいっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0199",
+   "off": "0x2834",
+   "ptr": [
+    "0x083A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0200",
+   "off": "0x2846",
+   "ptr": [
+    "0x0840"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0201",
+   "off": "0x2858",
+   "ptr": [
+    "0x0846"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ばいばい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0202",
+   "off": "0x286E",
+   "ptr": [
+    "0x084C"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ありがとう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0203",
+   "off": "0x2886",
+   "ptr": [
+    "0x0852"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0204",
+   "off": "0x2898",
+   "ptr": [
+    "0x0873"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ありがとう。おかげでスッキリした！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0205",
+   "off": "0x28C4",
+   "ptr": [
+    "0x0879"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0206",
+   "off": "0x28D6",
+   "ptr": [
+    "0x0888"
+   ],
+   "raw_len": 14,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0207",
+   "off": "0x28E5",
+   "ptr": [
+    "0x088E"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『我慢すんなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0208",
+   "off": "0x28FB",
+   "ptr": [
+    "0x0894"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「へ？　別に我慢なんて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0209",
+   "off": "0x291D",
+   "ptr": [
+    "0x089A"
+   ],
+   "raw_len": 101,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『してるだろ。神鷺は、好きな時に笑って、好きな時に泣いてたじゃん。今だけ我慢するなんてヘンだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0210",
+   "off": "0x2983",
+   "ptr": [
+    "0x08A9"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君‥‥私、私‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0211",
+   "off": "0x299E",
+   "ptr": [
+    "0x08AF"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うわーんっ！　つ、つつつつつつつ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0212",
+   "off": "0x29C6",
+   "ptr": [
+    "0x08B5"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}つらいよぉっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0213",
+   "off": "0x29DC",
+   "ptr": [
+    "0x08BB"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『うんうん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0214",
+   "off": "0x29EE",
+   "ptr": [
+    "0x08C1"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥初めて‥‥好きになった人だった‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0215",
+   "off": "0x2A20",
+   "ptr": [
+    "0x08C7"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そっか。でもな神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0216",
+   "off": "0x2A3C",
+   "ptr": [
+    "0x08CD"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥うん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0217",
+   "off": "0x2A52",
+   "ptr": [
+    "0x08D3"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺はそうやって思いっきり泣ける神鷺が好きだから。いつもの自然な神鷺が好きだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0218",
+   "off": "0x2AAA",
+   "ptr": [
+    "0x08EB"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0219",
+   "off": "0x2ABA",
+   "ptr": [
+    "0x08F1"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥ごめん。俺‥‥つい‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0220",
+   "off": "0x2ADE",
+   "ptr": [
+    "0x08F7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥ううん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0221",
+   "off": "0x2AF6",
+   "ptr": [
+    "0x08FD"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0222",
+   "off": "0x2B08",
+   "ptr": [
+    "0x0903"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0223",
+   "off": "0x2B1A",
+   "ptr": [
+    "0x0909"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥あの‥‥変なこと聞いていい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0224",
+   "off": "0x2B44",
+   "ptr": [
+    "0x090F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0225",
+   "off": "0x2B52",
+   "ptr": [
+    "0x0915"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「自分から聞くのなんてちょっと恥ずかしいんだけど‥‥いつから好きでいてくれたの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0226",
+   "off": "0x2BAA",
+   "ptr": [
+    "0x091B"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「修学旅行中？　それとも‥‥修学旅行が始まる前から？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0227",
+   "off": "0x2BE6",
+   "ptr": [
+    "0x0921"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0228",
+   "off": "0x2BF8",
+   "ptr": [
+    "0x0927"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ヘ、ヘヘへンなこと聞いてごめん！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0229",
+   "off": "0x2C20",
+   "ptr": [
+    "0x092D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}で、でも気になって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0230",
+   "off": "0x2C3E",
+   "ptr": [
+    "0x0933"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺が神鷺を気にし始めたのは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0231",
+   "off": "0x2C66",
+   "ptr": [
+    "0x0939"
+   ],
+   "raw_len": 31,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "修学旅行の前から#修学旅行中から",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0232",
+   "off": "0x2C86",
+   "ptr": [
+    "0x0949"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『修学旅行の前からだけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0233",
+   "off": "0x2CAA",
+   "ptr": [
+    "0x0961"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0234",
+   "off": "0x2CBC",
+   "ptr": [
+    "0x0967"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あれ？　俺なんか変なこと言ったか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0235",
+   "off": "0x2CE8",
+   "ptr": [
+    "0x096D"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えっ！？　あ、ううん、なんでもない。ごめんねヘンなこと聞いて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0236",
+   "off": "0x2D2E",
+   "ptr": [
+    "0x0973"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0237",
+   "off": "0x2D3C",
+   "ptr": [
+    "0x0979"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「それじゃ、今日は付き合ってくれてありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0238",
+   "off": "0x2D70",
+   "ptr": [
+    "0x097F"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ？　ああ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0239",
+   "off": "0x2D88",
+   "ptr": [
+    "0x098E"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「じゃあね。あ！　{surname}君は超いい男だって伝えておくからね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0240",
+   "off": "0x2DC7",
+   "ptr": [
+    "0x0994"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『伝える？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0241",
+   "off": "0x2DD9",
+   "ptr": [
+    "0x09A3"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「いっいやいやいやいやいやいや！！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0242",
+   "off": "0x2E01",
+   "ptr": [
+    "0x09A9"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}あのっそのっうん！　クラスのっ女子にっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0243",
+   "off": "0x2E31",
+   "ptr": [
+    "0x09AF"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『？　そりゃどうも‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0244",
+   "off": "0x2E4F",
+   "ptr": [
+    "0x09BE"
+   ],
+   "raw_len": 82,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「だから、すぐ{surname}君には彼女できるよ。それじゃ私、ちょっとひとりでまわってくる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0245",
+   "off": "0x2EA2",
+   "ptr": [
+    "0x09C4"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ？　ああ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0246",
+   "off": "0x2EBA",
+   "ptr": [
+    "0x09CA"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ありがとう。じゃ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0247",
+   "off": "0x2ED6",
+   "ptr": [
+    "0x09D6"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これってフラれたってこと‥‥だよな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0248",
+   "off": "0x2F06",
+   "ptr": [
+    "0x09DC"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（しょうがない、バスに戻るか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0249",
+   "off": "0x2F2E",
+   "ptr": [
+    "0x09FE"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『修学旅行中からだけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0250",
+   "off": "0x2F4C",
+   "ptr": [
+    "0x0A0D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「それ‥‥本当？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0251",
+   "off": "0x2F64",
+   "ptr": [
+    "0x0A13"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ。だって俺は神鷺みさとが‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0252",
+   "off": "0x2F8E",
+   "ptr": [
+    "0x0A19"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "好きだ#好きなわけじゃない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0253",
+   "off": "0x2FA8",
+   "ptr": [
+    "0x0A29"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『好きなんだ。学校にいる時はそんなに気にならなかったのに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0254",
+   "off": "0x2FEC",
+   "ptr": [
+    "0x0A2F"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『修学旅行で一緒に過ごすうちに好きになっていった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0255",
+   "off": "0x3024",
+   "ptr": [
+    "0x0A35"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『学校に戻っても‥‥一緒に過ごしたいと思ったんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0256",
+   "off": "0x305C",
+   "ptr": [
+    "0x0A4D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そう‥‥なんだ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0257",
+   "off": "0x3078",
+   "ptr": [
+    "0x0A53"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0258",
+   "off": "0x3088",
+   "ptr": [
+    "0x0A62"
+   ],
+   "raw_len": 22,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ありがとう{surname}君」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0259",
+   "off": "0x309F",
+   "ptr": [
+    "0x0A71"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「でも、その{surname}君の気持ちには応えられないの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0260",
+   "off": "0x30D4",
+   "ptr": [
+    "0x0A77"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ごめん‥‥ごめんなさい‥‥本当に‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0261",
+   "off": "0x3102",
+   "ptr": [
+    "0x0A7D"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、いや‥‥そんなに謝らなくても‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0262",
+   "off": "0x3130",
+   "ptr": [
+    "0x0A83"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ううん、本当に私が‥‥私たちが悪いから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0263",
+   "off": "0x3164",
+   "ptr": [
+    "0x0A89"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『私たち？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0264",
+   "off": "0x3176",
+   "ptr": [
+    "0x0A8F"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あ！　な、ななななんでもない‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0265",
+   "off": "0x31A2",
+   "ptr": [
+    "0x0A95"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「とにかく本当に本当にごめんなさい‥‥こんなつもりじゃなかったの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0266",
+   "off": "0x31EE",
+   "ptr": [
+    "0x0A9B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、いいよ。これからも学校でよろしくな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0267",
+   "off": "0x3220",
+   "ptr": [
+    "0x0AA1"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0268",
+   "off": "0x3232",
+   "ptr": [
+    "0x0AA7"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0269",
+   "off": "0x3242",
+   "ptr": [
+    "0x0AB6"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「う。ううん。そ、そうだね‥‥うん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0270",
+   "off": "0x3270",
+   "ptr": [
+    "0x0AC5"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥それじゃ‥‥サヨナラ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0271",
+   "off": "0x3292",
+   "ptr": [
+    "0x0AD1"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんな今生の別れみたいな言い方しなくてもいいのに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0272",
+   "off": "0x32D0",
+   "ptr": [
+    "0x0AD7"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（とりあえずバスに戻るか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0273",
+   "off": "0x32F4",
+   "ptr": [
+    "0x0AF9"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺は神鷺みさとが‥‥好きなわけじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0274",
+   "off": "0x3324",
+   "ptr": [
+    "0x0B0B"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0275",
+   "off": "0x3330",
+   "ptr": [
+    "0x0B11"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺みさとの‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0276",
+   "off": "0x334A",
+   "ptr": [
+    "0x0B17"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『双子の妹が好きなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0277",
+   "off": "0x3368",
+   "ptr": [
+    "0x0B26"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「気づいてたの‥‥！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0278",
+   "off": "0x3386",
+   "ptr": [
+    "0x0B2C"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0279",
+   "off": "0x3394",
+   "ptr": [
+    "0x0B3B"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「どうして‥‥？　親でも見間違う時があるくらいなのに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0280",
+   "off": "0x33D4",
+   "ptr": [
+    "0x0B41"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、修学旅行が始まってすぐ気付いたよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0281",
+   "off": "0x3404",
+   "ptr": [
+    "0x0B47"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「うそ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0282",
+   "off": "0x3416",
+   "ptr": [
+    "0x0B4D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『みんなが気付かないのが不思議なくらいだったけどな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0283",
+   "off": "0x3450",
+   "ptr": [
+    "0x0B53"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「どうしてわかったの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0284",
+   "off": "0x346E",
+   "ptr": [
+    "0x0B59"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『カンタンだろ。神鷺みさとと違って、お前の方は‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0285",
+   "off": "0x34A8",
+   "ptr": [
+    "0x0B5F"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "こける#おしゃぶりこんぶが好き",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0286",
+   "off": "0x34C6",
+   "ptr": [
+    "0x0B78"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『こける。しかもしょっちゅう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0287",
+   "off": "0x34EA",
+   "ptr": [
+    "0x0B7E"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺みさとはこけたことがないのが自慢って言ってたから、これはおかしいだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0288",
+   "off": "0x353C",
+   "ptr": [
+    "0x0B8D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「あ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0289",
+   "off": "0x354E",
+   "ptr": [
+    "0x0B93"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『他にも色々あるけど。全部挙げたらキリがない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0290",
+   "off": "0x3582",
+   "ptr": [
+    "0x0BA2"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「カンペキだと思ってたのに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0291",
+   "off": "0x35A8",
+   "ptr": [
+    "0x0BA8"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『とにかくお前と神鷺みさとは全然違う人間だぞ。俺が好きになったのは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0292",
+   "off": "0x35F6",
+   "ptr": [
+    "0x0BAE"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺の目の前にいる神鷺の妹だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0293",
+   "off": "0x361A",
+   "ptr": [
+    "0x0BBD"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「{surname}君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0294",
+   "off": "0x362B",
+   "ptr": [
+    "0x0BD0"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おしゃぶりこんぶを持ち歩いている』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0295",
+   "off": "0x3655",
+   "ptr": [
+    "0x0BDF"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「それ‥‥お姉ちゃんのほうだよ。私は別にそういうの、好きじゃないから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0296",
+   "off": "0x36A5",
+   "ptr": [
+    "0x0BE5"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そ、そうか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0297",
+   "off": "0x36BD",
+   "ptr": [
+    "0x0BEB"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（しまった、思い違いだったか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0298",
+   "off": "0x36E5",
+   "ptr": [
+    "0x0BFA"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0299",
+   "off": "0x36F7",
+   "ptr": [
+    "0x0C00"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「みさとお姉ちゃんじゃないって、気づいてくれて嬉しかったよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0300",
+   "off": "0x3739",
+   "ptr": [
+    "0x0C06"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0301",
+   "off": "0x374B",
+   "ptr": [
+    "0x0C0C"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「{surname}君と同じ学校だったら好きになってたかもね。残念だな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0302",
+   "off": "0x3788",
+   "ptr": [
+    "0x0C12"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0303",
+   "off": "0x379A",
+   "ptr": [
+    "0x0C18"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「みさとお姉ちゃんによろしくね。それじゃ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0304",
+   "off": "0x37CC",
+   "ptr": [
+    "0x0C24"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『やっぱダメだったか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0305",
+   "off": "0x37EC",
+   "ptr": [
+    "0x0C2A"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（もう用もないし、バスに戻るかな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0306",
+   "off": "0x3818",
+   "ptr": [
+    "0x0C36"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「あのね。私、修学旅行の前の日、道に迷っちゃったの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0307",
+   "off": "0x3852",
+   "ptr": [
+    "0x0C3C"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「知らない道だし、凄く怖かったんだけど‥‥そのとき声をかけてくれたのが草薙君だった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0308",
+   "off": "0x38AC",
+   "ptr": [
+    "0x0C42"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0309",
+   "off": "0x38BE",
+   "ptr": [
+    "0x0C48"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「たまたまだと思うんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0310",
+   "off": "0x38E4",
+   "ptr": [
+    "0x0C4E"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「その時草薙君機嫌良かったみたいで、バイクに乗せて家まで送ってくれたんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0311",
+   "off": "0x3934",
+   "ptr": [
+    "0x0C54"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「夢みたいだった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0312",
+   "off": "0x394C",
+   "ptr": [
+    "0x0C5A"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そっか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0313",
+   "off": "0x3960",
+   "ptr": [
+    "0x0C60"
+   ],
+   "raw_len": 101,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「私のこと、みさとお姉ちゃんと間違ってるみたいだったし、制服で星翔学園の生徒だってすぐわかった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0314",
+   "off": "0x39C6",
+   "ptr": [
+    "0x0C66"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「それで入れ替わりを思いついたの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0315",
+   "off": "0x39F2",
+   "ptr": [
+    "0x0C7E"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「でもダメに決まってるよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0316",
+   "off": "0x3A14",
+   "ptr": [
+    "0x0C84"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「お姉ちゃんと違って私運動神経ニブイし頭も良くないし‥‥１キロ重いし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0317",
+   "off": "0x3A60",
+   "ptr": [
+    "0x0C8A"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0318",
+   "off": "0x3A72",
+   "ptr": [
+    "0x0C90"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「夢見ちゃってバカだよね。‥‥こんな私を好きって言ってくれて‥‥私‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0319",
+   "off": "0x3AC0",
+   "ptr": [
+    "0x0C96"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あのさ、ちょっと行きたいところあるんだけど‥‥付き合ってくれるか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0320",
+   "off": "0x3B0C",
+   "ptr": [
+    "0x0C9C"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「行きたいところ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0321",
+   "off": "0x3B26",
+   "ptr": [
+    "0x0CA2"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ダメか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0322",
+   "off": "0x3B38",
+   "ptr": [
+    "0x0CA8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「ううん‥‥いいよ。付き合うよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0323",
+   "off": "0x3B5E",
+   "ptr": [
+    "0x0CAE"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『サンキュ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0324",
+   "off": "0x3B70",
+   "ptr": [
+    "0x0CDB"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「{surname}君の行きたいところって‥‥ここ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0325",
+   "off": "0x3B9B",
+   "ptr": [
+    "0x0CE1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『うん。神鷺、うらやましそうに恋人見てただろ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0326",
+   "off": "0x3BD1",
+   "ptr": [
+    "0x0CF0"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「あ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0327",
+   "off": "0x3BE1",
+   "ptr": [
+    "0x0CF6"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「{surname}君って本当に記憶力いいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0328",
+   "off": "0x3C04",
+   "ptr": [
+    "0x0CFC"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そりゃ好きな人のことくらい覚えてるだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0329",
+   "off": "0x3C34",
+   "ptr": [
+    "0x0D02"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「‥‥はわ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0330",
+   "off": "0x3C4A",
+   "ptr": [
+    "0x0D08"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あのさ。京のこと、まだ忘れられないと思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0331",
+   "off": "0x3C7C",
+   "ptr": [
+    "0x0D0E"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺は京みたいに強くないし。でも。いつか、俺のほう向いてくれるそのときは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0332",
+   "off": "0x3CD0",
+   "ptr": [
+    "0x0D14"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そのときは神鷺を抱きしめたい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0333",
+   "off": "0x3CF6",
+   "ptr": [
+    "0x0D2C"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「{surname}君‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0334",
+   "off": "0x3D07",
+   "ptr": [
+    "0x0D32"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『もちろん、すぐになんて言わない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0335",
+   "off": "0x3D2F",
+   "ptr": [
+    "0x0D38"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『でも今告白しないと、神鷺には会えなくなっちまうから、勝手だけど‥‥言いたかったんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0336",
+   "off": "0x3D8B",
+   "ptr": [
+    "0x0D3E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『友だちからでいい。修学旅行が終わっても‥‥会って欲しい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0337",
+   "off": "0x3DCB",
+   "ptr": [
+    "0x0D44"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「‥‥私‥‥私‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0338",
+   "off": "0x3DE5",
+   "ptr": [
+    "0x0D63"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「ごめん‥‥やっぱり私‥‥{surname}君の気持ちには応えられない‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0339",
+   "off": "0x3E28",
+   "ptr": [
+    "0x0D69"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0340",
+   "off": "0x3E3A",
+   "ptr": [
+    "0x0D6F"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「こんな中途半端な気持ちで、返事なんてできないよ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0341",
+   "off": "0x3E76",
+   "ptr": [
+    "0x0D75"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺はそれでも‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0342",
+   "off": "0x3E90",
+   "ptr": [
+    "0x0D7B"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「本当にごめんなさい{surname}君。次‥‥会った時は‥‥きっと、これを‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0343",
+   "off": "0x3ED7",
+   "ptr": [
+    "0x0D81"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0344",
+   "off": "0x3EE5",
+   "ptr": [
+    "0x0D87"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:2C}{c1B}「サヨナラッ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0345",
+   "off": "0x3EF9",
+   "ptr": [
+    "0x0D93"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV229/0346",
+   "off": "0x3F0B",
+   "ptr": [
+    "0x0D99"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なにかが足りなかったんだろうな‥‥もうバスへ戻るか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

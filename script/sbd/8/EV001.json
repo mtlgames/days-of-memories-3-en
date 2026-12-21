@@ -1,0 +1,456 @@
+{
+ "file": "8/snr/EV001.sbd",
+ "size": 1763,
+ "code_end": "0x01A4",
+ "pool_size": 1343,
+ "entries": [
+  {
+   "id": "8/EV001/0000",
+   "off": "0x01A4",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ガラッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0001",
+   "off": "0x01AE",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お？　ふたりとも職員室でなにしてんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0002",
+   "off": "0x01DC",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「アタシは日誌を持ってきただけッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0003",
+   "off": "0x0206",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わたしはアンディ先生の顔が見たくて‥‥。アンディ先生、どこー？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0004",
+   "off": "0x024E",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『職員室で叫ぶなよ！　迷惑なやつだぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0005",
+   "off": "0x027A",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ほんと。恥ずかしいよ、舞ちゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0006",
+   "off": "0x02A2",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「恥ずかしい愛なんてないわ！　ユリちゃんは好きな人いないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0007",
+   "off": "0x02E6",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「え、え～？　アタシは別に‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0008",
+   "off": "0x030C",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「信じられない！　ロバート先生と、いつも仲いーじゃない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0009",
+   "off": "0x034A",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ロ、ロバート先生は関係ないよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0010",
+   "off": "0x0372",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「うちのお父さんやお兄ちゃんが仲いいから、アタシも仲いいだけッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0011",
+   "off": "0x03BA",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ほんと～？　けっこうカッコイイと思ってんじゃな～い？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0012",
+   "off": "0x03F8",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「思ってないッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0013",
+   "off": "0x0412",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ねぇ{given}君、あんたどう思う？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0014",
+   "off": "0x0435",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ？　俺ぇ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0015",
+   "off": "0x044B",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "好きだと思う#どうでもいい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0016",
+   "off": "0x0465",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『けっこう好きなんじゃないか？　家族ぐるみの付き合いなんだろ。許婚とか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0017",
+   "off": "0x04B7",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なにいってんのよ、{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0018",
+   "off": "0x04D6",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ホホホ。照れない照れない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0019",
+   "off": "0x04F8",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「本当にそんなんじゃないんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0020",
+   "off": "0x0522",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうなのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0021",
+   "off": "0x0538",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 80,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あれ？　{given}君、けっこう安心してる？　ひょっとしてユリちゃんに気があった？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0022",
+   "off": "0x0589",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「舞ちゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0023",
+   "off": "0x059D",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ふふふ、ふざけんなよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0024",
+   "off": "0x05BD",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『別にどーでもいいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0025",
+   "off": "0x05D9",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ミもフタもない返答ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0026",
+   "off": "0x05F7",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なんかムカつくッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0027",
+   "off": "0x0613",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はぁ？　だって、俺に関係ねー話だろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0028",
+   "off": "0x063F",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あ、わかった。ユリちゃんより、わたしのほうが気になるってことね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0029",
+   "off": "0x0689",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『誰もそんなことは言ってねぇ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0030",
+   "off": "0x06AD",
+   "ptr": [
+    "0x0192"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「言ってないない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV001/0031",
+   "off": "0x06C5",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}『なによ、ふたりとも！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "file": "8/snr/EV118.sbd",
+ "size": 2355,
+ "code_end": "0x0225",
+ "pool_size": 1806,
+ "entries": [
+  {
+   "id": "8/EV118/0000",
+   "off": "0x0225",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『すっげー景色だな。うわー、どこまで行くんだ、これ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0001",
+   "off": "0x025F",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「興奮しすぎだよ、{given}。小学生みたい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0002",
+   "off": "0x028A",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うるせぇなぁ。俺は寺や神社より、こういうののほうが断然好きだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0003",
+   "off": "0x02D0",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「じゃあ、この先はもっと興奮するかもね。川下りだし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0004",
+   "off": "0x030A",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『川下り？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0005",
+   "off": "0x031C",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「聞いてなかったの？　このトロッコで川上に着いたら、ボートに乗って川を下るのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0006",
+   "off": "0x0372",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『すげー！　よし、競争するぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0007",
+   "off": "0x0398",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「バカね。そんなことしたら、川に落ちちゃうわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0008",
+   "off": "0x03CE",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺がそんなヘマするか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0009",
+   "off": "0x03EE",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}がそんなに競争したいなら、アタシが勝負してあげるッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0010",
+   "off": "0x042D",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ユリちゃん、そんな野蛮なことに付き合っちゃダメよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0011",
+   "off": "0x0467",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだ、舞はこわいのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0012",
+   "off": "0x0489",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そんなわけないでしょ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0013",
+   "off": "0x04A9",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「川下りは競争するような野蛮なものじゃないの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0014",
+   "off": "0x04DF",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「景色を楽しみながらゆったり流れるものなの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0015",
+   "off": "0x0513",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 23,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "それもそうだ#男は競争だ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0016",
+   "off": "0x052B",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥それもそうだな。だいたい、船頭さんが競争なんかさせてくれるわけねーよな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0017",
+   "off": "0x057F",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「当然でしょ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0018",
+   "off": "0x0595",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「うん。この３人でボートに乗るだけでも、アタシは楽しいしね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0019",
+   "off": "0x05D7",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ユリちゃんもイイこと言うじゃない。これで決まりね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0020",
+   "off": "0x0613",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「仲良く船乗りか。美しい絵じゃねぇか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0021",
+   "off": "0x063F",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0022",
+   "off": "0x064D",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「俺たちとは大違いだな、幻十郎」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0023",
+   "off": "0x0673",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「貴様は俺と仲良く舟に乗りたいのか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0024",
+   "off": "0x069D",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「へっ。たしかにそりゃ御免だな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0025",
+   "off": "0x06C3",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥あっちは男ばかりで、楽しくなさそうだな。俺、ラッキー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0026",
+   "off": "0x0707",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いーや、男は競争だぜ！　いついかなるときでも、気をゆるめちゃいけねぇんだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0027",
+   "off": "0x075B",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なにそれ、ついていけないわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0028",
+   "off": "0x077F",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「いーじゃん！　楽しそうだッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0029",
+   "off": "0x07A7",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『よーし、ユリは男前だぜ！　川下りが楽しみだな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0030",
+   "off": "0x07DF",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「もちろんッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0031",
+   "off": "0x07F7",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥乗ったか、ユリ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0032",
+   "off": "0x0815",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「大丈夫ッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0033",
+   "off": "0x082B",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『よし、俺も乗るぜ‥‥って、うおわー！　思った以上に揺れるー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0034",
+   "off": "0x0871",
+   "ptr": [
+    "0x01DA"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ズルッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0035",
+   "off": "0x087B",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「きゃー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0036",
+   "off": "0x088D",
+   "ptr": [
+    "0x01EC"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}のバカ！　なにするッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0037",
+   "off": "0x08B0",
+   "ptr": [
+    "0x01F2"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いや、わざとじゃ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0038",
+   "off": "0x08CE",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}なんか溺れちゃえーー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0039",
+   "off": "0x08EF",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドカッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0040",
+   "off": "0x08F9",
+   "ptr": [
+    "0x021C"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぐああああ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV118/0041",
+   "off": "0x090F",
+   "ptr": [
+    "0x0222"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「‥‥あんたたち、若いわねぇ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

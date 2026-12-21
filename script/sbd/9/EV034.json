@@ -1,0 +1,526 @@
+{
+ "file": "9/snr/EV034.sbd",
+ "size": 2135,
+ "code_end": "0x01C5",
+ "pool_size": 1682,
+ "entries": [
+  {
+   "id": "9/EV034/0000",
+   "off": "0x01C5",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『らんったたーん、ららら‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0001",
+   "off": "0x01E9",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥邪気を感じるわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0002",
+   "off": "0x0207",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『って、わああっ！　びっくりした！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0003",
+   "off": "0x0231",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（鼻歌聞かれた‥‥恥ずかしい！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0004",
+   "off": "0x0257",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「うねるような邪気の波動‥‥相当強力なウェンカムイのようね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0005",
+   "off": "0x0299",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　なんの話？　僕の鼻歌のこと‥‥じゃないよね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0006",
+   "off": "0x02D3",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「あら？　そこにいるのは‥‥ナコルル？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0007",
+   "off": "0x0301",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『舞さん。ナコルルと知り合いだったの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0008",
+   "off": "0x032F",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「京都でちょっとね。どうしたの？　旅行でこちらに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0009",
+   "off": "0x0369",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0010",
+   "off": "0x037B",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まあ、立ち話もなんだし‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0011",
+   "off": "0x039F",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 37,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "僕の部屋で話そう#舞さんの部屋で話そう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0012",
+   "off": "0x03C5",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕の部屋で話そうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0013",
+   "off": "0x03E1",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「あ、じゃあ私もお呼ばれされようかな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0014",
+   "off": "0x040D",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「‥‥それでね、アンディはね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0015",
+   "off": "0x0435",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0016",
+   "off": "0x0447",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『さっきから一方的な恋バナになってるぞ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0017",
+   "off": "0x0479",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「彼の横顔がステキで‥‥あ、部屋から写真持って来るね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0018",
+   "off": "0x04B7",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ご、ごめんね。最近の舞さん、恋に夢中でさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0019",
+   "off": "0x04E9",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「恋愛話は‥‥なんだかくすぐったいわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0020",
+   "off": "0x0517",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ナコルルも好きな人がいたりするの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0021",
+   "off": "0x0543",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「今はいないけど‥‥恋愛に興味がないわけじゃないわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0022",
+   "off": "0x057D",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ、僕なんかどう？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0023",
+   "off": "0x059D",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0024",
+   "off": "0x05AF",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「あなたって本当に変な人。関わらないでって言われた女の子も口説くの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0025",
+   "off": "0x05FB",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕も同じだよ。恋愛に興味があるんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0026",
+   "off": "0x0627",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「そう。心の片隅に置いておいてあげるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0027",
+   "off": "0x0655",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『舞さんの部屋で話そうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0028",
+   "off": "0x0675",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:08}{c1B}「‥‥関わらないでと言ったはずよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0029",
+   "off": "0x069D",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『人の家の前まで来ておいて、そりゃないでしょ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0030",
+   "off": "0x06D1",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「どうしたのかしら、ナコルルさん。ちょっと様子がおかしかったみたいだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0031",
+   "off": "0x0721",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『誰か探して町を歩き回ってるみたいだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0032",
+   "off": "0x074F",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ふーん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0033",
+   "off": "0x0763",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「修学旅行中に、気になる男の子でもできたのかしら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0034",
+   "off": "0x079D",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええっ、それでこっちまで？　そういうのじゃないんじゃないかな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0035",
+   "off": "0x07E7",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「わからないわよ。恋する乙女は猪突猛進なんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV034/0036",
+   "off": "0x0821",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（たしかに舞さんを見てるとそんな気がするな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

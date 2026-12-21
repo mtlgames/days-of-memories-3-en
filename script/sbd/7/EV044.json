@@ -1,0 +1,414 @@
+{
+ "file": "7/snr/EV044.sbd",
+ "size": 1687,
+ "code_end": "0x0141",
+ "pool_size": 1366,
+ "entries": [
+  {
+   "id": "7/EV044/0000",
+   "off": "0x0141",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥めずらしいヤツがいるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0001",
+   "off": "0x0165",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「はにゃ？　{given}もお勉強？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0002",
+   "off": "0x0184",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そういうわけじゃ‥‥まぁ、いいや』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0003",
+   "off": "0x01AE",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘルが持ってる本、サッカーの教本か？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0004",
+   "off": "0x01E0",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「へへへ♪　上には上がいるからにゃあ。基本を勉強しなおそうかなっと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0005",
+   "off": "0x022A",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘルでもそんな風に考えるのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0006",
+   "off": "0x0254",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「失礼だなー。こう見えてもアンヘルちゃんはマジメなんだぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0007",
+   "off": "0x0294",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「サッカーの鉄人を目指してるんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0008",
+   "off": "0x02C0",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『鉄人？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0009",
+   "off": "0x02D0",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 74,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「どんなボールが飛んできても100％キャッチする、機械みたいなキーパー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0010",
+   "off": "0x031B",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「カッチョイイでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0011",
+   "off": "0x0339",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『カッコイイかもしれないけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0012",
+   "off": "0x0361",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 19,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "無理するな#がんばれ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0013",
+   "off": "0x0375",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あまり無理するなよ。人間、限界はあるんだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0014",
+   "off": "0x03AB",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「勝手に人の限界決めんなよ！　そーゆー考えが、無限の力をおさえちゃうんだよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0015",
+   "off": "0x03FF",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、でも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0016",
+   "off": "0x0413",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃん、自分のことも、そーやってみくびってんじゃない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0017",
+   "off": "0x0454",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「いけないねぇ、人の心を動かすミュージシャンが、限界なんて言葉使っちゃぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0018",
+   "off": "0x04A4",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0019",
+   "off": "0x04B6",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「心配してくれたのはうれしいけどね。あんがと～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0020",
+   "off": "0x04EC",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（俺、自分のこともおさえこんでるのか？　ひょっとして‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0021",
+   "off": "0x052C",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まぁ、そういうならとことんがんばれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0022",
+   "off": "0x0558",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「いわれなくても、やるに決まってんじゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0023",
+   "off": "0x058A",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0024",
+   "off": "0x05A0",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃんも、世界一のバンドを目指して、がんばってるんでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0025",
+   "off": "0x05E5",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんな大層なもの、目指してない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0026",
+   "off": "0x060D",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「遠慮しすぎだにゃー。もっと貪欲になればいーのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0027",
+   "off": "0x0645",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「その方が、いろんなものが見れるよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV044/0028",
+   "off": "0x0671",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥俺、損な性格してるのか？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

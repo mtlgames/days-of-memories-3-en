@@ -1,0 +1,400 @@
+{
+ "file": "8/snr/EV015.sbd",
+ "size": 1594,
+ "code_end": "0x0180",
+ "pool_size": 1210,
+ "entries": [
+  {
+   "id": "8/EV015/0000",
+   "off": "0x0180",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「君は少し思いつめすぎだ。妄執に捕らわれず、自分を愛するべきだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0001",
+   "off": "0x01C6",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私に話しかけないでください、先生さま‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0002",
+   "off": "0x01F8",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「生徒と会話しない教師がどこにいる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0003",
+   "off": "0x0222",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「先生を傷つけたくないのです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0004",
+   "off": "0x0246",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「こんなことで、傷ついたりしない。へんな考えは捨てるんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0005",
+   "off": "0x0286",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こんなとこでなんの話だ？　アンディ先生』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0006",
+   "off": "0x02B6",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「{surname}くん、君はシャオロンくんの言うことをどう思う？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0007",
+   "off": "0x02EF",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「呪いだとか、不幸だとか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0008",
+   "off": "0x0313",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0009",
+   "off": "0x0323",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 19,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "気になる#気にしない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0010",
+   "off": "0x0337",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『たしかにみんなも言ってるし、気にならないわけじゃないけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0011",
+   "off": "0x037D",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「くだらない話だ。そんなことにとらわれて青春を過ごすなど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0012",
+   "off": "0x03C1",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「みなさん、もうわかっているのです。私が忌まわしい存在だと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0013",
+   "off": "0x0403",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「そんな証拠、どこにあるんだ！　思い込みだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0014",
+   "off": "0x0437",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私は見てきたんです。周りで倒れる人々を！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0015",
+   "off": "0x0469",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「それが全部君のせいだと？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0016",
+   "off": "0x048B",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「はい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0017",
+   "off": "0x049D",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こえーーーっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0018",
+   "off": "0x04B5",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「{surname}くんも、バカな話をうのみにするな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0019",
+   "off": "0x04E2",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺、幽霊とかＵＦＯとか信じねぇから。だから気にならないよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0020",
+   "off": "0x0524",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「そうだな。そんな非現実なこと、ありえない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0021",
+   "off": "0x0556",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『だから、こんな暗いとこにいないで、教室に戻れよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0022",
+   "off": "0x058E",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ギュッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0023",
+   "off": "0x0598",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さま‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0024",
+   "off": "0x05AB",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「さすが覇天高校の生徒だ。頼もしいぞ、{surname}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0025",
+   "off": "0x05DE",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドカ～ン☆{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0026",
+   "off": "0x05EC",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「なっ！？　なぜ上空からバケツが！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV015/0027",
+   "off": "0x0618",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「やはり、私に触れると‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "file": "7/snr/EV043.sbd",
+ "size": 1396,
+ "code_end": "0x0150",
+ "pool_size": 1060,
+ "entries": [
+  {
+   "id": "7/EV043/0000",
+   "off": "0x0150",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ビュウウ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0001",
+   "off": "0x015C",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今日は風が強いな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0002",
+   "off": "0x017A",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}バシッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0003",
+   "off": "0x0186",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いて！　なんか紙切れが飛んで来た‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0004",
+   "off": "0x01B2",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}‥‥食堂のチラシか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0005",
+   "off": "0x01CC",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これで大好きなあの人もメロメロ！　舌も心もとろかすお弁当の作り方講座‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0006",
+   "off": "0x0220",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「キャー！！！！！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0007",
+   "off": "0x023C",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ダダダダダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0008",
+   "off": "0x024C",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ああっ！　そのチラシ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0009",
+   "off": "0x026E",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これ、神鷺の？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0010",
+   "off": "0x0286",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「う、うん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0011",
+   "off": "0x029C",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 39,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "好きな人でもいるのか？#料理好きなのか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0012",
+   "off": "0x02C4",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺、好きな人でもいるのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0013",
+   "off": "0x02EA",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えっええええっ！？　そんな、そんな人いないよっ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0014",
+   "off": "0x0326",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0015",
+   "off": "0x033A",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「でも、そういうの、憧れるから‥‥イメージトレーニングのために」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0016",
+   "off": "0x0380",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『恋愛のイメトレ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0017",
+   "off": "0x039C",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はっ！？　私また変なこと言っちゃったかな！？　あわわ～‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0018",
+   "off": "0x03E0",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、イメトレは大切だと思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0019",
+   "off": "0x0406",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ホントッ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0020",
+   "off": "0x041C",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0021",
+   "off": "0x042E",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ありがとう！　私がんばって恋する乙女になる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0022",
+   "off": "0x0464",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}タタタタッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0023",
+   "off": "0x0472",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（恋する乙女って、がんばってなるものか‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0024",
+   "off": "0x04A6",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺って料理好きなのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0025",
+   "off": "0x04C8",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え！？　ううん、そういうコトじゃないけど‥‥あ、でもそういうコトにしておいて！　じゃ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0026",
+   "off": "0x0528",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}タタタタタッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV043/0027",
+   "off": "0x0538",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（そういうコトじゃなかったら、どういうコトなんだ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "file": "8/snr/EV007.sbd",
+ "size": 1912,
+ "code_end": "0x0192",
+ "pool_size": 1510,
+ "entries": [
+  {
+   "id": "8/EV007/0000",
+   "off": "0x0192",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うげ、ここは今日も戦場だな。パン残ってんのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0001",
+   "off": "0x01CA",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「こーゆーのは先手必勝よ。のろのろしてるほうが悪いの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0002",
+   "off": "0x0206",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そういう舞は買えたのかよ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0003",
+   "off": "0x022A",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ほら、メロンパンでしょ。チーズパンでしょ、ツナサンドでしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0004",
+   "off": "0x026E",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ひとりで３つも食べるのかよ！　俺にひとつぐらいわけろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0005",
+   "off": "0x02AE",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「情けないこと言わないの。男なら自分で勝ち取りなさい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0006",
+   "off": "0x02EC",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『くっそぉぉぉ。やってやんよぉ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0007",
+   "off": "0x0314",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バタバタバタッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0008",
+   "off": "0x0326",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『な、なんだ？　なんの音だ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0009",
+   "off": "0x034A",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「きゃっ！　あそこ、将棋倒しになってる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0010",
+   "off": "0x037A",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おいおい、大丈夫かよ。‥‥でも、中心に立ってるヤツって‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0011",
+   "off": "0x03BE",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「ご、ごめんなさい‥‥。私が生意気にパンなど買いに来たばかりに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0012",
+   "off": "0x0404",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ちょっと！　これ、あんたがしでかしたの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0013",
+   "off": "0x0436",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私はなにも‥‥でも、私が‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0014",
+   "off": "0x045C",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なんなのよ、はっきり言いなさいよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0015",
+   "off": "0x0488",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "やめろ#どういうことだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0016",
+   "off": "0x049E",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『やめろよ、舞。尋問してるみたいだぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0017",
+   "off": "0x04CC",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「だって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0018",
+   "off": "0x04E0",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私が人ごみの中に来たのがいけなかったのです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0019",
+   "off": "0x0514",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「みなさん、私の呪いにあたってしまって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0020",
+   "off": "0x0546",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『呪いなんてあるわけねぇだろ。押し合いになって倒れただけだって！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0021",
+   "off": "0x058E",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「‥‥そうね。いきなり怒鳴ったりして、ごめんなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0022",
+   "off": "0x05C8",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「いえ、きっと私のせいなのです。私が不幸を招いたのです‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0023",
+   "off": "0x060A",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どういうことだ、シャオロン！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0024",
+   "off": "0x0630",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「申し訳ありません！　私が悪いんです、すべて私が‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0025",
+   "off": "0x066C",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『謝ってるだけじゃわからないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0026",
+   "off": "0x0694",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥申し訳ありませんっ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0027",
+   "off": "0x06B4",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ダダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0028",
+   "off": "0x06BE",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「‥‥もう、そこまで怒鳴ることないんじゃない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0029",
+   "off": "0x06F4",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『舞だって怒ってただろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0030",
+   "off": "0x0712",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「驚いただけよ。シャオロン、なにか隠してるのかしら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV007/0031",
+   "off": "0x074E",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなの、俺がわかるわけねぇだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "file": "8/snr/EV112.sbd",
+ "size": 2039,
+ "code_end": "0x01E0",
+ "pool_size": 1559,
+ "entries": [
+  {
+   "id": "8/EV112/0000",
+   "off": "0x01E0",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ロマンチックなところ‥‥。恋人同士で歩いたら、ステキだろうな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0001",
+   "off": "0x0226",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なにが恋人同士だ。相手もいねーくせに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0002",
+   "off": "0x0254",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君はひとこと多いわね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0003",
+   "off": "0x0275",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも、恋をすることはとても素晴らしいと思います」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0004",
+   "off": "0x02AD",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「まぁ、いいこと言うじゃないシャオロン！　シャオロンにも好きな人がいるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0005",
+   "off": "0x02FF",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そんな。私が人を好きになっても、嫌がられるだけです。できません！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0006",
+   "off": "0x0349",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「恋に遠慮なんていらないのに、バカね。人を好きにならないと、女はキレイになれないのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0007",
+   "off": "0x03A5",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私がキレイになっても、誰も見てくれません‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0008",
+   "off": "0x03DB",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そんな後ろ向きな考えじゃ、不幸になるばっかりよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0009",
+   "off": "0x0413",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0010",
+   "off": "0x0425",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君だって、恋するべきだと思うでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0011",
+   "off": "0x0454",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 23,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "恋は大事！#本人の好きに",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0012",
+   "off": "0x046C",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あたりまえだろ！　シャオロンかわいいのに、つらい顔してたらもったいないぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0013",
+   "off": "0x04BE",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さま‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0014",
+   "off": "0x04D1",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうよね！　みんなで恋が成就するようにお参りに行こう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0015",
+   "off": "0x0511",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺もかよ！　俺は女子高生じゃねぇぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0016",
+   "off": "0x053D",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「神頼みでもしないと、{given}君の恋は叶わないでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0017",
+   "off": "0x0574",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「みんなでお願いするなら‥‥私もできそうです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0018",
+   "off": "0x05A8",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『別にいいんじゃねーの？　たかが色恋ごときで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0019",
+   "off": "0x05DC",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「たかが色恋！？　そんなことだから{given}君はモテないのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0020",
+   "off": "0x0617",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 99,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ひでぇな！　おまえみたいなモテモテのヤツに、俺やシャオロンの気持ちなんてわかんねーんだよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0021",
+   "off": "0x067B",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ほほほ。わたしは恋で美しくなったのよ。ほら、ふたりとも参拝に行くわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0022",
+   "off": "0x06C9",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『舞のバイタリティには負けるよ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0023",
+   "off": "0x06F3",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドシーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0024",
+   "off": "0x0701",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぎょええ！　いきなり鳥居が倒れてきたぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0025",
+   "off": "0x0733",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:10}{c1B}「‥‥すまない。人がいるのに気づかなかった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0026",
+   "off": "0x0765",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『って、鳥居を斬り倒したりしていいのかよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0027",
+   "off": "0x0797",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「変わった恋占いね。倒れた方角で恋の行方を読むのかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV112/0028",
+   "off": "0x07D5",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぜったい違うと思うぞ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "file": "8/snr/EV140.sbd",
+ "size": 1086,
+ "code_end": "0x0102",
+ "pool_size": 828,
+ "entries": [
+  {
+   "id": "8/EV140/0000",
+   "off": "0x0102",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はあ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0001",
+   "off": "0x0112",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「はああ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0002",
+   "off": "0x0124",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どうしたんだ、盛大なため息ついて』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0003",
+   "off": "0x014E",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ジャージで旅館行動って、よく考えたらヘコむっち」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0004",
+   "off": "0x0186",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうか？　楽でいいじゃねえか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0005",
+   "off": "0x01AC",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「良くないよう！　‥‥庵様もいるのにオシャレできないなんて‥‥グス」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0006",
+   "off": "0x01F6",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 43,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "庵様とお揃いじゃん#庵様はジャージ好きかもよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0007",
+   "off": "0x0222",
+   "ptr": [
+    "0x0086"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いやいや、よく考えろ。このジャージは我が覇天高校のものだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0008",
+   "off": "0x0264",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「だから？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0009",
+   "off": "0x0276",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『つまり！　八神もこれを着用している！　すなわち‥‥ペアルックなんだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0010",
+   "off": "0x02C4",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はわー！！！　ホ、ホホホホホ本当だー！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0011",
+   "off": "0x02F6",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「ど、どうしよう‥‥恥ずかしくって眠れないよ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0012",
+   "off": "0x0330",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥お前、なんか可愛いな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0013",
+   "off": "0x0356",
+   "ptr": [
+    "0x00DB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まあまあ。庵様はジャージ好きかもしれないぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0014",
+   "off": "0x038A",
+   "ptr": [
+    "0x00F3"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「アハハ！　八神君の好みがジャージ着てる女の子とか‥‥ありえないッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0015",
+   "off": "0x03D8",
+   "ptr": [
+    "0x00F9"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あんなにオシャレなのに！　アハハ！　アハハハ！！　カンラカンラ！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV140/0016",
+   "off": "0x0424",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ウケすぎだ、ユリ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

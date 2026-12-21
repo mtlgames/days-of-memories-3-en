@@ -54,33 +54,40 @@ Three copies of the text-preparation routine exist at `0x0202A63C`, `0x0202AEA0`
 
 ## ARM9 String Tables (verified by pointer-table scan)
 
-Note: ARM7 contains **0** Japanese strings. All non-`.sbd` text lives in ARM9 `.rodata` (`0x020392E4..0x02042260`).
+Note: ARM7 contains **0** Japanese strings. All non-`.sbd` text lives in ARM9 `.rodata` (plus the 6 default protagonist names at `0x020392B4..0x02039B24`). Verified by `tests/test_extract.py` (full ARM9 pointer sweep + unmasked `.rodata` kana-run scan + byte-exact `tbl.py` roundtrip on all 600 extracted entries, 0 `[XX]` escapes).
 
 | Address Range | Count / Size | Contents | Notes |
 |---|---|---|---|
-| `0x020392E4` / `0x020392E8` | 2 strings | Default player name: `葵` (given) / `仙道` (surname) | RAM buffers `0x02246398` (surname) and `0x022463A0` (given) are **8 bytes apart**! Evaluate widening in Phase 5. |
+| `0x020392E4` / `0x020392E8` | 2 strings | Game 7 default protagonist name: `葵` (given) / `仙道` (surname) | RAM buffers `0x02246398` (surname) and `0x022463A0` (given) are **8 bytes apart**! Evaluate widening in Phase 5. Literal refs in `protagonists.json`. |
+| `0x020392B4` / `0x020392BC` | 2 strings | Game 8 default protagonist name: `順平` (given) / `周防` (surname) | Discovered via literal pool `0x020268AC`/`0x020268BC` in Phase 4. |
+| `0x02039B18` / `0x02039B20` | 2 strings | Game 9 default protagonist name: `篤志` (given) / `香坂` (surname) | Discovered via literal pool `0x020268A4`/`0x020268B4` in Phase 4. |
 | `0x0203BB08..0x0203BB5C` | 4 strings | Complete / Special Scenario unlock message (`コンプリート`, `おめでとうございます！`, `「スペシャルシナリオ」`, `が追加されました！`) | |
 | `0x0203BC58..0x0203BC68` | 4 ptrs -> `0x0203BC68..0x0203BD80` | Save/backup errors & init prompts | Corrupt, initializing, read error, write error |
 | `0x0203BD90` | 1 string | `初期化` (Initialize button label) | Drawn on `7/sys/subbg_03` confirm dialog |
-| `0x0203CEA4..0x0203D008` | 89 ptrs -> `0x0203CB64..0x0203CEA4` | Game 7 speaker names | Index 0=`名字`, 1=`名前`, 2=`アテナ`, ... |
-| `0x0203D1FC..0x0203D2D8` | 55 ptrs -> `0x0203D00C..0x0203D1FC` | Game 8 speaker names | Index 0=`名字`, 1=`名前`, ... |
-| `0x0204113C..0x02041274` | 78 ptrs -> `0x02040E70..0x0204113C` | Game 9 speaker names | Index 0=`名字`, 1=`名前`, ... |
-| `0x0203D5A8..0x0203D62C` | 33 ptrs -> `0x0203D378..0x0203D5A8` | Game 7 heroine profiles + ending titles + sound track titles | Same combined pointer table |
-| `0x0203D8D0..0x0203D954` | 33 ptrs -> `0x0203D690..0x0203D8D0` | Game 8 heroine profiles + ending titles + sound track titles | |
-| `0x020408A8..0x0204093C` | 37 ptrs -> `0x02040608..0x020408A8` | Game 9 heroine profiles + ending titles + sound track titles | |
+| `0x0203CEA4..0x0203D008` | 89 ptrs -> `0x0203CB64..0x0203CEA4` | Game 7 speaker names | Index 0=`名字`, 1=`名前`, 2=`アテナ`, ..., 88=`""` (NULL at `0x0203D008`) |
+| `0x0203D1FC..0x0203D2D8` | 55 ptrs -> `0x0203D00C..0x0203D1FC` | Game 8 speaker names | Index 0=`名字`, 1=`名前`, ..., 54=`""` |
+| `0x0204113C..0x02041274` | 78 ptrs -> `0x02040E70..0x0204113C` | Game 9 speaker names | Index 0=`名字`, 1=`名前`, ..., 77=`""` |
+| `0x0203D5A8..0x0203D5C8` | 8 ptrs (6 non-empty + 2 `""`) | Game 7 heroine profiles | Separate table from titles (ref `0x0201BDB0`) |
+| `0x0203D5C8..0x0203D62C` | 25 ptrs | Game 7 ending + sound track titles | Ref `0x0201BE7C`; NULL at `0x0203D62C` |
+| `0x0203D8D0..0x0203D8F0` | 8 ptrs (7 non-empty + 1 `""`) | Game 8 heroine profiles | Ref `0x0201BF20` |
+| `0x0203D8F0..0x0203D954` | 25 ptrs | Game 8 ending + sound track titles | Ref `0x0201BFB0`; NULL at `0x0203D954` |
+| `0x020408A8..0x020408D0` | 10 ptrs (9 non-empty + 1 `""`) | Game 9 heroine profiles | Ref `0x0202C680` |
+| `0x020408D0..0x0204093C` | 27 ptrs | Game 9 ending + sound track titles | Ref `0x0202C71C`; NULL at `0x0204093C` |
 | `0x0203DA5C..0x0203DAD0` | 4 strings | `？？？？？？？？` (×2), ending prompt (`見たいエンディングを選んでください。`), sound prompt (`聴きたいサウンドを選んでください。`) | |
-| `0x0203DE10..0x0203DE98` | 26 ptrs | Name-entry kana/kanji picker tables (`あいうえお...`, `ＡＢＣＤＥ...`, kanji rows) | Keep Japanese picker or adapt English-first keyboard in Phase 5/6 |
-| `0x0203DEA0..0x0203DF04` | 25 ptrs | **NDS Staff Credits** (`$c\x0e` / `$c\x0f` color codes) | Translate per D3 |
-| `0x0203FE10..0x0203FE34` | 9 ptrs | **Game 7 Original Staff Credits** | Translate per D3 |
-| `0x0204010C..0x02040130` | 9 ptrs | **Game 8 Original Staff Credits** | Translate per D3 |
-| `0x02040348..0x0204036C` | 9 ptrs | **Game 9 Original Staff Credits** | Translate per D3 |
+| `0x0203DDD8..0x0203DE98` | 48 ptrs | Name-entry kana/kanji picker tables (`あいうえお...`, `ＡＢＣＤＥ...`, kanji rows) | Marked `data` in `data_tables.json`; ref `0x02038518` |
+| `0x0203DEA0..0x0203DEBC` | 7 ptrs | **NDS Staff Credits** (`$c\x0e` / `$c\x0f` color codes) | Translate per D3; ref `0x02029F3C` |
+| `0x0203DEBC..0x0203DF04` | 18 ptrs | Kinsoku (line-break prohibited) characters | Marked `data` in `data_tables.json`; ref `0x0202A488` |
+| `0x0203FE10..0x0203FE34` | 9 ptrs | **Game 7 Original Staff Credits** | Translate per D3; ref `0x0202ADA4` |
+| `0x0204010C..0x02040130` | 9 ptrs | **Game 8 Original Staff Credits** | Translate per D3; ref `0x0202B5FC` |
+| `0x02040348..0x0204036C` | 9 ptrs | **Game 9 Original Staff Credits** | Translate per D3; ref `0x0202BE00` |
 | `0x0203FBD8` | 1 string | `移動先を選んでください。` (map move prompt) | |
 | `0x0203FC2C..0x0203FC64` | 2 strings | `メニューからエキストラが` / `選択できるようになりました。` (Extra unlocked) | |
-| `0x0203FC68..0x0203FD2B` | 6 strings | Name-entry prompts (`名字`, `名前`, `を入力してください。`, `最大３文字です。`, `最初からはじめる#%d月%d日からはじめる`) | Update max-char text if widened in Phase 5 |
+| `0x0203FC68..0x0203FD2B` | 7 strings | Name-entry prompts (`名字`, `名前`, `名字`×2 at `0x0203FCC8`/`0x0203FCD0`, `を入力してください。`, `最大３文字です。`, `最初からはじめる#%d月%d日からはじめる`) | Update max-char text if widened in Phase 5 |
 | `0x0203FDAC..0x0203FDD0` | 2 strings | `& Thanks for` / `      playing you!` (already English; note typo `playing you!`) | |
 | `0x020400AC..0x020400F0` | 5 strings | Nickname suffixes (`シャオロンくん`, `神鷺くん`, `真鏡名くん`, `サカザキくん`, `不知火くん`) | Used by `0x11` control code |
-| `0x02040310..0x02040348` | 6 strings | Extra speaker/protagonist labels (`麻宮アテナ`, `クーラ`, `レオナ`, `神鷺みさと`, `アンヘル`, `私`) | Verify caller in Phase 4 |
-| `0x0204198C..0x02041A1E` | 6 strings | Save/load prompts (`ロード`, `※データが破損しています`, `／`, `それから`, `ロード`/`セーブ`, `するファイルを選んでください。`) | |
-| `0x02041D0C..0x02041EBC` | 108 ptrs | **Built-in Debug Menu** strings (`システム`, `フラグ`, `変数`, `好感度`, `A : 決定`, `SELECT : 終了`, etc.) | See `docs/re/debug.md` (leave JP; dev tool) |
+| `0x02040310..0x02040348` | 6 strings | Game 8 extra speaker/protagonist labels (`麻宮アテナ`, `クーラ`, `レオナ`, `神鷺みさと`, `アンヘル`, `私`) | Literal pool `0x0202B3A8..0x0202B3BC` |
+| `0x02041964..0x0204198C` | 10 ptrs | Fullwidth digits `０`..`９` | Ref `0x0202E8E4` |
+| `0x0204198C..0x02041A1E` | 9 strings | Save/load prompts (`ロード`, `※データが破損しています`, `／`, `それから`, `地獄門`, `篇`, `ロード`/`セーブ`, `するファイルを選んでください。`) | |
+| `0x02041D0C..0x02041EBC` + `0x02042160..0x0204225B` | 6+101 ptrs + 7 strings | **Built-in Debug Menu** strings (`システム`, `フラグ`, `変数`, `好感度`, `A : 決定`, `SELECT : 終了`, etc.) | Marked `data` in `data_tables.json`; see `docs/re/debug.md` |
 
 - **Relocation space:** 9.12 MiB of `0xFF` padding at end of ROM, or expand ARM9 / place relocated strings in a resident autoload block at `0x02251020` (raising `arenaLo`).

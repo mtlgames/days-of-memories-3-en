@@ -1,0 +1,260 @@
+{
+ "file": "8/snr/EV148.sbd",
+ "size": 1089,
+ "code_end": "0x011A",
+ "pool_size": 807,
+ "entries": [
+  {
+   "id": "8/EV148/0000",
+   "off": "0x011A",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あら、重そうな荷物を持って。お姉さんが手伝ってあげようか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0001",
+   "off": "0x015E",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「いいですよ！　これがわたしの仕事ですから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0002",
+   "off": "0x0190",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「えらいのねぇ。がんばり屋さんな小学生ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0003",
+   "off": "0x01C0",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「リムルルは小学生じゃないよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0004",
+   "off": "0x01E6",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あら、そうなの？　ひょっとして幼稚園？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0005",
+   "off": "0x0216",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「ちょっとお客さんっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0006",
+   "off": "0x0234",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "かわいそうだ#そのとおりだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0007",
+   "off": "0x024E",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おい、それは言いすぎだろ。かわいそうに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0008",
+   "off": "0x027E",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「ううっ、お兄さん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0009",
+   "off": "0x029C",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わたし、なにかひどいこと言った？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0010",
+   "off": "0x02C6",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『コンプレックスのない女は、悪気なく他人を傷つけるから最悪だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0011",
+   "off": "0x030C",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「どういうことよ、それー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0012",
+   "off": "0x032E",
+   "ptr": [
+    "0x00DE"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まぁ、リムルルは幼稚園児と間違えられてもしかたないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0013",
+   "off": "0x036C",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうでしょ？　とっても、かわいらしいもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0014",
+   "off": "0x039E",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「お兄さんまで、ひどい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0015",
+   "off": "0x03BE",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『舞は年齢のわりに、オバさんに見えるしな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0016",
+   "off": "0x03EE",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君‥‥言っていいことと、悪いことがあるでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV148/0017",
+   "off": "0x0427",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『冗談だよ、冗談！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

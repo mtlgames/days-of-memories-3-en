@@ -1,0 +1,344 @@
+{
+ "file": "8/snr/EV028.sbd",
+ "size": 1230,
+ "code_end": "0x0120",
+ "pool_size": 942,
+ "entries": [
+  {
+   "id": "8/EV028/0000",
+   "off": "0x0120",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぐぅ‥‥弁当も金もねぇ‥‥。寝るしかねぇな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0001",
+   "off": "0x0158",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ここならひとりで寝れるだろ‥‥ん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0002",
+   "off": "0x0184",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥スー‥‥スー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0003",
+   "off": "0x019E",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『先客が‥‥って、シャオロン！？　なんでこんなとこで寝てんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0004",
+   "off": "0x01E4",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "起こす#起こさない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0005",
+   "off": "0x01F6",
+   "ptr": [
+    "0x006E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おい、シャオロン。おい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0006",
+   "off": "0x0216",
+   "ptr": [
+    "0x007D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなかっこで寝たら、風邪ひくぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0007",
+   "off": "0x0240",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「すみません。気持ちのよい空を見ていたら、つい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0008",
+   "off": "0x027A",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いや、別に謝ることじゃないけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0009",
+   "off": "0x02A2",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さまは、どうしてここへ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0010",
+   "off": "0x02C7",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まぁ、そんな俺も寝にきたわけだったりして』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0011",
+   "off": "0x02F9",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「ふふ。屋上は気持ち良いですものね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0012",
+   "off": "0x0323",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥へぇ。シャオロンも笑ったりするんじゃねぇか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0013",
+   "off": "0x035B",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「はっ！　私ったら、{given}さまの迷惑も考えず‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0014",
+   "off": "0x038E",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「すみません、すぐ去りますから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0015",
+   "off": "0x03B6",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ダダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0016",
+   "off": "0x03C0",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おい！　‥‥ちょ、なにも逃げなくていいだろ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0017",
+   "off": "0x03F6",
+   "ptr": [
+    "0x00F9"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥起こすのもかわいそうか。そっとしといてやろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0018",
+   "off": "0x0430",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥スー‥‥スー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0019",
+   "off": "0x044A",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥イタズラしちゃおうかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0020",
+   "off": "0x046E",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥ス」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0021",
+   "off": "0x047E",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥冗談、冗談』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0022",
+   "off": "0x0496",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥スー‥‥スー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV028/0023",
+   "off": "0x04B0",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（カンのいい奴だな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

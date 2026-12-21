@@ -1,0 +1,498 @@
+{
+ "file": "9/snr/EV018.sbd",
+ "size": 2257,
+ "code_end": "0x019E",
+ "pool_size": 1843,
+ "entries": [
+  {
+   "id": "9/EV018/0000",
+   "off": "0x019E",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「おばさま、イチゴのショートもうひと皿～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0001",
+   "off": "0x01CE",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥うわ、なんだ？　このお皿の数』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0002",
+   "off": "0x01F8",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「{given}くん！　キミも食べる？　本日のスペシャルデザート」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0003",
+   "off": "0x0233",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『食堂のデザートで大食いしてる女の子なんて、はじめて見たよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0004",
+   "off": "0x0275",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『回転ずしじゃないんだから、そんなにケーキ皿を重ねなくても』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0005",
+   "off": "0x02B7",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「食堂のデザートだからって、バカにできないんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0006",
+   "off": "0x02F3",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「このクリームとスポンジのコントラスト、最高～～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0007",
+   "off": "0x032D",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はぁ‥‥女子がスイーツに賭ける情熱って、尋常じゃないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0008",
+   "off": "0x036D",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「いつまで食っている‥‥次の授業に遅れるつもりか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0009",
+   "off": "0x03A5",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、牙刀先生』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0010",
+   "off": "0x03BB",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「でも先生、今厨房にあるデザートは、今日中に食べないと捨てられちゃうんですよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0011",
+   "off": "0x040F",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「だったら、全部たいらげてあげるのがマナーだと思いませんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0012",
+   "off": "0x0453",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「‥‥なんだと？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0013",
+   "off": "0x046B",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「誰の舌に触れることなく、消えてしまうデザートたち‥‥かわいそう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0014",
+   "off": "0x04B3",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「牙刀先生には、デザートたちの気持ちなんてわからないと思いますけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0015",
+   "off": "0x0501",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「クッ‥‥俺も食べればいいのだろう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0016",
+   "off": "0x052D",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「まぁ！　教師の鑑ですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0017",
+   "off": "0x054F",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おいおい、牙刀先生まで巻き込んじゃったぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0018",
+   "off": "0x0581",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "牙刀を止める#２人を応援する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0019",
+   "off": "0x059D",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『牙刀先生が、こんな甘いものを何皿も食べれるんですか？　やめた方がいいですよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0020",
+   "off": "0x05F1",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「かまわん！　あるだけすべて持ってこい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0021",
+   "off": "0x0621",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ガツガツガツッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0022",
+   "off": "0x0633",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アテナちゃんと牙刀先生のスイーツ大食い‥‥なんだ、このシュールな絵は』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0023",
+   "off": "0x0681",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「先生、額に脂汗が浮かんでますよ。ムリはされない方がいいんじゃないですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0024",
+   "off": "0x06D3",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「ゲホッ、ゲホッ‥‥黙れ！　この程度で俺が屈するか‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0025",
+   "off": "0x0713",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そういえば、牙刀先生は辛いものが好きで、甘いものは苦手だったような‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0026",
+   "off": "0x0763",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『よ、よし、アテナちゃんも牙刀先生もガンバレー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0027",
+   "off": "0x079B",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「なにを応援してるの。{given}くんも食べるんでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0028",
+   "off": "0x07D2",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え、僕はもう昼メシをたらふく‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0029",
+   "off": "0x07FC",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「はい、これ{given}くんの分ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0030",
+   "off": "0x081B",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ズラーッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0031",
+   "off": "0x0827",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え‥‥こんなに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0032",
+   "off": "0x0843",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「う、うぐ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0033",
+   "off": "0x0859",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「みんな偉いわ。食べ物を大事にして‥‥天上の神様も喜ぶでしょうね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV018/0034",
+   "off": "0x08A3",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『スイーツって、ある意味で暴力だな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

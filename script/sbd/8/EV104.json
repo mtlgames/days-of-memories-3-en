@@ -1,0 +1,582 @@
+{
+ "file": "8/snr/EV104.sbd",
+ "size": 2322,
+ "code_end": "0x01F8",
+ "pool_size": 1818,
+ "entries": [
+  {
+   "id": "8/EV104/0000",
+   "off": "0x01F8",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『オトナになったら、ここで酒を飲んだりできるのかね。えらくなりたいもんだな～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0001",
+   "off": "0x024C",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「やらしいこと言っちゃって。{given}君はろくな大人にならないわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0002",
+   "off": "0x028D",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだとーーー！　俺は将来、国を動かす男になる予定だぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0003",
+   "off": "0x02CF",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「はいはい、バカはほっといて、さっさと店に入りましょう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0004",
+   "off": "0x030D",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『てめぇ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0005",
+   "off": "0x0321",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ん？　どうしたの、真鏡名さん。誰かいたの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0006",
+   "off": "0x0355",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「あの男‥‥禍々しい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0007",
+   "off": "0x0371",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ？　あの男って‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0008",
+   "off": "0x038F",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（ぎょ！　撮影中の俳優じゃねぇか！　しかも一番こわそうな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0009",
+   "off": "0x03D3",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 23,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "さっさと去る#ミナと話す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0010",
+   "off": "0x03EB",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ここでも撮影してるのかな。ジャマにならねぇように、早く店に入ろうぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0011",
+   "off": "0x0437",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうね。舞妓体験もできるみたいだし。真鏡名さん、着る？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0012",
+   "off": "0x0477",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「わたしは、興味ない‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0013",
+   "off": "0x0497",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そう言うと思った！　なら、わたしが着るしかないわね。ほほほほほ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0014",
+   "off": "0x04DF",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『やる気マンマンだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0015",
+   "off": "0x04FB",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 88,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「当然よ！　こんな機会、めったにないんだから。{given}君はわたしの舞妓姿、見たくないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0016",
+   "off": "0x0554",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そういうわけじゃないけどよ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0017",
+   "off": "0x057C",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なら、着替えを待ってなさい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0018",
+   "off": "0x05A2",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥ゴクッ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0019",
+   "off": "0x05B6",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「どうしたの、黙ったままで。サマになってる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0020",
+   "off": "0x05EA",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、おう‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0021",
+   "off": "0x0600",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「真鏡名さんも着ればよかったのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0022",
+   "off": "0x0628",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥わたしには無理だわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0023",
+   "off": "0x0648",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「舞妓姿の似合う美人は限られちゃうものね。わたしに遠慮する気持ちもわかるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0024",
+   "off": "0x069A",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0025",
+   "off": "0x06AC",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『黙ってれば、イイ女なのにな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0026",
+   "off": "0x06D4",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『禍々しいって、どういう意味だ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0027",
+   "off": "0x06FC",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「邪悪なオーラを感じる‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0028",
+   "off": "0x071E",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いやいや、こわそうなだけで、悪い人じゃないって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0029",
+   "off": "0x0756",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「そこの女‥‥俺の相手をしろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0030",
+   "off": "0x077A",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:22}{c1B}「いやですわ。昨夜も朝までお盛んでしたのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0031",
+   "off": "0x07AC",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、お盛ん‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0032",
+   "off": "0x07C6",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「やっぱり‥‥禍々しい男」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0033",
+   "off": "0x07E6",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ビュッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0034",
+   "off": "0x07F2",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「ム‥‥なんだ、小娘」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0035",
+   "off": "0x080E",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どわーー！　どこから弓矢なんて出してきたんだよ、ミナ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0036",
+   "off": "0x084E",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「人に放っちゃダメじゃない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0037",
+   "off": "0x0872",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥あやかしよ。破魔の弓にて幽世に帰せ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0038",
+   "off": "0x08A2",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あやかしじゃないよ、ミナさ～ん！　人間、人間！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0039",
+   "off": "0x08DA",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「‥‥殺ス」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV104/0040",
+   "off": "0x08EC",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ひええええ！　逃げろおおお！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

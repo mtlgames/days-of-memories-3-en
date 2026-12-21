@@ -1,0 +1,512 @@
+{
+ "file": "7/snr/EV153.sbd",
+ "size": 1956,
+ "code_end": "0x0246",
+ "pool_size": 1374,
+ "entries": [
+  {
+   "id": "7/EV153/0000",
+   "off": "0x0246",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「この車両、窓から顔出せるよ！　スッゴーイ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0001",
+   "off": "0x027A",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あんまりに外に顔出したら危ないぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0002",
+   "off": "0x02A4",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわ～はわ～素敵‥‥！　風がそよそよ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0003",
+   "off": "0x02D8",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「はははっ！　たまにはこういう移動も悪くないな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0004",
+   "off": "0x0310",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「‥‥ハン」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0005",
+   "off": "0x0322",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「みっ見た見た！？　覇王丸さんたちも乗ってたよ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0006",
+   "off": "0x035C",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『次の撮影現場に向かってるのかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0007",
+   "off": "0x0384",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほへ～。絵になるな～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0008",
+   "off": "0x03A4",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ぱらぱらぱら‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0009",
+   "off": "0x03B8",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あれっ？　雨が降って来た！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0010",
+   "off": "0x03DC",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ひゃ～！　冷たい～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0011",
+   "off": "0x03FA",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "窓のある車両に入る#雨を楽しむ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0012",
+   "off": "0x0418",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いったん窓のある車両に移るか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0013",
+   "off": "0x043E",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほへ？　でもすぐ止むと思うよ？　天気予報は晴れだったし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0014",
+   "off": "0x047E",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それもそうだけど、旅行中に風邪ひいたら大変だろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0015",
+   "off": "0x04B6",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「{surname}君って、案外優しいね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0016",
+   "off": "0x04D9",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『案外は余計だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0017",
+   "off": "0x04EF",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「雨‥‥キャンディ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0018",
+   "off": "0x050B",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それは飴』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0019",
+   "off": "0x051D",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「天気予報では晴れだったのにね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0020",
+   "off": "0x0543",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『でも、こういう場所で降る雨なら、そんなに悪くないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0021",
+   "off": "0x0581",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「兄ちゃん、いいこと言うな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0022",
+   "off": "0x05A5",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？　覇王丸‥‥さん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0023",
+   "off": "0x05C5",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「な！　この景色と雨を楽しめるなんて、兄ちゃんやるじゃねえか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0024",
+   "off": "0x0609",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、はい‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0025",
+   "off": "0x061F",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「フウリュウフウリュウ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0026",
+   "off": "0x063F",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥クーラ、意味わかってないだろ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0027",
+   "off": "0x066D",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「じゃ、修学旅行、楽しんでいけよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0028",
+   "off": "0x0695",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はいっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0029",
+   "off": "0x06A7",
+   "ptr": [
+    "0x020D"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわ～覇王丸さんとお話しちゃった～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0030",
+   "off": "0x06D5",
+   "ptr": [
+    "0x0213"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あれ？　雨がやんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0031",
+   "off": "0x06F3",
+   "ptr": [
+    "0x0219"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『本当だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0032",
+   "off": "0x0703",
+   "ptr": [
+    "0x021F"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あっ！　見て見て{given}！　虹！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0033",
+   "off": "0x0728",
+   "ptr": [
+    "0x0225"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おお‥‥キレイだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0034",
+   "off": "0x0744",
+   "ptr": [
+    "0x023D"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ペロペロキャンディみたいな色してるから、きっとおいしいね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV153/0035",
+   "off": "0x0788",
+   "ptr": [
+    "0x0243"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そうかもな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

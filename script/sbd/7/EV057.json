@@ -1,0 +1,120 @@
+{
+ "file": "7/snr/EV057.sbd",
+ "size": 593,
+ "code_end": "0x00B5",
+ "pool_size": 412,
+ "entries": [
+  {
+   "id": "7/EV057/0000",
+   "off": "0x00B5",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「おまえ様たちっ！　今日は壬無月映画村へ行くんですって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV057/0001",
+   "off": "0x00F5",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}『あ、はい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV057/0002",
+   "off": "0x0107",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「映画‥‥女優‥‥主演‥‥お嬢さんがたの憧れですわねっ！　せいぜい楽しむがいいですわっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV057/0003",
+   "off": "0x0167",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんか違う気がするけど‥‥そう言えば麻宮、映画とかは興味ないのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV057/0004",
+   "off": "0x01B3",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「オファーは来てるんだけど、なかなかスケジュールが厳しくて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV057/0005",
+   "off": "0x01F5",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『来てるのか。凄いな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV057/0006",
+   "off": "0x0211",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「運がいいだけだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV057/0007",
+   "off": "0x022B",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それだけじゃないと思うけどな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

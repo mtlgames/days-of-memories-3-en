@@ -1,0 +1,358 @@
+{
+ "file": "7/snr/EV006.sbd",
+ "size": 1445,
+ "code_end": "0x01AA",
+ "pool_size": 1019,
+ "entries": [
+  {
+   "id": "7/EV006/0000",
+   "off": "0x01AA",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「よう{given}。実行委員の仕事は進んでるか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0001",
+   "off": "0x01D7",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ぼちぼちかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0002",
+   "off": "0x01ED",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「ぼちぼちってどれくらいだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0003",
+   "off": "0x0211",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥気にするほど遅れちゃいない、てことだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0004",
+   "off": "0x0243",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あいかわらず冷めてんなあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0005",
+   "off": "0x0265",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「そう言えば、修学旅行の７日目は、どこに行くか知ってるか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0006",
+   "off": "0x02A7",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（７日目はたしか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0007",
+   "off": "0x02C3",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "知らない#決まってない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0008",
+   "off": "0x02D9",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『知らないな。そう言う京は知ってるのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0009",
+   "off": "0x0309",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「あ、おい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0010",
+   "off": "0x031F",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「７日目は自由行動です！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0011",
+   "off": "0x033F",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「麻宮‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0012",
+   "off": "0x0351",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 96,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「もう、ふたりとも。そんなことも知らないの？　特に{given}くん！　そんなんじゃ困るよ、委員として」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0013",
+   "off": "0x03B2",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 92,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「俺は知ってたぜ？　だから{given}に狙ってる子がいるなら自由行動誘えよって言おうとしてたんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0014",
+   "off": "0x040F",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ホントかなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0015",
+   "off": "0x0425",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（十中八九、ホントじゃないだろう）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0016",
+   "off": "0x044D",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『７日目は自由行動だから、どこ行くかなんて聞かれてもなぁ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0017",
+   "off": "0x0491",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「さっすが！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0018",
+   "off": "0x04A5",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『麻宮』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0019",
+   "off": "0x04B3",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「よく覚えてたね。修学旅行委員はダテじゃない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0020",
+   "off": "0x04E9",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥それくらいは覚えてる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0021",
+   "off": "0x050B",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「それでもうれしいよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0022",
+   "off": "0x0527",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「資料作り手伝ってくれたら、もっとうれしいけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0023",
+   "off": "0x055D",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「‥‥。悪い、京。俺、委員の仕事してくる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV006/0024",
+   "off": "0x058D",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「おう。頑張れよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

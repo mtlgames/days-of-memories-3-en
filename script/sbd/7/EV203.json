@@ -1,0 +1,274 @@
+{
+ "file": "7/snr/EV203.sbd",
+ "size": 1041,
+ "code_end": "0x00F9",
+ "pool_size": 792,
+ "entries": [
+  {
+   "id": "7/EV203/0000",
+   "off": "0x00F9",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あ、{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0001",
+   "off": "0x010A",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0002",
+   "off": "0x011A",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「おみやげ買って！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0003",
+   "off": "0x0134",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥どうして俺が？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0004",
+   "off": "0x0150",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、そもそもクーラはおみやげをあげる側で、もらう側じゃないだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0005",
+   "off": "0x019C",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「えー。そんな細かいこと気にしちゃダメだよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0006",
+   "off": "0x01D0",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 19,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "気にする#気にしない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0007",
+   "off": "0x01E4",
+   "ptr": [
+    "0x0074"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、そこは気にしよう。欲しいものは自分で買ってくれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0008",
+   "off": "0x0222",
+   "ptr": [
+    "0x0083"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「‥‥フーン。意外にケチンボだね、{given}は」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0009",
+   "off": "0x024F",
+   "ptr": [
+    "0x0089"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ケチじゃない。正しいことを言っているだけだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0010",
+   "off": "0x0283",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「愛情より理屈を取るわけだね‥‥もういいもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0011",
+   "off": "0x02B7",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥愛情を試されていたのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0012",
+   "off": "0x02DD",
+   "ptr": [
+    "0x00B7"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はぁ‥‥まあいいか、買ってやるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0013",
+   "off": "0x0307",
+   "ptr": [
+    "0x00C6"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「わーい！　ありがとう、{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0014",
+   "off": "0x032A",
+   "ptr": [
+    "0x00CC"
+   ],
+   "raw_len": 20,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『300円までな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0015",
+   "off": "0x033F",
+   "ptr": [
+    "0x00DB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「えー！　それじゃぜんぜん買えないじゃない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0016",
+   "off": "0x0373",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥なにを買わせようとしていたんだ、いち高校生に』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0017",
+   "off": "0x03AD",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「じゃあ、あのおっきなペロペロキャンディーがいいな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV203/0018",
+   "off": "0x03E9",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『とりあえず買わせるわけだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "file": "8/snr/EV199.sbd",
+ "size": 2137,
+ "code_end": "0x0188",
+ "pool_size": 1745,
+ "entries": [
+  {
+   "id": "8/EV199/0000",
+   "off": "0x0188",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『これで京都ともおさらばか‥‥。忘れられない場所になっちまったな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0001",
+   "off": "0x01D0",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}コンコン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0002",
+   "off": "0x01DC",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『もう集合時間か？　はーいよっと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0003",
+   "off": "0x0204",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥{given}さん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0004",
+   "off": "0x0217",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ナ、ナコルル‥‥！　ひょっとして、さっきの返事を聞かせてくれるのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0005",
+   "off": "0x0265",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥{given}さん、私には京都で果たすべき使命があります」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0006",
+   "off": "0x029E",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥あ、ああ。わかってる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0007",
+   "off": "0x02C0",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 94,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「私はそれをまっとうするために生きています。‥‥{given}さんと、同じものを見ることはできません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0008",
+   "off": "0x031F",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『でも、俺はナコルルの役に立ちたいと思ってるし、ナコルルのそばにいたい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0009",
+   "off": "0x036F",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥お会いできる日を待っていますね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0010",
+   "off": "0x039B",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え、それって‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0011",
+   "off": "0x03B5",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「私も、{given}さんとまた会いたいと思っています‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0012",
+   "off": "0x03EA",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、おう！　また、すぐに会いに来ても、何度来てもいいんだな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0013",
+   "off": "0x0430",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥待っています」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0014",
+   "off": "0x044A",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そ、その言葉だけで十分だぜ、俺は！！　やったー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0015",
+   "off": "0x0484",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「ふふ、喜びすぎですよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0016",
+   "off": "0x04A2",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『当然だろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0017",
+   "off": "0x04B6",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 103,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『今はまだムリでも、卒業したら京都に引越して‥‥俺はなんだってやってやるからな！　覚悟しとけよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0018",
+   "off": "0x051E",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥はい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0019",
+   "off": "0x0530",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺が来たら、ナコルルの仕事を全部片付けてやる。そしたら、いっしょに遊ぼうぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0020",
+   "off": "0x0586",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥はい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0021",
+   "off": "0x059A",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ううう、燃えてきたー！　ナコルルには大変な仕事がたくさんあるだろうけど、頑張れよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0022",
+   "off": "0x05F6",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『今の俺には応援しかできないけどな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0023",
+   "off": "0x0622",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}なでなで{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0024",
+   "off": "0x062E",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥{given}さん！　恥ずかしいです！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0025",
+   "off": "0x0655",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どうして？　ナコルルは誰よりも働いてるんだ。いたわるぐらい、してもいいだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0026",
+   "off": "0x06A9",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「でも‥‥これは、なんだか違います！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0027",
+   "off": "0x06D5",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうか？　俺はやってて楽しいんだけどなぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0028",
+   "off": "0x0707",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 16,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「{given}さん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0029",
+   "off": "0x0718",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥これで、ナコルルに会えない日をなんとかガマンできそうだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0030",
+   "off": "0x075C",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ナコルルの恥ずかしがる顔も見れたしな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0031",
+   "off": "0x078C",
+   "ptr": [
+    "0x011B"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥あんまりからかうと、おしおきしちゃいますよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0032",
+   "off": "0x07C6",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ふーん。どんなことしてくれるの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0033",
+   "off": "0x07F0",
+   "ptr": [
+    "0x0127"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「えっ‥‥。も、もう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0034",
+   "off": "0x080E",
+   "ptr": [
+    "0x0176"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「全部のエンディングを見てくれたんだね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV199/0035",
+   "off": "0x083E",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「Congratulations！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

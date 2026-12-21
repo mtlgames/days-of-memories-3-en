@@ -1,0 +1,498 @@
+{
+ "file": "9/snr/EV157.sbd",
+ "size": 2201,
+ "code_end": "0x0192",
+ "pool_size": 1799,
+ "entries": [
+  {
+   "id": "9/EV157/0000",
+   "off": "0x0192",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『たーだいまっと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0001",
+   "off": "0x01AE",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「おかえり、ア・ナ・タ。ごはんにする？　それとも、お風呂にする？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0002",
+   "off": "0x01F6",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0003",
+   "off": "0x0204",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「おかえりなさいだコラー！　ッシャー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0004",
+   "off": "0x0232",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「フロからメシか？　メシからフロか？　それともメシフロフロメシフロフロときてアッパー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0005",
+   "off": "0x0290",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ちょっと待って？　落ち着こう、うん、落ち着こう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0006",
+   "off": "0x02CC",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アタシたちは落ち着いてるよ。むしろキョドってるのは{given}でしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0007",
+   "off": "0x030F",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アンタの名前が書かれたカギを拾ったから届けに来てあげたんだよっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0008",
+   "off": "0x0359",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、この前なくしたカギだ‥‥サンキュ。で、ジョーは？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0009",
+   "off": "0x0397",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「そこの道端で滝田に会ったからついて来ただけだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0010",
+   "off": "0x03CF",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、そう‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0011",
+   "off": "0x03E5",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "３人で遊ぶ#２人を追い出す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0012",
+   "off": "0x03FF",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『せっかく来たんだから上がっていきなよ。ゲームでもして遊ぼう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0013",
+   "off": "0x0443",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「えー。このメンツで楽しめるゲームなんてあるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0014",
+   "off": "0x047B",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（たしかに趣味も性格もバラバラだ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0015",
+   "off": "0x04A7",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（玲奈と２人なら、野球拳でもお医者さんごっこでも楽しめるんだけどなぁ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0016",
+   "off": "0x04F3",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「‥‥その顔は、やらしい妄想をしたときの顔だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0017",
+   "off": "0x0527",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　そんなことないよ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0018",
+   "off": "0x0549",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「隠すな隠すな！　このヘタレスケベが！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0019",
+   "off": "0x0577",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「そうだそうだ、ぜーんぶ口に出してみな、ヘタレスケベ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0020",
+   "off": "0x05B5",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『た、他校にまでそのあだ名を広めないでー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0021",
+   "off": "0x05E7",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕のサンクチュアリを勝手に荒らさないでくれ。さあ、帰った帰った』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0022",
+   "off": "0x062F",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「えー。新妻ごっこは気に入らなかった？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0023",
+   "off": "0x065D",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、むしろ理想的な展開だったけどね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0024",
+   "off": "0x068B",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「そう言ってもらえるとうれしいぜ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0025",
+   "off": "0x06B5",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 101,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、それは玲奈のことであってジョーのことではないから。というか、これ誉められてうれしいか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0026",
+   "off": "0x071B",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「そっかー‥‥荒らしちゃダメかー‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0027",
+   "off": "0x0747",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「じゃあ帰るね。一応風呂は本当に沸かしておいてあげてるから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0028",
+   "off": "0x0789",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0029",
+   "off": "0x0799",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:10}{c1B}「本当は今からメシを作ろうって話してたんだけどなあ！　まあいいか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0030",
+   "off": "0x07E3",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「じゃーねー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0031",
+   "off": "0x07F7",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}バタン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0032",
+   "off": "0x0801",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あいつら、そこまで‥‥悪いことしたかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0033",
+   "off": "0x0831",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥いや、待てよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV157/0034",
+   "off": "0x084B",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あいつら、フロとメシを自分たちが使ってくつろぐつもりだったんだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

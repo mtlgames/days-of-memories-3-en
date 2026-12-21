@@ -1,0 +1,512 @@
+{
+ "file": "8/snr/EV082.sbd",
+ "size": 2065,
+ "code_end": "0x01D7",
+ "pool_size": 1594,
+ "entries": [
+  {
+   "id": "8/EV082/0000",
+   "off": "0x01D7",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ステキねー。厳かな雰囲気がわたしにピッタリだわ、このお寺」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0001",
+   "off": "0x0219",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『自分でいうな、自分で！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0002",
+   "off": "0x0239",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「いえ‥‥本当にお似合いです。不知火さんと、この神閣寺」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0003",
+   "off": "0x0277",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ほほほ！　あまり話したことなかったけど、いいこと言うじゃない、シャオロン！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0004",
+   "off": "0x02CB",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あなた、不幸を呼ぶとかみんなに言われてるけど、あれはデマなんでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0005",
+   "off": "0x031B",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「いえ、私は呪われた存在‥‥みなさんに迷惑ばかりかけて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0006",
+   "off": "0x035D",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「引っ込み思案はよくないわ！　さっさと行くわよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0007",
+   "off": "0x0395",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ポンッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0008",
+   "off": "0x039F",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「あ、あの‥‥私には触れないほうが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0009",
+   "off": "0x03CD",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 78,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「同じ班なのに、よそよそしいわよ！　{given}君、彼女をちゃんとエスコートして！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0010",
+   "off": "0x041C",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺がかよ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0011",
+   "off": "0x0432",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 21,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "話しかける#背中を押す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0012",
+   "off": "0x0448",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『舞は強引だからな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0013",
+   "off": "0x0466",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『シャオロン、ゆっくりがいいならそう言えよ。寺の中で急ぐこともねーからな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0014",
+   "off": "0x04B6",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「は、はい‥‥！　もったいないお言葉です！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0015",
+   "off": "0x04E8",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 74,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あら。{given}君も少しはエスコートをわかってるみたいじゃない。見直したわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0016",
+   "off": "0x0533",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うるせー。おまえにえらそうに言われる筋合いねーぞ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0017",
+   "off": "0x056F",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「静かにしろ‥‥撮影の邪魔だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0018",
+   "off": "0x0593",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0019",
+   "off": "0x05A1",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:11}{c1B}「修学旅行か‥‥面倒な時期だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0020",
+   "off": "0x05C5",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0021",
+   "off": "0x05CD",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『な、なんだ？　今のヤツ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0022",
+   "off": "0x05ED",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『よし、行くぞーーー、シャオロン！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0023",
+   "off": "0x0619",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「な、なにごとですか、{given}さま！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0024",
+   "off": "0x0640",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『さっさと寺見学をすませるんだよ。こんなとこに長居は無用だからな！　どりゃっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0025",
+   "off": "0x0696",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドーーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0026",
+   "off": "0x06A2",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「きゃああああ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0027",
+   "off": "0x06BA",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君！　押しすぎっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0028",
+   "off": "0x06D7",
+   "ptr": [
+    "0x0192"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0029",
+   "off": "0x06E7",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}バッシャーン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0030",
+   "off": "0x06F7",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥ケホッ、ケホケホッ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0031",
+   "off": "0x0717",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ごめん、シャオロン！　池に落とすつもりじゃ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0032",
+   "off": "0x074F",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥いえ、大丈夫です。それより{given}さま‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0033",
+   "off": "0x0780",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『は、はい？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0034",
+   "off": "0x0794",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さまにおケガはありませんか‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV082/0035",
+   "off": "0x07BF",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥こ、こんなになっても俺の心配をするなんて、シャオロンのバカやろーー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

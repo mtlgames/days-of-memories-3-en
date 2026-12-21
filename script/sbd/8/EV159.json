@@ -1,0 +1,288 @@
+{
+ "file": "8/snr/EV159.sbd",
+ "size": 1366,
+ "code_end": "0x010B",
+ "pool_size": 1099,
+ "entries": [
+  {
+   "id": "8/EV159/0000",
+   "off": "0x010B",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「‥‥本当？　ちゃんと門下生も来てる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0001",
+   "off": "0x0139",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ん？　誰かが電話で話してるぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0002",
+   "off": "0x015F",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ちゃんと、お母さんの言うこと聞かないとダメだからね？　あと、稽古も厳しすぎたらダメだよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0003",
+   "off": "0x01C1",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ユリ？　誰に電話してるんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0004",
+   "off": "0x01E7",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}？　家にかけてただけだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0005",
+   "off": "0x020A",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『わざわざ京都の報告か？　小学生の修学旅行じゃないんだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0006",
+   "off": "0x024C",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「心配なのは、お父さんとお兄ちゃんのほうだよ。アタシがいないと、すぐ無茶なことするんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0007",
+   "off": "0x02AE",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ふーん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0008",
+   "off": "0x02C0",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "家族思いだな#ホームシックか",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0009",
+   "off": "0x02DC",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ずいぶん家族思いだな。知らなかったぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0010",
+   "off": "0x030A",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「今さらだなぁ。昔からアタシは日本一の家族思いだよ？　世話のやける男家族がいるからね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0011",
+   "off": "0x0366",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『だからって、旅行中ぐらい忘れてもいーだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0012",
+   "off": "0x0398",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なんだか、京都でひとりだけ豪華な宿に泊まってると、申し訳なくて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0013",
+   "off": "0x03E4",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『家族思いというより、貧乏性だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0014",
+   "off": "0x040C",
+   "ptr": [
+    "0x00D8"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ホームシックかよ。ちょっと離れただけで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0015",
+   "off": "0x043C",
+   "ptr": [
+    "0x00E7"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「違ーう！　こっちから電話しないと、お父さんが旅館に電話しかねないんだもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0016",
+   "off": "0x048E",
+   "ptr": [
+    "0x00ED"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなに心配症なオヤジなのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0017",
+   "off": "0x04B4",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そういうわけでもないけど‥‥変な人なの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0018",
+   "off": "0x04E4",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんな変な家族のこと、今のあいだくらい忘れとけよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV159/0019",
+   "off": "0x051E",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「‥‥忘れられるほど印象の薄い人たちじゃないッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

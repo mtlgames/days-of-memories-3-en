@@ -1,0 +1,498 @@
+{
+ "file": "8/snr/EV040.sbd",
+ "size": 1914,
+ "code_end": "0x017D",
+ "pool_size": 1533,
+ "entries": [
+  {
+   "id": "8/EV040/0000",
+   "off": "0x017D",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ざわざわ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0001",
+   "off": "0x0189",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだ？　人だかりができてるぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0002",
+   "off": "0x01B1",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:20}{c1B}「オレと付き合ってくれ！　このとおりだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0003",
+   "off": "0x01E1",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:21}{c1B}「いや、オレとだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0004",
+   "off": "0x01FB",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「しつこいわねぇ。私は誰とも付き合わないって言ってるでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0005",
+   "off": "0x023F",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『野郎どもの中心にいるのは舞かよ。すげぇモテモテだな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0006",
+   "off": "0x027D",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:20}{c1B}「よく見ろ！　先公より、オレのほうがイイ男だぞ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0007",
+   "off": "0x02B5",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:21}{c1B}「そうだ。あんな優しいだけの男はやめて、オレでも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0008",
+   "off": "0x02F1",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「アンディ先生の悪口を言ったわね！？　許さない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0009",
+   "off": "0x0329",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0010",
+   "off": "0x0339",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「くらいなさい、とぉぉぉぉーー！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0011",
+   "off": "0x0363",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドカドカバキーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0012",
+   "off": "0x0379",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:20}{c1B}「ぐえええええ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0013",
+   "off": "0x038F",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:21}{c1B}「ぎゃああああ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0014",
+   "off": "0x03A5",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥やっちまったな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0015",
+   "off": "0x03C1",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あんたらにアンディ先生のなにがわかるのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0016",
+   "off": "0x03F5",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:20}{c1B}「‥‥くそ、逃げろぉ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0017",
+   "off": "0x0413",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドドドド‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0018",
+   "off": "0x0423",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おい、大丈夫かよ、舞』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0019",
+   "off": "0x0441",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あんなの、束になってかかってきても平気よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0020",
+   "off": "0x0473",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥そんなに好きなのか、アンディ先生のこと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0021",
+   "off": "0x04A7",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「当然。あんなバカと違って、大人だし優しいし。比べ物にならないわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0022",
+   "off": "0x04EF",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 15,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "すごいな#本当か",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0023",
+   "off": "0x04FF",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へー、すげぇな。俺にはわからねぇぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0024",
+   "off": "0x052B",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君は人を愛したことがないのね。かわいそうに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0025",
+   "off": "0x0560",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『舞だって、両思いなわけじゃないじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0026",
+   "off": "0x0592",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わ、悪かったわね！　いつか、両思いになるわよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0027",
+   "off": "0x05CA",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へー。せいぜいがんばれよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0028",
+   "off": "0x05EC",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ムカつくわね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0029",
+   "off": "0x0604",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『本当か？　アンディ先生より魅力的な男があらわれたら、どうするんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0030",
+   "off": "0x0650",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「アンディ先生より？　‥‥考えにくいけど、そのときはその人に惚れるかもね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0031",
+   "off": "0x06A0",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『じゃ、他の男を好きになる可能性もあるんだな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0032",
+   "off": "0x06D6",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「先のことはわからないわ。わたしは、自分の情熱に素直に生きてるの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0033",
+   "off": "0x071E",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なら、俺も自分の情熱に素直に生きるぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV040/0034",
+   "off": "0x074E",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わけわかんないけど、好きにしたら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

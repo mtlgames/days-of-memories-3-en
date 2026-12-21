@@ -1,0 +1,414 @@
+{
+ "file": "8/snr/EV010.sbd",
+ "size": 1745,
+ "code_end": "0x018C",
+ "pool_size": 1349,
+ "entries": [
+  {
+   "id": "8/EV010/0000",
+   "off": "0x018C",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥んぁ？　床にはいつくばってなにしてんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0001",
+   "off": "0x01C2",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「バカ！　声出したらバレるでしょ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0002",
+   "off": "0x01EC",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なにがバレたらマズイんだ。テストの答案でも盗むのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0003",
+   "off": "0x022A",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「違うわよ。ちょっと‥‥文でも置いておこうかなと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0004",
+   "off": "0x0268",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ふみ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0005",
+   "off": "0x0278",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ラブレターよ。それぐらいわかるでしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0006",
+   "off": "0x02A6",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『アンディ先生にか。さんざん好きって言っといて、なにが今さらラブレターだよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0007",
+   "off": "0x02FA",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「たまには乙女らしいアタックも必要でしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0008",
+   "off": "0x032C",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『えげつないバイタリティだな‥‥。もっと他にすることねぇのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0009",
+   "off": "0x0370",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なんですって？　{given}君はラブレターも書いたことないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0010",
+   "off": "0x03AD",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そっ、そんなもん‥‥ねぇよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0011",
+   "off": "0x03D1",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「情けないわねぇ。日本男児なら、それぐらいしなさいよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0012",
+   "off": "0x040D",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなたしなみ、はじめて聞いたわ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0013",
+   "off": "0x0439",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 33,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "手紙なんて意味ない#俺も書いてみる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0014",
+   "off": "0x045B",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『手紙なんて面倒なこと、ご免だぜ。好きなら面と向かって告白するのみだろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0015",
+   "off": "0x04AB",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「じゃあ、告白はしたことあるんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0016",
+   "off": "0x04D3",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え‥‥いや‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0017",
+   "off": "0x04EB",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ホホホ。{given}君はただのお子様ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0018",
+   "off": "0x0510",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うるせぇ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0019",
+   "off": "0x0524",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「こら、職員室では静かに！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0020",
+   "off": "0x0546",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『げっ‥‥すいません』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0021",
+   "off": "0x0562",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「‥‥もう！　あんたのせいで怒られたじゃない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0022",
+   "off": "0x0598",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ふーん、じゃあ俺も書いてみようかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0023",
+   "off": "0x05C4",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「へぇ？　好きな人、いるんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0024",
+   "off": "0x05E8",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『舞に書いたら、ちゃんと返事くれるんだろ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0025",
+   "off": "0x061A",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わ、わたしぃ！？　なにいってんのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0026",
+   "off": "0x0648",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「仲がいいのは結構だが、職員室では静かにしてくれないか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0027",
+   "off": "0x0686",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「アンディ先生！　ううっ‥‥{given}君のバカ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV010/0028",
+   "off": "0x06B5",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんで俺のせい‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

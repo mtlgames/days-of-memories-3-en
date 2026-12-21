@@ -1,0 +1,526 @@
+{
+ "file": "9/snr/EV128.sbd",
+ "size": 1937,
+ "code_end": "0x01A7",
+ "pool_size": 1514,
+ "entries": [
+  {
+   "id": "9/EV128/0000",
+   "off": "0x01A7",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ねえ、アテナは覇天高校の男の子で気になる子とかいるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0001",
+   "off": "0x01E7",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なに聞いてるんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0002",
+   "off": "0x0203",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ええ～、女の子の興味はいつも恋のことじゃない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0003",
+   "off": "0x0239",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ねえねえ、アテナだって心ひかれる人がいるんでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0004",
+   "off": "0x0275",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「いきなりそんなこと言われても‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0005",
+   "off": "0x029F",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほら見ろ。迷惑してるだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0006",
+   "off": "0x02C1",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『女の子が誰でも玲奈みたいにエロばっかりじゃないって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0007",
+   "off": "0x02FD",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「エロ言うな！　ヘタレスケベのくせに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0008",
+   "off": "0x0329",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ぐっ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0009",
+   "off": "0x0337",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「さ、女の子同士の話。ねえ、八神とかは？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0010",
+   "off": "0x0367",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「うーん‥‥なにも人の言うことを聞いてくれなさそう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0011",
+   "off": "0x03A1",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まあ、たしかに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0012",
+   "off": "0x03BD",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「正統派で美少年のロック君とか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0013",
+   "off": "0x03E5",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そうだね。夢中になると、限界まで飛ばしちゃいそう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0014",
+   "off": "0x041F",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええ！？　ロックがいいのかよ。やっぱ女は顔なのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0015",
+   "off": "0x045B",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「違うわよ。たとえ話でしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0016",
+   "off": "0x047F",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「そうそう。じゃあ、ギース校長なんかはどう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0017",
+   "off": "0x04B3",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『オヤジじゃんか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0018",
+   "off": "0x04CD",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「う～ん。歌よりも暴力って人はちょっと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0019",
+   "off": "0x04FF",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「じゃあさあ、うちの高校では誰がいいの？　京？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0020",
+   "off": "0x0535",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「なれあいしすぎて一緒に留年しそうかも」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0021",
+   "off": "0x0563",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アーデルハイドはローズがいるから論外ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0022",
+   "off": "0x0593",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ブラコンだからね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0023",
+   "off": "0x05AD",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『盛りあがってるな。女子ふたり』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0024",
+   "off": "0x05D3",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「あ、いじけちゃった？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0025",
+   "off": "0x05F1",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「わかったわよ。聞いてあげるから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0026",
+   "off": "0x0619",
+   "ptr": [
+    "0x011B"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アタシとアテナ、どっちが好み？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0027",
+   "off": "0x0641",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 11,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "アテナ#玲奈",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0028",
+   "off": "0x064D",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さんに決まってるだろ。みんなのアイドルだぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0029",
+   "off": "0x0685",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「なんだ、ミーハーだなあ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0030",
+   "off": "0x06A5",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「応援、ありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0031",
+   "off": "0x06BF",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あー、応援になるんだ。これ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0032",
+   "off": "0x06E3",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「だって、そうでしょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0033",
+   "off": "0x06FF",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ま、いっか。まだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0034",
+   "off": "0x071D",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『玲奈にしといてやるよ。ほかにいなさそうだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0035",
+   "off": "0x0753",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ど～ゆ～意味よ！　素直じゃない！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV128/0036",
+   "off": "0x077F",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『へ～へ～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

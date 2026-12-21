@@ -1,0 +1,512 @@
+{
+ "file": "7/snr/EV008.sbd",
+ "size": 1864,
+ "code_end": "0x020A",
+ "pool_size": 1342,
+ "entries": [
+  {
+   "id": "7/EV008/0000",
+   "off": "0x020A",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「クーラちゃんて牛乳好き？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0001",
+   "off": "0x022C",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「う～ん。キライじゃないけど、{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0002",
+   "off": "0x0250",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}ペロペロキャンディーのほうがスキ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0003",
+   "off": "0x027A",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ペ、ペロペロキャンディー‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0004",
+   "off": "0x029E",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}それなのに、その体型‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0005",
+   "off": "0x02BE",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「どうしたの、みさと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0006",
+   "off": "0x02DA",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「私もクーラちゃんみたいなモデル体型になりたいよおおっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0007",
+   "off": "0x031A",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0008",
+   "off": "0x0328",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「男の人も、クーラちゃんみたいな人が好きなんだろうなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0009",
+   "off": "0x0366",
+   "ptr": [
+    "0x00D9"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「そんなことないって！　それにみさとは、お姫様だっことかしてもらいやすいよ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0010",
+   "off": "0x03BC",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「おおおおおおおお姫様だっこ‥‥！？{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0011",
+   "off": "0x03E6",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}わわわわっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0012",
+   "off": "0x03FA",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あっ{given}！　ちょっとみさとをお姫様だっこしてみてよ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0013",
+   "off": "0x0437",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（サラリと凄いこと言うな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0014",
+   "off": "0x045B",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "別にいいけど#Ｋ´に頼めば？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0015",
+   "off": "0x0477",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別にいいけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0016",
+   "off": "0x048D",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ええええええええええええええ！！！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0017",
+   "off": "0x04B7",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}そそそっそそそんなハレンチなコト！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0018",
+   "off": "0x04DF",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}けけけけけけけけ結婚前にしちゃ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0019",
+   "off": "0x0509",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「だ、だめだよおおっ！！！！！！！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0020",
+   "off": "0x0535",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥冗談だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0021",
+   "off": "0x054D",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あ、ああわわわ‥‥そ、そうかそうだよね。恥ずかしい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0022",
+   "off": "0x058D",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 20,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ねえねえ{given}ー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0023",
+   "off": "0x05A2",
+   "ptr": [
+    "0x016D"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0024",
+   "off": "0x05B0",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「はれんちってなに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0025",
+   "off": "0x05CC",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥Ｋ´に教えてもらえ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0026",
+   "off": "0x05EC",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『Ｋ´に頼めばいいんじゃないか？{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0027",
+   "off": "0x0612",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}あいつのほうが力ありそうだし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0028",
+   "off": "0x0636",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0029",
+   "off": "0x0644",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「クーラちゃん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0030",
+   "off": "0x065C",
+   "ptr": [
+    "0x01DA"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「クーラ‥‥Ｋ´にお姫様だっこしてもらいたい‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0031",
+   "off": "0x0696",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ごめんみさと！　ちょっとＫ´のところ行ってくる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0032",
+   "off": "0x06D0",
+   "ptr": [
+    "0x01EC"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0033",
+   "off": "0x06D8",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え、クーラちゃ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0034",
+   "off": "0x06F2",
+   "ptr": [
+    "0x0201"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}あわわ～行っちゃった～‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV008/0035",
+   "off": "0x0714",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（Ｋ´は‥‥お姫様だっこ、しないだろうな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

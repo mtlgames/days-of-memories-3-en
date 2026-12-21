@@ -1,0 +1,386 @@
+{
+ "file": "7/snr/EV179.sbd",
+ "size": 1698,
+ "code_end": "0x01CE",
+ "pool_size": 1236,
+ "entries": [
+  {
+   "id": "7/EV179/0000",
+   "off": "0x01CE",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「旅館に泊まるのって、なんか楽しいよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0001",
+   "off": "0x01FC",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0002",
+   "off": "0x020E",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「アテナちゃーん！　お風呂行こう、お風呂！　替えのパンツ用意したよー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0003",
+   "off": "0x025C",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「みさと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0004",
+   "off": "0x0270",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はっ！　あ～わわわわわわわ‥‥！{cr}{surname}君いつからそこに！？　いっ今の聞いた！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0005",
+   "off": "0x02C4",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『えーと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0006",
+   "off": "0x02D8",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "聞いた#聞いてない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0007",
+   "off": "0x02EA",
+   "ptr": [
+    "0x00B0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『聞くつもりはなかったけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0008",
+   "off": "0x0310",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あああああああああ！　そうだよね{nl}聞こえちゃったよね恥ずかしい‥‥っ！」{nl}{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0009",
+   "off": "0x0360",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 82,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「{given}くん、こういうときは聞こえないふりとかしたほうがいいんじゃないかなあ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0010",
+   "off": "0x03B3",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そうだよな。悪い』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0011",
+   "off": "0x03D1",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え？　いいよいいよ。こういう時はズバーっと言ってくれたほうがスッキリするもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0012",
+   "off": "0x0427",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ならいいんだけど‥‥私だったら恥ずかしいなと思って。余計なことだったね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0013",
+   "off": "0x0477",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あははっ！　なんでアテナちゃんが謝るの～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0014",
+   "off": "0x04AB",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（女子にも色んなタイプがいるんだな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0015",
+   "off": "0x04D9",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや聞こえなかったけど。なんか言ったか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0016",
+   "off": "0x050B",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ききききききききき聞こえてない？　ならいいんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0017",
+   "off": "0x054B",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「そうだ。せっかくだし、みんなでトランプでもしない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0018",
+   "off": "0x0587",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「わーいトランプ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0019",
+   "off": "0x05A1",
+   "ptr": [
+    "0x0180"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そうだ！　草薙君も誘いたい！　ちょっと誘いに行ってくるね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0020",
+   "off": "0x05E5",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ピュー{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0021",
+   "off": "0x05EF",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ふふ。{given}くんって優しいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0022",
+   "off": "0x0610",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんで？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0023",
+   "off": "0x0622",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「聞こえないフリしたでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0024",
+   "off": "0x0646",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0025",
+   "off": "0x0658",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「女の子にモテるのもなんかわかるなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV179/0026",
+   "off": "0x0684",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥そういうもんか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

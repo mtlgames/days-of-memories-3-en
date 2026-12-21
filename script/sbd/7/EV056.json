@@ -1,0 +1,204 @@
+{
+ "file": "7/snr/EV056.sbd",
+ "size": 803,
+ "code_end": "0x00FA",
+ "pool_size": 553,
+ "entries": [
+  {
+   "id": "7/EV056/0000",
+   "off": "0x00FA",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「こら！　バスガイドさんが、話してるでしょ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0001",
+   "off": "0x012E",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「静かにしなさい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0002",
+   "off": "0x0148",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ビシ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0003",
+   "off": "0x0152",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「先生様！　ステキなムチですわっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0004",
+   "off": "0x017C",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「ちょうどマイクが壊れておりますので、ムチで一曲いかが？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0005",
+   "off": "0x01BC",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「‥‥う、歌ですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0006",
+   "off": "0x01D8",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そういえば、聞いたことないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0007",
+   "off": "0x01FE",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「でも軍歌くらいしか歌えないんだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0008",
+   "off": "0x022A",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥修学旅行向きじゃないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0009",
+   "off": "0x024E",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そ、そうよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0010",
+   "off": "0x0264",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「いいえ。旅行は戦いですわよっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0011",
+   "off": "0x028C",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そういう考え方も、あるか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0012",
+   "off": "0x02B2",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「わかったわ。私、歌います！　さあ、{surname}君も一緒に！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV056/0013",
+   "off": "0x02EB",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『一緒にったって、軍歌なんて知らないんだけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

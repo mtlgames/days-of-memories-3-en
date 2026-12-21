@@ -1,0 +1,582 @@
+{
+ "file": "8/snr/EV084.sbd",
+ "size": 2348,
+ "code_end": "0x0219",
+ "pool_size": 1811,
+ "entries": [
+  {
+   "id": "8/EV084/0000",
+   "off": "0x0219",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「日本に生まれてよかったわ‥‥。こんな素晴らしい景色と毎日出会えるんですもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0001",
+   "off": "0x026D",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『珍しく、しおらしいこと言ってるなぁ、舞』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0002",
+   "off": "0x029D",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あら、わたしはいつでもしおらしいでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0003",
+   "off": "0x02CF",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『誰がだよ！　なぁ、ミナ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0004",
+   "off": "0x02EF",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥知らない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0005",
+   "off": "0x0305",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ほ、ほほ‥‥。真鏡名さんはわたしの美しさに嫉妬してるのかしら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0006",
+   "off": "0x034D",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0007",
+   "off": "0x035F",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『自分で言ってむなしくないか、舞』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0008",
+   "off": "0x0387",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君はだまってて！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0009",
+   "off": "0x03A2",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ちょっと真鏡名さん、班行動なんだから、少しは協調性を持ったらどうなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0010",
+   "off": "0x03F2",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥ふたりの邪魔はしないわ。だから、わたしには関わらないで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0011",
+   "off": "0x0436",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そんな態度取られちゃ、旅行気分も台無しよ！　あなただって楽しくないでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0012",
+   "off": "0x048A",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「どこに行っても、楽しいことなんてない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0013",
+   "off": "0x04B8",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 74,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あーもー！　どうしてそうネガティブなの！　{given}君、どうにかしなさい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0014",
+   "off": "0x0503",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんで俺に怒るんだよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0015",
+   "off": "0x0523",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "見学を続ける#ミナを笑わせる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0016",
+   "off": "0x053F",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『言い争うより、さっさと寺まわりを終わらせようぜ。ここでもめてもしょうがねぇだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0017",
+   "off": "0x0597",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「う‥‥まぁ、それもそうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0018",
+   "off": "0x05B9",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ほら、ミナも行こうぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0019",
+   "off": "0x05D7",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥わかったわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0020",
+   "off": "0x05EF",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ん‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0021",
+   "off": "0x0601",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「グビッ。‥‥なんでぇ、ただの水かよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0022",
+   "off": "0x062D",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:10}{c1B}「撮影で本物の酒を使うわけないだろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0023",
+   "off": "0x0659",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『時代劇の俳優か、今の！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0024",
+   "off": "0x067B",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ほんと！　カッコイイわね～。アンディ先生には負けるけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0025",
+   "off": "0x06BB",
+   "ptr": [
+    "0x0155"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥興味ないわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0026",
+   "off": "0x06D3",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『仕方ねぇ‥‥ミナ、覚悟しろよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0027",
+   "off": "0x06F9",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「なによ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0028",
+   "off": "0x0709",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『く、くらええええ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0029",
+   "off": "0x0725",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ガバッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0030",
+   "off": "0x072F",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「きゃあっ！　なにを‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0031",
+   "off": "0x074F",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「あははっ！　やめて！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0032",
+   "off": "0x076D",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『やった！　笑ったぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0033",
+   "off": "0x078B",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あんたねぇ‥‥脇をくすぐって、どうするの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0034",
+   "off": "0x07BD",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『それでも笑ったぞ！　ミナでも笑うことあるんじゃねーか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0035",
+   "off": "0x07FD",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥ダイキライ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0036",
+   "off": "0x0815",
+   "ptr": [
+    "0x01EC"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え？　そ、そんな。俺はみんなで楽しく見学したいと思ってぇ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0037",
+   "off": "0x0859",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「まぁ、{given}君の努力は認めるわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0038",
+   "off": "0x087E",
+   "ptr": [
+    "0x0201"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いつまでも上からの物言いだな、舞。‥‥でもサンキュ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0039",
+   "off": "0x08BA",
+   "ptr": [
+    "0x0210"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:16}{c1B}「‥‥わかったわ。おとなしく見学するから、もうこんなことしないで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV084/0040",
+   "off": "0x0902",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、おう！　わかってくれたかぁ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

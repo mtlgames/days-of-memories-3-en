@@ -1,0 +1,36 @@
+{
+ "file": "7/snr/EV048.sbd",
+ "size": 134,
+ "code_end": "0x002E",
+ "pool_size": 88,
+ "entries": [
+  {
+   "id": "7/EV048/0000",
+   "off": "0x002E",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『知ってる奴がいないと、ガランとするな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV048/0001",
+   "off": "0x0060",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『みんなはどこに行ったんだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

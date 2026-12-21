@@ -1,0 +1,428 @@
+{
+ "file": "9/snr/EV129.sbd",
+ "size": 1767,
+ "code_end": "0x01A1",
+ "pool_size": 1350,
+ "entries": [
+  {
+   "id": "9/EV129/0000",
+   "off": "0x01A1",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「おふたりとも、いつも徒歩で移動されてるの？　下々の者は大変ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0001",
+   "off": "0x01E7",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それを言うためにわざわざ降りてきたの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0002",
+   "off": "0x0217",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『暇なんだね‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0003",
+   "off": "0x022F",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「違います！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0004",
+   "off": "0x0243",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「スカイノアに新しいピアノを運び入れたから、聞かせてあげてもよくてよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0005",
+   "off": "0x028F",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ローズさんのピアノは本当に上手だもんね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0006",
+   "off": "0x02BF",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「{surname}くん、聞いてあげたら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0007",
+   "off": "0x02E0",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　麻宮さんは？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0008",
+   "off": "0x02FC",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私、まだパーティの準備があるから行けないのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0009",
+   "off": "0x0332",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あら、残念ね。せっかくのチャンスがふいになって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0010",
+   "off": "0x036A",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「さあ、{surname}、行くわよ。私を待たせないで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0011",
+   "off": "0x0397",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ローズと行く#アテナと行く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0012",
+   "off": "0x03B1",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『わかった。じゃあ、ちょっとお呼ばれされますか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0013",
+   "off": "0x03E7",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「じゃあね。バイバイ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0014",
+   "off": "0x0403",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほんじゃ、行きますか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0015",
+   "off": "0x0421",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『楽しみだなあ。やっぱ、背中ばっくり割れたドレスとか着るの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0016",
+   "off": "0x0465",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥汚らわしい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0017",
+   "off": "0x047D",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0018",
+   "off": "0x048B",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「やはり、下民には音楽の崇高さなどわからないというわけね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0019",
+   "off": "0x04CB",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「せっかく興味を持ってあげたのに‥‥興ざめですわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0020",
+   "off": "0x0505",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥あれ？　ローズ？　ローズさーん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0021",
+   "off": "0x0533",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ごめん。僕は麻宮さんとパーティーの準備を手伝うから、今回は遠慮しとくよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0022",
+   "off": "0x0583",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そう。所詮、下民には音楽の崇高さなどわからぬということね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0023",
+   "off": "0x05C5",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「結構よ。こちらから願い下げですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0024",
+   "off": "0x05EF",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『わあ、怒って帰っちゃった‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0025",
+   "off": "0x0615",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「いいの？　私は別によかったのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0026",
+   "off": "0x063D",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？　僕がひとりで行っちゃうような薄情ものに思えた？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0027",
+   "off": "0x067B",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そういうんじゃないけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0028",
+   "off": "0x069F",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いいからいいから。頑張る麻宮さんの手伝いさせてよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV129/0029",
+   "off": "0x06D9",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

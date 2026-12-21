@@ -1,0 +1,120 @@
+{
+ "file": "8/snr/EV060.sbd",
+ "size": 461,
+ "code_end": "0x008E",
+ "pool_size": 319,
+ "entries": [
+  {
+   "id": "8/EV060/0000",
+   "off": "0x008E",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}もく‥‥もく‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV060/0001",
+   "off": "0x00A2",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おっ、なに食べてんだよシャオロン！　俺にもくれよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV060/0002",
+   "off": "0x00DE",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さま‥‥。生八橋です。昨日食べてみたらとてもおいしかったので」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV060/0003",
+   "off": "0x0125",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おお、俺も生八橋好きだぜ。いただき！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV060/0004",
+   "off": "0x0153",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ぱくっ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV060/0005",
+   "off": "0x015D",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うんめぇぇぇ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV060/0006",
+   "off": "0x0175",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「‥‥ふふ、面白い顔」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV060/0007",
+   "off": "0x0191",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「食べすぎたら、旅館の料理が食べられなくなりますよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

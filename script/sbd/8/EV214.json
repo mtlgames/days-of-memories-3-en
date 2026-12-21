@@ -1,0 +1,64 @@
+{
+ "file": "8/snr/EV214.sbd",
+ "size": 210,
+ "code_end": "0x003A",
+ "pool_size": 152,
+ "entries": [
+  {
+   "id": "8/EV214/0000",
+   "off": "0x003A",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ちょっくら休むかな。うちの学校は、サボりもたしなみのひとつだからな～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV214/0001",
+   "off": "0x0088",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ひゅ～～{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV214/0002",
+   "off": "0x0094",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はっくしょん！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV214/0003",
+   "off": "0x00AC",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥風が強いな。やめとこ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

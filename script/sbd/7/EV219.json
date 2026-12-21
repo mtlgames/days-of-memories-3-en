@@ -1,0 +1,204 @@
+{
+ "file": "7/snr/EV219.sbd",
+ "size": 804,
+ "code_end": "0x00D9",
+ "pool_size": 587,
+ "entries": [
+  {
+   "id": "7/EV219/0000",
+   "off": "0x00D9",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「{given}！　いっしょに京都の町をツーリングしようぜ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0001",
+   "off": "0x010E",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ここではバイクのことを忘れろ、京』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0002",
+   "off": "0x0138",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「バイク禁止か？　つまんねーな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0003",
+   "off": "0x015E",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『修学旅行を何だと思ってるんだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0004",
+   "off": "0x0188",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「ったく、バカもほどほどにしろよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0005",
+   "off": "0x01B0",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『Ｋ´‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0006",
+   "off": "0x01C2",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「おい、今俺のことをバカ呼ばわりしたか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0007",
+   "off": "0x01F2",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「ここに、おまえ以上のバカがどこにいるんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0008",
+   "off": "0x0224",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「‥‥面白いじゃねぇか、Ｋ´」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0009",
+   "off": "0x0248",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:09}{c1B}「走れなくてイライラしてたんだ。俺の相手してくれるんだろうな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0010",
+   "off": "0x028E",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「‥‥俺も退屈してたところだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0011",
+   "off": "0x02B2",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ドカッ！　バキッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0012",
+   "off": "0x02C8",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ちょっと、いきなり殴りあうな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV219/0013",
+   "off": "0x02F0",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥頼むから平和に修学旅行をおわらせてくれ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

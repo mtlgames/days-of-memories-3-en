@@ -1,0 +1,512 @@
+{
+ "file": "7/snr/EV160.sbd",
+ "size": 1922,
+ "code_end": "0x0237",
+ "pool_size": 1355,
+ "entries": [
+  {
+   "id": "7/EV160/0000",
+   "off": "0x0237",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はわ～！　見て見て{surname}君！　子どもが車掌さんの帽子かぶってる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0001",
+   "off": "0x027C",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『家族連れか‥‥微笑ましいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0002",
+   "off": "0x02A0",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ふふ。そうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0003",
+   "off": "0x02B6",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}プシュー{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0004",
+   "off": "0x02C2",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:30}{c1B}「あっ！　覇王丸さんたちだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0005",
+   "off": "0x02E6",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「はははっ！　とろっこで移動とは風情なもんだぁ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0006",
+   "off": "0x031E",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「フン。くだらん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0007",
+   "off": "0x0336",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}トコトコトコ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0008",
+   "off": "0x034A",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:30}{c1B}「覇王丸さんこんにちはーッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0009",
+   "off": "0x036E",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「わはは！　ボーズ、元気だな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0010",
+   "off": "0x0394",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ヒョイッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0011",
+   "off": "0x03A0",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 101,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「わ～！　あの子、覇王丸さんにだっこしてもらってる！　いいないいな！！　私もしてもらいたーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0012",
+   "off": "0x0406",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 33,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "俺がしてやる#俺もしてもらいたい　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0013",
+   "off": "0x0428",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺がしてやるから、神鷺落ち着け』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0014",
+   "off": "0x0450",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほあっ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0015",
+   "off": "0x0464",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 24,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「え！？　{surname}君！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0016",
+   "off": "0x047D",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お仕事中の人に迷惑かけるよりいいだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0017",
+   "off": "0x04AB",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ほら』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0018",
+   "off": "0x04B9",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え‥‥遠慮しておきます‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0019",
+   "off": "0x04DD",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0020",
+   "off": "0x04ED",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「‥‥なんだか{surname}君、変わったわね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0021",
+   "off": "0x0518",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お守りに慣れたのかもしれません』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0022",
+   "off": "0x0540",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ふふ。それって立派な成長だと思うわよ。先生、うれしいわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0023",
+   "off": "0x0580",
+   "ptr": [
+    "0x0170"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうですか‥‥喜んでもらえたんなら光栄だけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0024",
+   "off": "0x05B6",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺もしてもらいたいな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0025",
+   "off": "0x05D8",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほへ！？　ほんとに！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0026",
+   "off": "0x05F8",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、じょうだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0027",
+   "off": "0x0614",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「だよねー！　あの大きな腕で持ち上げてもらいたいよねっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0028",
+   "off": "0x0654",
+   "ptr": [
+    "0x01DA"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、あの‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0029",
+   "off": "0x066C",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「覇王丸さーん！　わたしたちもだっこしてほしいです！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0030",
+   "off": "0x06A8",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え、ちょ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0031",
+   "off": "0x06BE",
+   "ptr": [
+    "0x0204"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「はっはっは！　わりぃなお嬢ちゃん！　小学生以下限定なんだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0032",
+   "off": "0x0702",
+   "ptr": [
+    "0x020A"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:23}{c1B}「ふふっあの子おもしろ～い！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0033",
+   "off": "0x0726",
+   "ptr": [
+    "0x0210"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:24}{c1B}「くすくす‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0034",
+   "off": "0x073C",
+   "ptr": [
+    "0x022E"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「くすん。ざんねん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV160/0035",
+   "off": "0x075A",
+   "ptr": [
+    "0x0234"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それより俺は周りの目が痛い‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

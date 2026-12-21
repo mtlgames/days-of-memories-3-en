@@ -1,0 +1,372 @@
+{
+ "file": "8/snr/EV166.sbd",
+ "size": 1391,
+ "code_end": "0x0120",
+ "pool_size": 1103,
+ "entries": [
+  {
+   "id": "8/EV166/0000",
+   "off": "0x0120",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}がやがや{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0001",
+   "off": "0x012C",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『この部屋はやたら人が多いな。みんな、遅くまでよくしゃべってるぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0002",
+   "off": "0x0174",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そういう{given}さまも、みなさんと盛り上がってるではありませんか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0003",
+   "off": "0x01B7",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まぁ、修学旅行の夜とは、そういうものだからな！　ヤバイのは先公の見回りぐらいで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0004",
+   "off": "0x020F",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「おらー、いつまで起きとんのやー！　他の部屋のヤツまで来てへんやろなー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0005",
+   "off": "0x025D",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『って、言ってるそばから！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0006",
+   "off": "0x027F",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 13,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "逃げる#隠れる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0007",
+   "off": "0x028D",
+   "ptr": [
+    "0x0074"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『やべぇ！　逃げるぞ、シャオロン！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0008",
+   "off": "0x02B7",
+   "ptr": [
+    "0x0083"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも、逃げてもつかまりますよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0009",
+   "off": "0x02DF",
+   "ptr": [
+    "0x0089"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なら、俺だけでも逃げる！　あばよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0010",
+   "off": "0x030B",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ダダダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0011",
+   "off": "0x0317",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「こらーー！　逃げんな、{given}ーーー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0012",
+   "off": "0x0340",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『げっ、バレてる！！　こうなったら、朝まで走って逃げ切るぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0013",
+   "off": "0x0384",
+   "ptr": [
+    "0x00C6"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『やべぇ！　隠れるぞ、シャオロン！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0014",
+   "off": "0x03AE",
+   "ptr": [
+    "0x00D5"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも、どこへ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0015",
+   "off": "0x03C6",
+   "ptr": [
+    "0x00DB"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ここだよ、ここ。布団の中だ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0016",
+   "off": "0x03EC",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「え‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0017",
+   "off": "0x03FC",
+   "ptr": [
+    "0x00E7"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ガバッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0018",
+   "off": "0x0406",
+   "ptr": [
+    "0x00F3"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ん？　なんか、いろんな人間をひっくるめて、かぶせちまったような』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0019",
+   "off": "0x044E",
+   "ptr": [
+    "0x00F9"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さま‥‥大丈夫ですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0020",
+   "off": "0x046F",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おう、俺は大丈夫だが‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0021",
+   "off": "0x0491",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「そちらの方は‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0022",
+   "off": "0x04AB",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:02}{c1B}「あの、どうしてこんなことに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0023",
+   "off": "0x04D1",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『すみません。しばらくこのままガマンしててください』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0024",
+   "off": "0x050B",
+   "ptr": [
+    "0x0117"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:02}{c1B}「はぁ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV166/0025",
+   "off": "0x051D",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（‥‥と言いつつ、かなり美味しい状況じゃねえか！　先生、グッジョブ見回り！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

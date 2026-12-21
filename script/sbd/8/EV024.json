@@ -1,0 +1,456 @@
+{
+ "file": "8/snr/EV024.sbd",
+ "size": 1665,
+ "code_end": "0x016E",
+ "pool_size": 1299,
+ "entries": [
+  {
+   "id": "8/EV024/0000",
+   "off": "0x016E",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「は～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0001",
+   "off": "0x017C",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どうしたんだよ、タメ息なんてついて』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0002",
+   "off": "0x01A8",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『らしくねえぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0003",
+   "off": "0x01BE",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「だって‥‥この学校は問題が多い生徒ばっかだけど、なにか特技はあるよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0004",
+   "off": "0x020C",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ああ、そうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0005",
+   "off": "0x0224",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「それにひきかえ私なんにもないなって‥‥みさとお姉ちゃんは将来有望な体操の選手なのにさ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0006",
+   "off": "0x0282",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 47,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "人は人！　自分は自分！#はるかだって特技あるだろ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0007",
+   "off": "0x02B2",
+   "ptr": [
+    "0x0074"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『人は人！　自分は自分だ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0008",
+   "off": "0x02D4",
+   "ptr": [
+    "0x007A"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「‥‥{given}もお父様とお母様と一緒のこと言うんだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0009",
+   "off": "0x0309",
+   "ptr": [
+    "0x0080"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0010",
+   "off": "0x0317",
+   "ptr": [
+    "0x0086"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「‥‥もういい。少しひとりにして」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0011",
+   "off": "0x033F",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『悪いことしちゃったかなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0012",
+   "off": "0x0361",
+   "ptr": [
+    "0x00AE"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はるかだって特技あるじゃん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0013",
+   "off": "0x0385",
+   "ptr": [
+    "0x00BD"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「なんにもないよ！　いい加減なこと言わないで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0014",
+   "off": "0x03BB",
+   "ptr": [
+    "0x00C3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ぎゅうっ！！！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0015",
+   "off": "0x03CD",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『イテテテテ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0016",
+   "off": "0x03E3",
+   "ptr": [
+    "0x00E7"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『だからお前怪力なんだから手加減してくれって！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0017",
+   "off": "0x0419",
+   "ptr": [
+    "0x00F6"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あっ！　ご、ごめん‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0018",
+   "off": "0x043B",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「すばらしい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0019",
+   "off": "0x0453",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「ギース校長‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0020",
+   "off": "0x046B",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「その小さい体に秘めている力‥‥解放された際にはぜひ手合わせ願いたいものだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0021",
+   "off": "0x04BD",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「えっえええ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0022",
+   "off": "0x04D5",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『て、手合わせって‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0023",
+   "off": "0x04F3",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「今はその素質を潰さぬよう、鍛錬に励むことだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0024",
+   "off": "0x0527",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0025",
+   "off": "0x0539",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうそう、話の途中だったけどさ。お前の特技はギース校長も認める力の強さだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0026",
+   "off": "0x058D",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『自慢していいんじゃねえの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0027",
+   "off": "0x05B1",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あ‥‥あんまり嬉しくない‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0028",
+   "off": "0x05D7",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「みさとお姉ちゃんみたいにかっこいい特技がいいんだよう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0029",
+   "off": "0x0615",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「くううう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0030",
+   "off": "0x062B",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（力が強いのもじゅうぶんかっこいいと思うんだけどなあ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV024/0031",
+   "off": "0x0667",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（女心って複雑だぜ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

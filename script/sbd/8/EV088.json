@@ -1,0 +1,554 @@
+{
+ "file": "8/snr/EV088.sbd",
+ "size": 2507,
+ "code_end": "0x020A",
+ "pool_size": 1985,
+ "entries": [
+  {
+   "id": "8/EV088/0000",
+   "off": "0x020A",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「すごいわよ、ユリちゃん！　本当に江戸時代に来たみたい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0001",
+   "off": "0x024A",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「こんな面白いとこなら、毎日遊びに来たいッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0002",
+   "off": "0x0280",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はぁ‥‥。うるさい女がふたり揃うと、倍以上にうるせぇな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0003",
+   "off": "0x02C0",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なに失礼なこと言ってるの。ステキな女の子に挟まれて、しあわせだと思わないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0004",
+   "off": "0x0316",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どこがステキな女の子だあああ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0005",
+   "off": "0x033E",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「まーまー。アタシはこの３人で来れて楽しいよ？　{given}もでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0006",
+   "off": "0x0381",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お‥‥おう。まぁ、楽しくないこともないぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0007",
+   "off": "0x03B5",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「舞は？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0008",
+   "off": "0x03C5",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わ‥‥わたしだって、楽しんでるわよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0009",
+   "off": "0x03F3",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なら、映画村も仲良くまわろうよ！　見所たくさんあるし、どこに行く？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0010",
+   "off": "0x043F",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おう、そうだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0011",
+   "off": "0x045B",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 9,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "茶屋#広場",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0012",
+   "off": "0x0465",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『とりあえず茶屋だな。腹が減ってちゃ、観光もできねぇぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0013",
+   "off": "0x04A5",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あはは！　アタシも甘いもの食べたいな～と思ってたんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0014",
+   "off": "0x04E3",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ふたりとも、だらしないわねぇ。食べすぎは健康にも美容にもよくないわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0015",
+   "off": "0x0531",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そういう舞も、食べたそうな顔してるぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0016",
+   "off": "0x055F",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「うっ‥‥。せ、せっかくだからつきあってあげてもいいわよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0017",
+   "off": "0x05A1",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『素直じゃね～なぁ。今回は俺がおごってやってもいいんだぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0018",
+   "off": "0x05E1",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「冗談じゃないわ。{given}君におごられるほど、哀れな身分じゃないもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0019",
+   "off": "0x0626",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どういう意味だそれー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0020",
+   "off": "0x0646",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あはは。ふたりとも、仲いいな～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0021",
+   "off": "0x066E",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『んじゃ、大広場行ってみようぜ。なにかイベントやってるかもしれねぇし！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0022",
+   "off": "0x06BC",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうね！　時代劇の撮影してるかもしれないし！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0023",
+   "off": "0x06F2",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「撮影してたら、静かにしないといけないよ？　舞ちゃん、大丈夫？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0024",
+   "off": "0x0738",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「大丈夫！　監督さんにスカウトされちゃう勢いでがんばるわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0025",
+   "off": "0x077A",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そ、そういうのが心配なんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0026",
+   "off": "0x07A6",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「威勢のいいお嬢ちゃんじゃねぇか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0027",
+   "off": "0x07CE",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0028",
+   "off": "0x07E0",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「エキストラの飛び入り参加、大歓迎だぜ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0029",
+   "off": "0x080E",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あああ！　昨日の撮影の！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0030",
+   "off": "0x0830",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「まぁ！　出演してもいいんですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0031",
+   "off": "0x085A",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なに言ってんだよ。ムリに決まってるだろ。第一、衣装もねーのに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0032",
+   "off": "0x08A4",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 93,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「こんなこともあろうかと、持ってきた服があるんです！　せめて一緒に写真撮ってください！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0033",
+   "off": "0x0902",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0034",
+   "off": "0x0912",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「{given}君！　しっかり撮ってよー？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0035",
+   "off": "0x0937",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『な、なんでこんなことに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0036",
+   "off": "0x095B",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「舞ちゃん、すごい情熱ッチ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0037",
+   "off": "0x0981",
+   "ptr": [
+    "0x0201"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「こんな美人と写真だなんて、ついてるなぁ、幻十郎」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV088/0038",
+   "off": "0x09B9",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「‥‥フン」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "file": "8/snr/EV175.sbd",
+ "size": 1178,
+ "code_end": "0x0102",
+ "pool_size": 920,
+ "entries": [
+  {
+   "id": "8/EV175/0000",
+   "off": "0x0102",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はぁ～、なにか娯楽はねーか。旅館にいると退屈で死にそうだぜ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0001",
+   "off": "0x0146",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「おにーさんもゲームする？　お客さんと王様ゲームだよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0002",
+   "off": "0x0184",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『王様ゲームなんて、こんなとこでするなよ！　ハレンチなヤツめ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0003",
+   "off": "0x01CA",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「でも、楽しいですよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0004",
+   "off": "0x01E6",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「おにーさんは遊ばないで、見ておく？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0005",
+   "off": "0x0212",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ナ、ナコルルまで‥‥！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0006",
+   "off": "0x0232",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 9,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "遊ぶ#見る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0007",
+   "off": "0x023C",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 105,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いいや、王様ゲームと聞いちゃ、やらずにはいられねぇ！　俺がとんでもない命令を出しまくってやるぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0008",
+   "off": "0x02A6",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「あ、ゴメン。もう棒なくなっちゃった。おにーさんの出番はナシね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0009",
+   "off": "0x02EC",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ズコーーッ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0010",
+   "off": "0x0302",
+   "ptr": [
+    "0x00B4"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなハレンチな遊び、俺がしっかり監視しといてやる！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0011",
+   "off": "0x0340",
+   "ptr": [
+    "0x00C9"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「じゃ、今からスタート！　えーっと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0012",
+   "off": "0x036E",
+   "ptr": [
+    "0x00CF"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「じゃあ１番と３番がこのお菓子を食べる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0013",
+   "off": "0x039E",
+   "ptr": [
+    "0x00D5"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『むむ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0014",
+   "off": "0x03AE",
+   "ptr": [
+    "0x00E1"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「はむ‥‥はむ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0015",
+   "off": "0x03C4",
+   "ptr": [
+    "0x00E7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:03}{c1B}「チョコおいし～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0016",
+   "off": "0x03DC",
+   "ptr": [
+    "0x00ED"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「う‥‥うううう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0017",
+   "off": "0x03F4",
+   "ptr": [
+    "0x00F3"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『な、なんというやらしい‥‥エロい‥‥。これは俺も参加せねばなるまい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0018",
+   "off": "0x0442",
+   "ptr": [
+    "0x00F9"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0D}{c1B}「あ、もうすぐ食事の時間だから、ゲームはこれでおしまいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV175/0019",
+   "off": "0x0482",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだってー！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "file": "8/snr/EV059.sbd",
+ "size": 469,
+ "code_end": "0x0082",
+ "pool_size": 339,
+ "entries": [
+  {
+   "id": "8/EV059/0000",
+   "off": "0x0082",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「京都はどこも美しくてロマンチックね‥‥。どうせなら修学旅行じゃなく、デートで来たかったわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV059/0001",
+   "off": "0x00E4",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「お嬢さまは、さぞおモテになるんでしょうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV059/0002",
+   "off": "0x0116",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あら、そんなこともないけど？　告白してくる男も、せいぜい週に３、４人程度だし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV059/0003",
+   "off": "0x016C",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「まぁ、すごい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV059/0004",
+   "off": "0x0184",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『でも、デートする彼氏はいないけどな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV059/0005",
+   "off": "0x01B0",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「いちいちうるさいわよ、{given}君！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

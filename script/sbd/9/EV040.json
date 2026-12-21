@@ -1,0 +1,512 @@
+{
+ "file": "9/snr/EV040.sbd",
+ "size": 2201,
+ "code_end": "0x01A1",
+ "pool_size": 1784,
+ "entries": [
+  {
+   "id": "9/EV040/0000",
+   "off": "0x01A1",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「おい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0001",
+   "off": "0x01AF",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『は、はい？　僕ですか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0002",
+   "off": "0x01CF",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「今日、３－Ａの仙道は来ていないのか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0003",
+   "off": "0x01FB",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そういえば今日は見かけませんでしたけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0004",
+   "off": "0x022F",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「チッ。奴め、休むなら休むと言えばいいものを‥‥ムダ足を踏んだようだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0005",
+   "off": "0x027B",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あ、バンドの相方か。八神のバンドってうちのスタジオ借りて練習してるもんな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0006",
+   "off": "0x02CD",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「こんにちは、八神くん。今日は仙道くん、お休みだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0007",
+   "off": "0x0307",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（麻宮さん？　八神と知り合いだったのか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0008",
+   "off": "0x0339",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「今日は私がスタジオを借りてるんだけど、よかったら八神くんもどう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0009",
+   "off": "0x0383",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「俺が、貴様と‥‥？　くだらん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0010",
+   "off": "0x03A9",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 39,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "その言い草はひどい#一緒にやればいいのに",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0011",
+   "off": "0x03D1",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『その言い草はひどいんじゃない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0012",
+   "off": "0x03F9",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さんは親切で言ったんだぞ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0013",
+   "off": "0x0421",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「‥‥貴様、俺に意見するか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0014",
+   "off": "0x0443",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（あ、やばい。この程度でもう黄色信号なのか‥‥危険すぎるよ、この人！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0015",
+   "off": "0x048F",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「いいのよ、{surname}くん。私と八神くん、音楽性が違いすぎるもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0016",
+   "off": "0x04CE",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「でも‥‥仙道くんが揃ったら、また３人でセッションしてみたいわ。ね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0017",
+   "off": "0x051A",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「‥‥あれは、あのときだけの余興だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0018",
+   "off": "0x0544",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0019",
+   "off": "0x054C",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「あーあ。残念」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0020",
+   "off": "0x0562",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（麻宮さん、八神とセッションしたことあるんだ‥‥意外と大胆なんだな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0021",
+   "off": "0x05AC",
+   "ptr": [
+    "0x0132"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そんなこと言わずに、一度試してみたらいいんじゃない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0022",
+   "off": "0x05EA",
+   "ptr": [
+    "0x0138"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「なに‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0023",
+   "off": "0x05FE",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アイドルとバンドじゃかなり音楽の方向は違うけど、どっちもレベルは高いじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0024",
+   "off": "0x0654",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『まったく別ジャンルとのコラボが、いい刺激になるかもしれないでしょ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0025",
+   "off": "0x06A0",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「‥‥仙道と同じことを言うのだな、貴様は」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0026",
+   "off": "0x06D0",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0027",
+   "off": "0x06DE",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「その女とは、すでに一度セッションしている」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0028",
+   "off": "0x0710",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0E}{c1B}「これ以上、得るものはない‥‥そういうことだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0029",
+   "off": "0x0744",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}スッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0030",
+   "off": "0x074C",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『前にもセッションしたことあるんだ。意外だなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0031",
+   "off": "0x0782",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「だから今回もいいかなって思ったんだけど‥‥うまくいかなったみたいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0032",
+   "off": "0x07CE",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「でも、{surname}くんってすごいね！　八神くんと普通にしゃべってたじゃない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0033",
+   "off": "0x0817",
+   "ptr": [
+    "0x0192"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、ああ‥‥そうだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0034",
+   "off": "0x0835",
+   "ptr": [
+    "0x0198"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「あの人とまともに話せる人って少ないんだよ。見直しちゃった！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV040/0035",
+   "off": "0x0879",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（まぐれだと思うけどなあ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

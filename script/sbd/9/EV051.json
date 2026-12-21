@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV051.sbd",
+ "size": 177,
+ "code_end": "0x0031",
+ "pool_size": 128,
+ "entries": [
+  {
+   "id": "9/EV051/0000",
+   "off": "0x0031",
+   "ptr": [
+    "0x0022"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『昼のうちから部屋に戻ってもすることないんだよなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV051/0001",
+   "off": "0x006B",
+   "ptr": [
+    "0x0028"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『勉強でもするか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV051/0002",
+   "off": "0x0085",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥やーめた。どうせやる気出ないし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

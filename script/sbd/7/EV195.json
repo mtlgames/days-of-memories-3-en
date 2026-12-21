@@ -1,0 +1,512 @@
+{
+ "file": "7/snr/EV195.sbd",
+ "size": 2201,
+ "code_end": "0x0231",
+ "pool_size": 1640,
+ "entries": [
+  {
+   "id": "7/EV195/0000",
+   "off": "0x0231",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（わ、またアンヘルがウィップ先生に怒られてる）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0001",
+   "off": "0x0265",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「アンヘル！　苦情がきてたわよ。お風呂で泡風呂したんですって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0002",
+   "off": "0x02AB",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「だって、家ではいつもそうにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0003",
+   "off": "0x02D3",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（そんなことだろうと思った）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0004",
+   "off": "0x02F5",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}君、ちょうどよかったわ。お風呂の使い方の説明はしなかったの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0005",
+   "off": "0x033C",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『女子には麻宮がしてたと思うけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0006",
+   "off": "0x0364",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（たぶん、アンヘルは聞いてないな。いつものことだけど‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0007",
+   "off": "0x03A4",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それにナコルルさんが、石鹸がすべてなくなっていると言ってたわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0008",
+   "off": "0x03EA",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「それを湯船に全部とかしたにゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0009",
+   "off": "0x0410",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥もう聞きたくないな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0010",
+   "off": "0x0430",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「とにかくきちんとお風呂に入るようにしないと、来年は出入り禁止になるわ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0011",
+   "off": "0x0482",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「へ～へ～。すいませんでした～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0012",
+   "off": "0x04A8",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「アンヘル！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0013",
+   "off": "0x04BC",
+   "ptr": [
+    "0x0100"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ビシィッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0014",
+   "off": "0x04CA",
+   "ptr": [
+    "0x0106"
+   ],
+   "raw_len": 31,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "アンヘルを叱る#ムチをやめさせる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0015",
+   "off": "0x04EA",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘル、いいかげんにしろ。あんまり態度が悪いと風呂とメシ抜きだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0016",
+   "off": "0x0534",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そんな～。お風呂はいいけどメシはダメにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0017",
+   "off": "0x0568",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃあ、備品に手をつけるな。ものを壊すな。わかったな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0018",
+   "off": "0x05A8",
+   "ptr": [
+    "0x0155"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ふあ～い」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0019",
+   "off": "0x05BA",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「まったく、アンヘルからは目が離せないわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0020",
+   "off": "0x05EA",
+   "ptr": [
+    "0x0170"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『一応、また麻宮にも言っときます』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0021",
+   "off": "0x0612",
+   "ptr": [
+    "0x017F"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ええ、でも委員が責任を感じることじゃないから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0022",
+   "off": "0x0648",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「先生のほうでも監視しとくわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0023",
+   "off": "0x066C",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まあ、たしかに女湯までは俺、監視できないんで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0024",
+   "off": "0x06A2",
+   "ptr": [
+    "0x019A"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そ、そうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0025",
+   "off": "0x06B6",
+   "ptr": [
+    "0x01A0"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（いや、そこで照れられても‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0026",
+   "off": "0x06DC",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ウィップ先生、ムチはやばいって。宿のものが壊れる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0027",
+   "off": "0x0716",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そ、そうね。つい熱くなって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0028",
+   "off": "0x073A",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「とにかく、アンヘル。いいわね。お風呂の使い方をもう一度勉強しなさい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0029",
+   "off": "0x0786",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「じゃあ、聞いてくるにゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0030",
+   "off": "0x07A6",
+   "ptr": [
+    "0x0210"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}君も、男子のところへ戻ったら、もう一度徹底していて」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0031",
+   "off": "0x07E3",
+   "ptr": [
+    "0x0216"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ナコルルさんに迷惑をかけないように、ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0032",
+   "off": "0x0813",
+   "ptr": [
+    "0x021C"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『わかった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0033",
+   "off": "0x0825",
+   "ptr": [
+    "0x0222"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それと、別にムチを使っても、私の腕ならモノは壊さないわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0034",
+   "off": "0x0867",
+   "ptr": [
+    "0x0228"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『はあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV195/0035",
+   "off": "0x0875",
+   "ptr": [
+    "0x022E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（もしかして、機嫌そこねた？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

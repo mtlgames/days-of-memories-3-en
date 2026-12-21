@@ -1,0 +1,386 @@
+{
+ "file": "9/snr/EV193.sbd",
+ "size": 1557,
+ "code_end": "0x0130",
+ "pool_size": 1253,
+ "entries": [
+  {
+   "id": "9/EV193/0000",
+   "off": "0x0130",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えーっと‥‥たしかここだよな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0001",
+   "off": "0x0156",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「来たか、{surname}{given}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0002",
+   "off": "0x016A",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（わっ、なんだこの怖い人‥‥マフィア？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0003",
+   "off": "0x0198",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「ようこそ、覇天高校へ。私が校長のギース・ハワードだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0004",
+   "off": "0x01D4",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「ここでは強さがすべて。己の意志と、道を貫く力だけが求められる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0005",
+   "off": "0x021A",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『は、はあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0006",
+   "off": "0x022C",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「お前には素質がある。どうだ、高校生活など捨てて、野望の道を突き進まんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0007",
+   "off": "0x027E",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0008",
+   "off": "0x028E",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「フ。まあ、返事など期待しておらん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0009",
+   "off": "0x02B8",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「お前の意志など関係ない。私は欲しいと思ったものは必ず手に入れる主義だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0010",
+   "off": "0x0306",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「さあ、来い。ともに戦慄の魔王街を築き上げようではないか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0011",
+   "off": "0x0346",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え‥‥？　え‥‥ええ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0012",
+   "off": "0x0366",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あの‥‥話が見えないんですが‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0013",
+   "off": "0x0390",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}たしかにその男たちは存在した‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0014",
+   "off": "0x03B4",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}野望にすべてを賭けた校長がいた‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0015",
+   "off": "0x03DA",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}それに巻き込まれた学生がいた‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0016",
+   "off": "0x03FE",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}正義など問題ではない{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0017",
+   "off": "0x0416",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ただ、とある国に戦慄の魔王街が誕生し‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0018",
+   "off": "0x0442",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}なぜかそこに学生が放り込まれた‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0019",
+   "off": "0x0468",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}それだけである{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0020",
+   "off": "0x047A",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「フハハハハッ！　テリーよ。自らギースタワーに乗り込んでくるとは、愚か者め！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0021",
+   "off": "0x04CE",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『フハハハ‥‥。なんで僕、こんなことしてるんだろ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0022",
+   "off": "0x050A",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「行け！　第一の刺客、{surname}よ。奴らの死体を私の前に運んでくるのだ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0023",
+   "off": "0x0551",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ギース様の思し召しのままに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0024",
+   "off": "0x0579",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『って、僕が行くの？　しかも明らかにやられ役！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0025",
+   "off": "0x05B1",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0D}{c1B}「テリーよ。はたしてこの最上階まで昇ってこれるかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV193/0026",
+   "off": "0x05ED",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うう‥‥なんでこうなるの‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

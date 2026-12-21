@@ -1,0 +1,428 @@
+{
+ "file": "7/snr/EV159.sbd",
+ "size": 1988,
+ "code_end": "0x0210",
+ "pool_size": 1460,
+ "entries": [
+  {
+   "id": "7/EV159/0000",
+   "off": "0x0210",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ねえねえ。このあたりによく当たる恋のおみくじがあるんだけど、行ってみない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0001",
+   "off": "0x0264",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『またそれか‥‥俺は遠慮したいがな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0002",
+   "off": "0x028E",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「フーン‥‥アタシはやってみたいカモ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0003",
+   "off": "0x02BA",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0004",
+   "off": "0x02C8",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}プシュー{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0005",
+   "off": "0x02D4",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あっ！　覇王丸さんたちだっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0006",
+   "off": "0x02FA",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「はははっ！　とろっこで移動とは風情なもんだぁ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0007",
+   "off": "0x0332",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「そうだな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0008",
+   "off": "0x0344",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「このあたりは恋占いがさかんらしいから、小次郎も行ってみたらどうだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0009",
+   "off": "0x0390",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「バ、バカを申せ！　そのような浮ついたもの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0010",
+   "off": "0x03C6",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほへ～！　覇王丸さんたちも恋占いの話してる～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0011",
+   "off": "0x03FE",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 57,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "覇王丸さん達も恋に興味あるのか#それよりアンヘルが気になる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0012",
+   "off": "0x0438",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『覇王丸さん達でも、恋愛に興味あるんだな。意外な感じだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0013",
+   "off": "0x0476",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ちょっと近く行って聞いてみよう～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0014",
+   "off": "0x04A2",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:11}{c1B}「占いなど所詮まやかしよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0015",
+   "off": "0x04C2",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「ッカー！　冗談が通じない人は野暮で困るぜ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0016",
+   "off": "0x04F4",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0017",
+   "off": "0x0506",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「な～んだ‥‥ただの冗談か。すきゃんだるだと思ったのに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0018",
+   "off": "0x0548",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まぁ、他人の恋愛より自分の恋愛のが楽しいからいいんじゃないの？　よくわからねぇけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0019",
+   "off": "0x05A4",
+   "ptr": [
+    "0x017C"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そっか！　{surname}君いいこと言うね！　さっすがモテ男くん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0020",
+   "off": "0x05E1",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺は別にモテないっていうのに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0021",
+   "off": "0x060B",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それよりアンヘル、お前も好きな人とかいるのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0022",
+   "off": "0x0643",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「べっつに～。ただ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0023",
+   "off": "0x0661",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ただ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0024",
+   "off": "0x0671",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「クーラの分をやってみようかと思っただけ。Ｋ´、Ｋ´っていつも騒いでるしさ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0025",
+   "off": "0x06C3",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘル‥‥なんだかんだでクーラのこと考えてるんだな。偉い偉い』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0026",
+   "off": "0x070B",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ワシャワシャ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0027",
+   "off": "0x071B",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ちょ、ちょっとナニ頭なでてんのよ！　アンヘルちゃんはオトナの女だってのに！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0028",
+   "off": "0x076F",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『大人でも子どもでも、いいこは褒めてしかるべきだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV159/0029",
+   "off": "0x07A9",
+   "ptr": [
+    "0x020D"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃんってば‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

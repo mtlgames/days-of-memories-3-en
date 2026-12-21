@@ -1,0 +1,554 @@
+{
+ "file": "7/snr/EV145.sbd",
+ "size": 2416,
+ "code_end": "0x027F",
+ "pool_size": 1777,
+ "entries": [
+  {
+   "id": "7/EV145/0000",
+   "off": "0x027F",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほへ～！　迫力～！　鳥居尽くしだね～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0001",
+   "off": "0x02AF",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ここはなかなか神社に辿り着けない造りになってるんだよな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0002",
+   "off": "0x02EF",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「あら、良く知ってるわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0003",
+   "off": "0x030F",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『一応修学旅行委員ですから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0004",
+   "off": "0x0331",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「偉いわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0005",
+   "off": "0x0341",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「わー！！　それじゃなんとしてでも辿り着きたいねっ！　がんばろっと！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0006",
+   "off": "0x038F",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はぁはぁ‥‥うう、なかなか辿り着けないよ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0007",
+   "off": "0x03C5",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「そうね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0008",
+   "off": "0x03D5",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「先生‥‥行き方ほんとは知ってるんじゃないですか‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0009",
+   "off": "0x0413",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「どうかしら？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0010",
+   "off": "0x0429",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「や、やっぱり知ってるんだ！　意地悪しないで教えてくださいよぅ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0011",
+   "off": "0x0473",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ダメよ神鷺さん。こういうのは、自分で考えるからこそ意味があるんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0012",
+   "off": "0x04C1",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 35,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "ウィップに同意する#みさとに味方する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0013",
+   "off": "0x04E5",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そりゃそうだ。ウィップ先生が正しい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0014",
+   "off": "0x0511",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 12,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}君」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0015",
+   "off": "0x051E",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『頑張ろうぜ、神鷺』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0016",
+   "off": "0x0538",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「‥‥はう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0017",
+   "off": "0x054E",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ふぅふぅ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0018",
+   "off": "0x0564",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『やっぱり遠いな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0019",
+   "off": "0x0580",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ドッゴーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0020",
+   "off": "0x0590",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ひゃっ！？　鳥居が倒れて来た！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0021",
+   "off": "0x05BA",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「これは一体‥‥！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0022",
+   "off": "0x05D6",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:10}{c1B}「鳥居が右に倒れた‥‥拙者は右に向かう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0023",
+   "off": "0x0608",
+   "ptr": [
+    "0x019D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「はははっ！　なかなかやるじゃねぇか！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0024",
+   "off": "0x0638",
+   "ptr": [
+    "0x01C4"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほえ～！　凄いシーン見れた～！　努力したらイイコトあるね！！　ありがとう先生！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0025",
+   "off": "0x0690",
+   "ptr": [
+    "0x01DC"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「ふふ。それは良かった。{surname}君もありがとう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0026",
+   "off": "0x06BF",
+   "ptr": [
+    "0x01E2"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺は別になにもしてませんけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0027",
+   "off": "0x06E5",
+   "ptr": [
+    "0x01FA"
+   ],
+   "raw_len": 100,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「{surname}君らしいわね。でもあなたのひとことで嬉しくなる人がたくさんいること‥‥覚えておいてほしいわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0028",
+   "off": "0x074A",
+   "ptr": [
+    "0x0200"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥先生‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0029",
+   "off": "0x0760",
+   "ptr": [
+    "0x021C"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そろそろ日も暮れますし、早く行けるなら行ったほうがいいんじゃないかと‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0030",
+   "off": "0x07B2",
+   "ptr": [
+    "0x0222"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「暗いと危ないと思います！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0031",
+   "off": "0x07D4",
+   "ptr": [
+    "0x023A"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:07}{c1B}「それもそうね‥‥じゃ、私についてきてちょうだい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0032",
+   "off": "0x080C",
+   "ptr": [
+    "0x0246"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥先生、やっぱり最短ルート知ってたんだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0033",
+   "off": "0x0844",
+   "ptr": [
+    "0x025E"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「へへ！　これで神社に辿り着けるね！　{surname}君のおかげだー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0034",
+   "off": "0x0883",
+   "ptr": [
+    "0x0264"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別に俺はなにもしてないけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0035",
+   "off": "0x08AB",
+   "ptr": [
+    "0x026A"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「謙遜しなくていいよ！　{surname}君、お礼にお守りおごるね！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0036",
+   "off": "0x08E8",
+   "ptr": [
+    "0x0270"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お守りって奢ってもらうようなものなのか？　効力とか薄れそうじゃないか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0037",
+   "off": "0x0938",
+   "ptr": [
+    "0x0276"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「細かいことは気にしないっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV145/0038",
+   "off": "0x095C",
+   "ptr": [
+    "0x027C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

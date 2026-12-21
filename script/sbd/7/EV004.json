@@ -1,0 +1,610 @@
+{
+ "file": "7/snr/EV004.sbd",
+ "size": 2399,
+ "code_end": "0x0246",
+ "pool_size": 1817,
+ "entries": [
+  {
+   "id": "7/EV004/0000",
+   "off": "0x0246",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『昼寝にはちょうどいい天気だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0001",
+   "off": "0x026C",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ボコッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0002",
+   "off": "0x0278",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いたっ！　‥‥なんだ、このボール』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0003",
+   "off": "0x02A2",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「にゃははは！　大アタリ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0004",
+   "off": "0x02C4",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘルか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0005",
+   "off": "0x02DC",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「こんなトコで寝てるのが悪いんだよーん。なんなら{given}も入る？　バレー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0006",
+   "off": "0x0325",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『女子バレーの輪に入れるか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0007",
+   "off": "0x0347",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「だいじょぶ、だいじょぶ☆　{given}ちゃんはジューブン女子の仲間よん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0008",
+   "off": "0x038C",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どういう意味だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0009",
+   "off": "0x03A4",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あ、アテナ～。アテナもやりなよー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0010",
+   "off": "0x03CE",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「アンヘル、屋上はボール遊び禁止‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0011",
+   "off": "0x03FA",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「こまかいこと気にしない！　たのしーよん？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0012",
+   "off": "0x042C",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「楽しくても、ルールはルールなの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0013",
+   "off": "0x0454",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「うるさいなー。そんなこといって、ホントはアテナも仲間にいれてほしーんでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0014",
+   "off": "0x04AA",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ちっ、違います！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0015",
+   "off": "0x04C4",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「赤くなったりして、かわいーにゃ～。ほれほれ、自分に素直になって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0016",
+   "off": "0x050C",
+   "ptr": [
+    "0x011B"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「からかわないで、アンヘル！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0017",
+   "off": "0x0530",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0018",
+   "off": "0x0542",
+   "ptr": [
+    "0x0127"
+   ],
+   "raw_len": 41,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "ボールを取り上げる#アテナもいっしょに遊ぶ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0019",
+   "off": "0x056C",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『このボールは俺が没収する』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0020",
+   "off": "0x058E",
+   "ptr": [
+    "0x0161"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「チョットー！　べつに悪いことしてないでしょ～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0021",
+   "off": "0x05C6",
+   "ptr": [
+    "0x0167"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺の安眠妨害罪だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0022",
+   "off": "0x05E0",
+   "ptr": [
+    "0x017F"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「{given}くん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0023",
+   "off": "0x05F3",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これでいいんだろ、麻宮。俺はもう寝る』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0024",
+   "off": "0x0621",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「う、うん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0025",
+   "off": "0x0637",
+   "ptr": [
+    "0x0191"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃん、ボール返さないとヒドイからね～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0026",
+   "off": "0x066A",
+   "ptr": [
+    "0x0197"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（俺はただ、静かにしてほしいだけなんだが‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0027",
+   "off": "0x069E",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『別にいいだろ、一緒にやろう。麻宮もたまにはハネのばせよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0028",
+   "off": "0x06DE",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「え‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0029",
+   "off": "0x06F0",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥俺が入る以上、ただのバレーにはならないぞ、アンヘル』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0030",
+   "off": "0x0730",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『覚悟はできてるんだろうな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0031",
+   "off": "0x0754",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ノリノリじゃん、{given}ちゃん！　たのもしーにゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0032",
+   "off": "0x0787",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「{given}くん！　だからダメだって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0033",
+   "off": "0x07AA",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『今日は、そんな麻宮はお休みだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0034",
+   "off": "0x07D0",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0035",
+   "off": "0x07DE",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『毎日、生徒会長としての任務、ご苦労様。今日は休暇をあげよう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0036",
+   "off": "0x0822",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「なに勝手なこといってるのよ。そんなこと、できるわけないでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0037",
+   "off": "0x086C",
+   "ptr": [
+    "0x0201"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「いいねいいねー、{given}に賛成だよん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0038",
+   "off": "0x0893",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アテナ、ここまでいわれたら、やるしかないっしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0039",
+   "off": "0x08CD",
+   "ptr": [
+    "0x021F"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「ふたりとも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0040",
+   "off": "0x08E5",
+   "ptr": [
+    "0x0225"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『容赦はしない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0041",
+   "off": "0x08FB",
+   "ptr": [
+    "0x022B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あったりめぇよぉ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV004/0042",
+   "off": "0x0917",
+   "ptr": [
+    "0x0243"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「‥‥もう、わかったわよ。でも屋上は危ないから、グラウンドでね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

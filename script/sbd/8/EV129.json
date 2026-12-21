@@ -1,0 +1,526 @@
+{
+ "file": "8/snr/EV129.sbd",
+ "size": 2158,
+ "code_end": "0x01E6",
+ "pool_size": 1672,
+ "entries": [
+  {
+   "id": "8/EV129/0000",
+   "off": "0x01E6",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あれが七重塔かー。見晴らしが良さそうだなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0001",
+   "off": "0x021A",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『よし、みんなで競走するか！　誰が早くテッペンに着けるか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0002",
+   "off": "0x025C",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「もう、{given}はすぐに競走とか言うんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0003",
+   "off": "0x0289",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「七重塔は、デートスポットにもなってるロマンチックなところだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0004",
+   "off": "0x02CF",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「走るような場所じゃないッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0005",
+   "off": "0x02F5",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだよ、つまんねーな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0006",
+   "off": "0x0315",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「塔の上で抱き合った男女は、永遠に結ばれるのですよね。ステキな話です‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0007",
+   "off": "0x0365",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「およ？　シャオロンちゃんは、抱き合いたい人がいるのかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0008",
+   "off": "0x03A7",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「お、おりません！　抱き合いたいなど、そんな身の程知らずなこと‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0009",
+   "off": "0x03F3",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「好きな気持ちに、身の程知らずなんてないッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0010",
+   "off": "0x0427",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうだ、そうだ。男も女も、当たってくだけろだぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0011",
+   "off": "0x0461",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そーゆー{given}は、塔の上で抱擁したい人なんていないの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0012",
+   "off": "0x049C",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おお、俺かよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0013",
+   "off": "0x04B4",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 41,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "いるに決まってるだろ#言い伝えなど信じない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0014",
+   "off": "0x04DE",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『い、いるに決まってるだろ！　でも、そんなことは他言するもんじゃねぇな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0015",
+   "off": "0x052C",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「へー、{given}もそんなこと言ったりするんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0016",
+   "off": "0x0559",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おまえ、俺のことバカにしてるな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0017",
+   "off": "0x0583",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「そんなことないよー。なら、その子を誘っていかなくていいの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0018",
+   "off": "0x05C7",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ほっとけ！　俺の勝手だろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0019",
+   "off": "0x05EB",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドサッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0020",
+   "off": "0x05F5",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「きゃあ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0021",
+   "off": "0x0607",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『危ない！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0022",
+   "off": "0x0619",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ガバッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0023",
+   "off": "0x0623",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだ、刀が飛んできたぞ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0024",
+   "off": "0x0647",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「すまねぇ。刃が抜け飛んじまったようだな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0025",
+   "off": "0x0677",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『殺陣の撮影？　気をつけてくれよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0026",
+   "off": "0x06A1",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「ケガがなくてよかった。お嬢ちゃんをかばったのはかっこよかったぜ、ボウズ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0027",
+   "off": "0x06F3",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなのん気な‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0028",
+   "off": "0x070F",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ、俺は男だぜ。そんなくだらない言い伝えにすがるわけねーだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0029",
+   "off": "0x0755",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ふーん、てことは、好きな人がいるのはたしかなんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0030",
+   "off": "0x078F",
+   "ptr": [
+    "0x0192"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『げえ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0031",
+   "off": "0x07A1",
+   "ptr": [
+    "0x0198"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「案外、シャオロンちゃんだったりして」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0032",
+   "off": "0x07CD",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「サカザキさん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0033",
+   "off": "0x07E5",
+   "ptr": [
+    "0x01C8"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ジョーダン、ジョーダン！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0034",
+   "off": "0x0807",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おまえ、滅多なこというなよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0035",
+   "off": "0x082D",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あれ？　{given}、照れてる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV129/0036",
+   "off": "0x084C",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『だから、からかうなーっ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

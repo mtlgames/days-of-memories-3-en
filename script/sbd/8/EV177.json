@@ -1,0 +1,106 @@
+{
+ "file": "8/snr/EV177.sbd",
+ "size": 527,
+ "code_end": "0x0070",
+ "pool_size": 415,
+ "entries": [
+  {
+   "id": "8/EV177/0000",
+   "off": "0x0070",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「大丈夫だよ。僕もロック君も、元気でやってるから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV177/0001",
+   "off": "0x00AC",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「ちゃんと食べてるって。心配しすぎだよ、兄さんは！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV177/0002",
+   "off": "0x00E6",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『アンディ先生、誰と真剣に話してんですか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV177/0003",
+   "off": "0x0118",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「{surname}くん！　いや、なんでもないんだよ。ただ家族とちょっと‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV177/0004",
+   "off": "0x015B",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ロックとか言ってたけど？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV177/0005",
+   "off": "0x017D",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「僕の兄さんは、ロックとも昔から付き合いがあってね。それで、電話するように言われてたのさ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV177/0006",
+   "off": "0x01DD",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ふーん？　ずいぶん、心配症な兄さんだなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

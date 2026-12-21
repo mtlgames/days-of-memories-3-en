@@ -1,0 +1,414 @@
+{
+ "file": "8/snr/EV154.sbd",
+ "size": 1610,
+ "code_end": "0x017D",
+ "pool_size": 1229,
+ "entries": [
+  {
+   "id": "8/EV154/0000",
+   "off": "0x017D",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ゴインゴインゴイン{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0001",
+   "off": "0x0193",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「{given}、なにしてるの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0002",
+   "off": "0x01AE",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『今日一日疲れたから、広間にあるマッサージチェアで癒されてるとこ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0003",
+   "off": "0x01F6",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「{given}‥‥まだ若いのに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0004",
+   "off": "0x0215",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「いい加減、代わらんかい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0005",
+   "off": "0x0237",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「ロバート先生！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0006",
+   "off": "0x024F",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「いい若いモンが、いつまでもそんなもんに座ってるもんやないで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0007",
+   "off": "0x0293",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『先生だって、じゅうぶん若いじゃないですか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0008",
+   "off": "0x02C9",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ユリのこと追っかけ回したり‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0009",
+   "off": "0x02F1",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「そら、ワイは情熱の男やからな！　ユリちゃんのためなら、例え火の中水の中やで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0010",
+   "off": "0x0347",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はわ‥‥スゴい‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0011",
+   "off": "0x0365",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あ、あの、ロバート先生！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0012",
+   "off": "0x0387",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「なんや？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0013",
+   "off": "0x0399",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「その、情熱の秘訣を教えて欲しいんですけど‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0014",
+   "off": "0x03D1",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 49,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "情熱のことなら俺に聞け#俺には財テクを教えて下さい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0015",
+   "off": "0x0403",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『チッチッチ。甘いなはるかチャン』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0016",
+   "off": "0x042B",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「なにが？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0017",
+   "off": "0x043D",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『情熱のことなら、俺に聞いてくれたほうが早いぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0018",
+   "off": "0x0475",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんせ俺は男カルメン‥‥カル男と呼ばれているからな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0019",
+   "off": "0x04B3",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「え？　あ？　そうなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0020",
+   "off": "0x04D3",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「初めて聞いたで、そんなん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0021",
+   "off": "0x04F5",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「でも、カル男って‥‥ただの軽い人みたいだよ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0022",
+   "off": "0x052D",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぐがっ！　ほんとだ！　くそっ。やるな、はるか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0023",
+   "off": "0x0567",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「{given}っておもしろ～い！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0024",
+   "off": "0x0584",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ロバート先生、俺には財テクを教えて下さい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0025",
+   "off": "0x05B6",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「そうは言うてもな‥‥ワイは生まれながらにして高貴なだけやから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0026",
+   "off": "0x05FC",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥親の七光りか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0027",
+   "off": "0x0616",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:19}{c1B}「なんか言うたか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV154/0028",
+   "off": "0x0630",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いえ、なにも‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

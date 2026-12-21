@@ -1,0 +1,498 @@
+{
+ "file": "9/snr/EV140.sbd",
+ "size": 2116,
+ "code_end": "0x01EC",
+ "pool_size": 1624,
+ "entries": [
+  {
+   "id": "9/EV140/0000",
+   "off": "0x01EC",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ねえねえ、このストラップかわいくない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0001",
+   "off": "0x021C",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それって、カウベルだろ。牛がつけてる鈴』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0002",
+   "off": "0x024C",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なるほどな～。牛につける鈴でかうべる、か。勉強になるわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0003",
+   "off": "0x028C",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『わ！　あかりちゃん。どっから湧いて出たんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0004",
+   "off": "0x02C2",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「失礼やな。人をきのこみたいに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0005",
+   "off": "0x02E8",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なあ、姉ちゃん。この鈴買うんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0006",
+   "off": "0x0312",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「え？　それはまだ考え中」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0007",
+   "off": "0x0332",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「なあ、買ったらいいやん。かわいいと思うで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0008",
+   "off": "0x0364",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんで、急にプッシュしてるのかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0009",
+   "off": "0x0390",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「そりゃあ、かわいい陰陽師にぷれじぇんとしたくなるかもしれんやろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0010",
+   "off": "0x03D8",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「どうして、アタシが陰陽師にプレゼントせなならんねん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0011",
+   "off": "0x0416",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『玲奈、口調がうつってるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0012",
+   "off": "0x0438",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「そや！　あんたにぷれじぇんとされてもいいわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0013",
+   "off": "0x046C",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ええ！　僕？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0014",
+   "off": "0x0482",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「それならアタシもプレゼントしてほしいわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0015",
+   "off": "0x04B4",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（持ち金じゃあ、一個しか買えないのに‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0016",
+   "off": "0x04E4",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 39,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "あかりに買ってあげる#玲奈に買ってあげる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0017",
+   "off": "0x050C",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『わかったよ。あかりちゃんに買ってあげる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0018",
+   "off": "0x053C",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ほんまに！？　おおきにおおきに、あんちゃん！　きっといいことが起こるで！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0019",
+   "off": "0x058E",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「陰陽師には恩をうっとかなな～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0020",
+   "off": "0x05B4",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そうだといいけど。今にも玲奈にどやされそうだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0021",
+   "off": "0x05EC",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「大丈夫やって。小さい子を優先させるのはあたりまえやん。な、姉ちゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0022",
+   "off": "0x0638",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「そ、そうね。」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0023",
+   "off": "0x064E",
+   "ptr": [
+    "0x0149"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「ほら、怒っとらんゆうとるやろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0024",
+   "off": "0x0674",
+   "ptr": [
+    "0x014F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ、あかりちゃんの無邪気さがまぶしいよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0025",
+   "off": "0x06A6",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『仕方ないなあ。それじゃあ、玲奈に買ってやるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0026",
+   "off": "0x06DC",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「やっり！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0027",
+   "off": "0x06EE",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だから、玲奈からあかりちゃんにあげたらいい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0028",
+   "off": "0x0722",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:09}{c1B}「おおきに、おおきに。いいお土産ができたわ。さんきゅうべりまっちょや」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0029",
+   "off": "0x076E",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「まだ、あげるとはいってない～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0030",
+   "off": "0x0794",
+   "ptr": [
+    "0x01AD"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あげるだろう。玲奈は、やさしいから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0031",
+   "off": "0x07C0",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ぐっ。わかったわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0032",
+   "off": "0x07DC",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あれ？　色気以外でほめると照れる？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0033",
+   "off": "0x0808",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「うるさーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV140/0034",
+   "off": "0x081E",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ニーソバットは痛いって‥‥！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

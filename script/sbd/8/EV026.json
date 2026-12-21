@@ -1,0 +1,386 @@
+{
+ "file": "8/snr/EV026.sbd",
+ "size": 1377,
+ "code_end": "0x0150",
+ "pool_size": 1041,
+ "entries": [
+  {
+   "id": "8/EV026/0000",
+   "off": "0x0150",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うおおおお、体育の時間だ俺の時間だ！　燃えるぜええええ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0001",
+   "off": "0x0192",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「無駄に叫ぶんじゃないの。暑苦しいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0002",
+   "off": "0x01BE",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだ？　俺の勇姿でも見に来たのかよ、ユリ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0003",
+   "off": "0x01F2",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「バカなこと言って。そんな貧弱な体で、勇姿なんて見せれるわけないッチ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0004",
+   "off": "0x023E",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんだとおお！　俺様の脅威の身体能力を知らないのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0005",
+   "off": "0x027A",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なら、見せてくれる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0006",
+   "off": "0x0298",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 13,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "格闘だ#体操だ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0007",
+   "off": "0x02A6",
+   "ptr": [
+    "0x007D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『よーし、いい度胸だ。俺とバトルするか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0008",
+   "off": "0x02D6",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「極限流の娘に勝つ気？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0009",
+   "off": "0x02F4",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『当然だ。俺は男だぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0010",
+   "off": "0x0310",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「なら、遠慮はいらないね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0011",
+   "off": "0x0332",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ユリちょう回し蹴り！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0012",
+   "off": "0x0350",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドッカーン☆{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0013",
+   "off": "0x0360",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぎゃああああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0014",
+   "off": "0x0376",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥い、いきなり技をかけるやつがいるか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0015",
+   "off": "0x03A8",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「女の子をなめるから、痛い目みるんだよ～ん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0016",
+   "off": "0x03DA",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『その前に、準備体操だ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0017",
+   "off": "0x03F8",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「あはは！　手伝ってあげよっか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0018",
+   "off": "0x0420",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いらんわ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0019",
+   "off": "0x0434",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「じゃ、アタシも柔軟するから、手伝ってよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0020",
+   "off": "0x0464",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0021",
+   "off": "0x0474",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「もっと押しても大丈夫だよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0022",
+   "off": "0x0496",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥おまえ、やわらかい体だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0023",
+   "off": "0x04BC",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「これぐらい普通ッチ。{given}もやる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0024",
+   "off": "0x04E3",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いや、俺はいいって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0025",
+   "off": "0x04FF",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ガチガチなんでしょー。だめだよ？　いざというとき動けないんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV026/0026",
+   "off": "0x0549",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『う、うるせぇ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "file": "8/snr/EV168.sbd",
+ "size": 1058,
+ "code_end": "0x00D2",
+ "pool_size": 848,
+ "entries": [
+  {
+   "id": "8/EV168/0000",
+   "off": "0x00D2",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はあ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0001",
+   "off": "0x00E4",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『どうした、深いぞ、ため息が』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0002",
+   "off": "0x0108",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「庵様‥‥今日もそっけなかった‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0003",
+   "off": "0x0132",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『う、うーん‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0004",
+   "off": "0x014A",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 47,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "そこが八神のいいところ#もうあきらめたほうが‥‥",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0005",
+   "off": "0x017A",
+   "ptr": [
+    "0x0068"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そこが八神のいいところじゃねえの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0006",
+   "off": "0x01A6",
+   "ptr": [
+    "0x006E"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『笑顔を安売りしない、誰にでも冷たい、ある意味平等なヤローじゃん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0007",
+   "off": "0x01EE",
+   "ptr": [
+    "0x007D"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「そ、そっか‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0008",
+   "off": "0x0208",
+   "ptr": [
+    "0x0083"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『認めたくないけど、あいつかっこいーなって思うこと多いしな、実際』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0009",
+   "off": "0x0250",
+   "ptr": [
+    "0x0089"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「{given}でもそう思うの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0010",
+   "off": "0x026D",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まーなー。モテ期を迎えるためには、モテ男を観察するのが一番だし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0011",
+   "off": "0x02B5",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あはは！　{given}って努力家だね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0012",
+   "off": "0x02DA",
+   "ptr": [
+    "0x00B1"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『もうあきらめたほうがいいんじゃねえの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0013",
+   "off": "0x030A",
+   "ptr": [
+    "0x00B7"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「‥‥やっぱり、私なんかじゃダメなのかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0014",
+   "off": "0x033E",
+   "ptr": [
+    "0x00BD"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そういうわけじゃないけどさ、八神ってなんつーか‥‥誰にも心開かなそうっていうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0015",
+   "off": "0x0396",
+   "ptr": [
+    "0x00C3"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「でも‥‥あきらめきれないよ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0016",
+   "off": "0x03BE",
+   "ptr": [
+    "0x00C9"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV168/0017",
+   "off": "0x03D0",
+   "ptr": [
+    "0x00CF"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（こういうとき、いい言葉かけられるのがモテるヤツなんだろうな‥‥チクショウ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

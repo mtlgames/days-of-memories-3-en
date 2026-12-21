@@ -1,0 +1,568 @@
+{
+ "file": "9/snr/EV166.sbd",
+ "size": 2522,
+ "code_end": "0x0210",
+ "pool_size": 1994,
+ "entries": [
+  {
+   "id": "9/EV166/0000",
+   "off": "0x0210",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おお‥‥あそこの巨大ツリーがなくなってる』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0001",
+   "off": "0x0242",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いったい誰が買ったんだろう、あんなバカでかいクリスマスツリー‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0002",
+   "off": "0x028C",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「わたくしですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0003",
+   "off": "0x02A4",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なるほど‥‥納得』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0004",
+   "off": "0x02BE",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「憧れのお品だったのかしら。わたくしにはちょっとしたアクセサリーのようなものだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0005",
+   "off": "0x0318",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うーん。こういう発言が許されるのはローズくらいだろうな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0006",
+   "off": "0x0358",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ねえねえ、あそこのクリスマスツリーがなくなっちゃってるよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0007",
+   "off": "0x039C",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「帰り道にあれを眺めるのがアテナの日課だったのに‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0008",
+   "off": "0x03D8",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『子どもか、あんたは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0009",
+   "off": "0x03F4",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あら、ごめんあそばせ。あれはわたくしが買い取りましたの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0010",
+   "off": "0x0434",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「庶民の楽しみを奪ってしまって申し訳ないですわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0011",
+   "off": "0x046C",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ううう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0012",
+   "off": "0x0480",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（なんだか、かわいそうになってきたな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0013",
+   "off": "0x04AC",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 55,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ツリーを譲ってもらえないか交渉#ほかのツリーをプレゼント",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0014",
+   "off": "0x04E4",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ねえ、そのツリー、よかったら譲ってあげられないかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0015",
+   "off": "0x0520",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「は！？　そんなのムリに決まっているでしょう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0016",
+   "off": "0x0556",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『でも、ちょっとしたアクセサリーみたいなものなんでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0017",
+   "off": "0x0598",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そうは言いましたけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0018",
+   "off": "0x05BA",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そうですわ。そんな大きなもの、もらっても飾る場所がないでしょう？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0019",
+   "off": "0x0604",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0020",
+   "off": "0x0614",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ほら、ごらんなさい！　しょせん、あなた方には過ぎた代物なんですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0021",
+   "off": "0x065E",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「大丈夫だよー。天空の宮殿に飾るから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0022",
+   "off": "0x068A",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「天空の宮殿！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0023",
+   "off": "0x06A2",
+   "ptr": [
+    "0x014C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『またおかしなことを言い出して‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0024",
+   "off": "0x06CC",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥あなたもそれなりの財産をお持ちのようですわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0025",
+   "off": "0x0706",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そんな人間に恵むツリーはありませんわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0026",
+   "off": "0x0734",
+   "ptr": [
+    "0x016D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「あ‥‥クリスマスツリー‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0027",
+   "off": "0x0758",
+   "ptr": [
+    "0x0173"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ヘンな見栄を張るからだよ、アテナちゃん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0028",
+   "off": "0x0788",
+   "ptr": [
+    "0x0179"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ウソじゃないのにー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0029",
+   "off": "0x07A4",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ、僕からツリーをプレゼントしてあげようかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0030",
+   "off": "0x07DE",
+   "ptr": [
+    "0x01B3"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ホント！？　やったー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0031",
+   "off": "0x07FE",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、でも、そんなに高いのはムリだからね。小さいやつにしてよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0032",
+   "off": "0x0842",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「うん！　じゃあ、さっそく見てくるね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0033",
+   "off": "0x0870",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}タッタッタ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0034",
+   "off": "0x0882",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『スキップしながらオモチャ屋に入って行った‥‥よっぽどうれしかったんだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0035",
+   "off": "0x08D2",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どんなツリーを持ってくるのか、ちょっと楽しみかも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0036",
+   "off": "0x090C",
+   "ptr": [
+    "0x01F2"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「お待たせー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0037",
+   "off": "0x0920",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はいはい。どんなツリーを持ってきたのかな‥‥って、えらく茶色いツリーだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0038",
+   "off": "0x0972",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「クリスマス限定・チョコレートツリーだよ！　かわいいよねー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV166/0039",
+   "off": "0x09B6",
+   "ptr": [
+    "0x020D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『色気より食い気なわけね‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "file": "8/snr/EV054.sbd",
+ "size": 502,
+ "code_end": "0x008E",
+ "pool_size": 360,
+ "entries": [
+  {
+   "id": "8/EV054/0000",
+   "off": "0x008E",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「はぁ～、たまんないわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV054/0001",
+   "off": "0x00AE",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『は？　なにが？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV054/0002",
+   "off": "0x00C6",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「京都よ、京都。素晴らしいわ。もうここはわたしの町同然ね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV054/0003",
+   "off": "0x0108",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんで舞のものになるんだよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV054/0004",
+   "off": "0x012E",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「京都は和の町よ。わたしにピッタリじゃない！　ねぇ、ガイドさんもそう思うでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV054/0005",
+   "off": "0x0186",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「そ、そうですね‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV054/0006",
+   "off": "0x01A4",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『正直に言ったほうが本人のためですよ、ガイドさん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV054/0007",
+   "off": "0x01DC",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なんですってー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,820 @@
+{
+ "file": "7/snr/EV020.sbd",
+ "size": 3111,
+ "code_end": "0x02B2",
+ "pool_size": 2421,
+ "entries": [
+  {
+   "id": "7/EV020/0000",
+   "off": "0x02B2",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「世界中の女性を美しく彩るトップデザイナー、アッシュ・クリムゾンが」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0001",
+   "off": "0x02FC",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「今日はデザイナー以外の才能を披露してあげようかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0002",
+   "off": "0x0338",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『大事な話があるからって来てやったのに、なんだそれは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0003",
+   "off": "0x0374",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「早くお菓子くれにゃ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0004",
+   "off": "0x0392",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘルはお菓子で釣ったのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0005",
+   "off": "0x03BA",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「待っていなさい。ベイビーたち」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0006",
+   "off": "0x03E0",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「今、ボクの華麗な歌声でお腹いっぱいにしてあげるからね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0007",
+   "off": "0x041E",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「お腹いっぱいに食わせてくれるのかにゃ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0008",
+   "off": "0x044E",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「待ちきれな～い」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0009",
+   "off": "0x0466",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「そうかい。そうかい。そんなにボクがほしいのかい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0010",
+   "off": "0x049E",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ベイビーたちはほしがりだね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0011",
+   "off": "0x04C2",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おい、複数形にするな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0012",
+   "off": "0x04E0",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『第一おまえら、話がかみ合ってないぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0013",
+   "off": "0x050C",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「いやだねえ。{given}はモテモテのボクに嫉妬しているね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0014",
+   "off": "0x0547",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「男の嫉妬はみにくいよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0015",
+   "off": "0x0565",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アッシュは人をイラつかせる天才だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0016",
+   "off": "0x0591",
+   "ptr": [
+    "0x00DF"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「天才だなんて。そこまでホメてくれるとは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0017",
+   "off": "0x05C1",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 64,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「これでボクの歌は天才ボーカリストの{given}にも認められたわけだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0018",
+   "off": "0x0602",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「天才が認める天才！　はあ、ボクは罪な男だね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0019",
+   "off": "0x0636",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まだ歌ってないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0020",
+   "off": "0x0652",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「みなまで言うな。天才とはそういうものだろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0021",
+   "off": "0x0686",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「お腹空いた～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0022",
+   "off": "0x069C",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「‥‥食わせないと暴れるにょ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0023",
+   "off": "0x06C0",
+   "ptr": [
+    "0x011B"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「それじゃ、ボクはこのことを校内新聞のインタビューで話してくるから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0024",
+   "off": "0x070A",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おい！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0025",
+   "off": "0x071A",
+   "ptr": [
+    "0x0127"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「どっちでもいいから何か食わせろい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0026",
+   "off": "0x0746",
+   "ptr": [
+    "0x012D"
+   ],
+   "raw_len": 37,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "アンヘルにおごる#アッシュを追いかける",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0027",
+   "off": "0x076C",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいぜ。おごるよ、アンヘル』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0028",
+   "off": "0x0790",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ほんとかにゃ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0029",
+   "off": "0x07A8",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ。なんか俺も疲れたから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0030",
+   "off": "0x07CC",
+   "ptr": [
+    "0x0179"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「なんで？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0031",
+   "off": "0x07DE",
+   "ptr": [
+    "0x017F"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘルはアッシュといても疲れないのか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0032",
+   "off": "0x0810",
+   "ptr": [
+    "0x0185"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アッシュ？　いたっけ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0033",
+   "off": "0x082E",
+   "ptr": [
+    "0x018B"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥いや、いい。食堂行こう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0034",
+   "off": "0x0852",
+   "ptr": [
+    "0x019A"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「じゃあ、ジャムパン５個」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0035",
+   "off": "0x0872",
+   "ptr": [
+    "0x01A0"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『糖尿病になるからやめとけ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0036",
+   "off": "0x0894",
+   "ptr": [
+    "0x01AF"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ケチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0037",
+   "off": "0x08A4",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}「おい、待てよ。アッシュ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0038",
+   "off": "0x08C4",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「なんだい、{given}。まだホメ足りないのかい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0039",
+   "off": "0x08F3",
+   "ptr": [
+    "0x01E9"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんで、急に歌なんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0040",
+   "off": "0x0913",
+   "ptr": [
+    "0x01EF"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「今度、ボクのデザインした服をボクが着るショーをやるんだけど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0041",
+   "off": "0x0957",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ついでに歌も歌おうかと思ってね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0042",
+   "off": "0x097F",
+   "ptr": [
+    "0x01FB"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それなら、ちゃんと聴いてやるからちゃんと歌え』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0043",
+   "off": "0x09B5",
+   "ptr": [
+    "0x0201"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ただしボイストレーニングしないと素人が急にやっても恥かくだけだぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0044",
+   "off": "0x09FF",
+   "ptr": [
+    "0x0207"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「{given}の個人レッスンを受けられるってのかい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0045",
+   "off": "0x0A30",
+   "ptr": [
+    "0x020D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「そりゃあ、なによりだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0046",
+   "off": "0x0A4E",
+   "ptr": [
+    "0x0213"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『だから、俺がホメたなんていう妙なガセは流すな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0047",
+   "off": "0x0A84",
+   "ptr": [
+    "0x0222"
+   ],
+   "raw_len": 50,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「わ、わかったよ。{given}、そんな怖い顔するなって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0048",
+   "off": "0x0AB7",
+   "ptr": [
+    "0x0237"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「腹、減ったにゃ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0049",
+   "off": "0x0AD3",
+   "ptr": [
+    "0x024C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『わ、アンヘルが暴れ出した』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0050",
+   "off": "0x0AF5",
+   "ptr": [
+    "0x025B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「それじゃあ、ボクはこれで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0051",
+   "off": "0x0B17",
+   "ptr": [
+    "0x0261"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『おい逃げるな。お菓子持ってるんだろ。出せ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0052",
+   "off": "0x0B49",
+   "ptr": [
+    "0x0267"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『スタジオを壊されたら、お前も壊すぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0053",
+   "off": "0x0B75",
+   "ptr": [
+    "0x027F"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「しょーがないなぁー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0054",
+   "off": "0x0B91",
+   "ptr": [
+    "0x029D"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘル、ほらお菓子だ。少し落ち着け』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0055",
+   "off": "0x0BBF",
+   "ptr": [
+    "0x02A3"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「わかったにゃ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0056",
+   "off": "0x0BD5",
+   "ptr": [
+    "0x02A9"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんとかアンヘルを破壊行動に移らせずにすませられたか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV020/0057",
+   "off": "0x0C13",
+   "ptr": [
+    "0x02AF"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（‥‥疲れた）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

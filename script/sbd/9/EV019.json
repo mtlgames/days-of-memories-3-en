@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV019.sbd",
+ "size": 164,
+ "code_end": "0x0034",
+ "pool_size": 112,
+ "entries": [
+  {
+   "id": "9/EV019/0000",
+   "off": "0x0034",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あれ、誰もいないや‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV019/0001",
+   "off": "0x0054",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ブルルッ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV019/0002",
+   "off": "0x0066",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ううっ、なんか寒いな。人がいないと熱がないからか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

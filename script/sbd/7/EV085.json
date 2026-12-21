@@ -1,0 +1,120 @@
+{
+ "file": "7/snr/EV085.sbd",
+ "size": 577,
+ "code_end": "0x00A9",
+ "pool_size": 408,
+ "entries": [
+  {
+   "id": "7/EV085/0000",
+   "off": "0x00A9",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:08}{c1B}「と、いうことで６日目はあの有名な法曜寺ですわっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV085/0001",
+   "off": "0x00E3",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃ～ん。もう修学旅行も終盤だよー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV085/0002",
+   "off": "0x0110",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『やっと日常に戻れるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV085/0003",
+   "off": "0x012E",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ひょっとして、アタシとの旅行にアキアキしてた？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV085/0004",
+   "off": "0x0166",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あきあきというよりは、ぐったりだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV085/0005",
+   "off": "0x0190",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「情けないにゃー。みんなは、旅先でのロマンスを楽しんでるとゆーのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV085/0006",
+   "off": "0x01DA",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ロマンスって何だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV085/0007",
+   "off": "0x01F6",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 74,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「しかたないから、アタシが{given}ちゃんのロマンスになってあげようかにゃ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

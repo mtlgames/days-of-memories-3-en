@@ -1,0 +1,498 @@
+{
+ "file": "8/snr/EV102.sbd",
+ "size": 2117,
+ "code_end": "0x01B3",
+ "pool_size": 1682,
+ "entries": [
+  {
+   "id": "8/EV102/0000",
+   "off": "0x01B3",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『修学旅行でこんなところに来れるとはな！　ああ～、キレイだな舞妓は～ん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0001",
+   "off": "0x0201",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「鼻の下伸ばして、みっともないわね。そんなに好きなら、着替えてあげてもいいわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0002",
+   "off": "0x0257",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ？　どういうこと？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0003",
+   "off": "0x0275",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「今は修学旅行シーズンだから、舞妓体験イベントをやってるのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0004",
+   "off": "0x02B9",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おおお！　それはすごいサービスじゃないか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0005",
+   "off": "0x02ED",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 78,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ほほほ。役得ねぇ、{given}君。わたしの舞妓姿なんて、なかなか見れないんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0006",
+   "off": "0x033C",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺のために着てくれるのか！　ありがとう、シャオロン！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0007",
+   "off": "0x037A",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「‥‥え？　わたしよ、わたしが着るって言ってるのよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0008",
+   "off": "0x03B6",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ、舞だけ？　シャオロンは？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0009",
+   "off": "0x03DC",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「私などが着ても‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0010",
+   "off": "0x03F8",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なによ！　わたしだけじゃ不満だって言うのぉ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0011",
+   "off": "0x0430",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 13,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "不満だ#満足だ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0012",
+   "off": "0x043E",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ああ、不満だ。舞よりシャオロンの舞妓姿が、見たい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0013",
+   "off": "0x0478",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 20,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「{given}さま‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0014",
+   "off": "0x048D",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「よ、よくも言ったわねぇ。乙女の心をズタズタに傷つけて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0015",
+   "off": "0x04CF",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なにがズタズタだ。防弾ガラスのハートのくせに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0016",
+   "off": "0x0505",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ひどーーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0017",
+   "off": "0x051B",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「あの、私は着れませんから。どうぞ、不知火さんが着てください」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0018",
+   "off": "0x055F",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ええー、シャオロン着ないのかよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0019",
+   "off": "0x0587",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「じゃあ、{given}君がここにいる意味もないわね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0020",
+   "off": "0x05B6",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「わたしたちはふたりで祗園を楽しんでくるから、今日は別行動！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0021",
+   "off": "0x05FA",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「行きましょう、シャオロン！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0022",
+   "off": "0x061E",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「あ、あの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0023",
+   "off": "0x0634",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『待てコラ！　‥‥あいつら、本当に置いていきやがった！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0024",
+   "off": "0x0672",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「がっはっは。みっともねぇなぁ。どれ、俺が酒でもおごってやろうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0025",
+   "off": "0x06BA",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『い、いつの間に！？　酒なんて飲めませんよぉ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0026",
+   "off": "0x06F0",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いえ‥‥満足です。十分でございます』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0027",
+   "off": "0x071C",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「よろしい。{given}君、特別だからね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0028",
+   "off": "0x0741",
+   "ptr": [
+    "0x0180"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「よかったですね、{given}さま」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0029",
+   "off": "0x0760",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ま、まぁな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0030",
+   "off": "0x0778",
+   "ptr": [
+    "0x0198"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「どう？　{given}君、似合ってる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0031",
+   "off": "0x079B",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そ、そうだな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0032",
+   "off": "0x07B5",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「もー、はっきり言ってよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0033",
+   "off": "0x07D7",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（舞が着ると、目のやり場に困るんだよな‥‥ちくしょう）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV102/0034",
+   "off": "0x0813",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「赤くなってないで、ちゃんとこっち見てよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

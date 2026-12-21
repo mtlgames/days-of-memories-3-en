@@ -1,0 +1,498 @@
+{
+ "file": "7/snr/EV026.sbd",
+ "size": 2035,
+ "code_end": "0x018F",
+ "pool_size": 1636,
+ "entries": [
+  {
+   "id": "7/EV026/0000",
+   "off": "0x018F",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ー。そんな日陰で寝て、またサボろうって魂胆かにゃ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0001",
+   "off": "0x01CC",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺だけじゃないだろう、サボってるのは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0002",
+   "off": "0x01FA",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「‥‥何か用かよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0003",
+   "off": "0x0212",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「Ｋ´‥‥。アンタは会話に入ってくんな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0004",
+   "off": "0x0242",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「話しかけてきたのはそっちだろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0005",
+   "off": "0x0268",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アッチ行け、しっしっ！　アタシはアンタなんかに話しかけてなーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0006",
+   "off": "0x02B2",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（しまった‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0007",
+   "off": "0x02C8",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、なんでもない、Ｋ´』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0008",
+   "off": "0x02EA",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「チッ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0009",
+   "off": "0x02FC",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「なにさ、あのえらそうな態度。ムカつくーっ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0010",
+   "off": "0x032E",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ずいぶん嫌ってるんだな、Ｋ´のこと』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0011",
+   "off": "0x035A",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あいつの見下した態度が腹立つの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0012",
+   "off": "0x0384",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「サッカーのことも、子どもの遊びっていったんだよ？　あんにゃろ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0013",
+   "off": "0x03CC",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まぁ、この学校には「オレ様」な態度のヤツが多いけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0014",
+   "off": "0x0408",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃんは違うでしょん？　オレ様っつーより、どーでもいいって感じ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0015",
+   "off": "0x0451",
+   "ptr": [
+    "0x00D6"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そうかもな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0016",
+   "off": "0x0465",
+   "ptr": [
+    "0x00DC"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ミュージシャンとしては、カリスマ性に欠けるかにゃ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0017",
+   "off": "0x04A1",
+   "ptr": [
+    "0x00E2"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥それは、身に付けようとして付くものじゃないし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0018",
+   "off": "0x04DB",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 60,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そこが、{given}ちゃんのからかいやすいところなんだけどねー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0019",
+   "off": "0x0518",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺は、からかわれてるのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0020",
+   "off": "0x053A",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 33,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "Ｋ´とも仲良くしろ#もうからかうな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0021",
+   "off": "0x055C",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『Ｋ´にもその調子であたればいいじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0022",
+   "off": "0x058E",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「なんでアタシが、あんなヤツの相手しなくちゃなんないの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0023",
+   "off": "0x05CE",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『毛嫌いしてるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0024",
+   "off": "0x05E6",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アイツが先にアタシのことをキラったの！　ゼッタイ話しかけたりしてやんなーい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0025",
+   "off": "0x063A",
+   "ptr": [
+    "0x0137"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まぁ、その方がＫ´も助かるだろう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0026",
+   "off": "0x0664",
+   "ptr": [
+    "0x013D"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ソレどーゆー意味？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0027",
+   "off": "0x0680",
+   "ptr": [
+    "0x0143"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『アンヘルのノリについていけるヤツなんて、あまりいないだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0028",
+   "off": "0x06C2",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺にもあまりかまうなよ。恥ずかしいから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0029",
+   "off": "0x06F2",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「恥ずかしいって、どーゆーこと！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0030",
+   "off": "0x071A",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いちいち過激なんだよ、アンヘルは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0031",
+   "off": "0x0744",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そんなこという{given}ちゃんは、こーしてやる！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0032",
+   "off": "0x0775",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『うわっ。どこさわってんだ、バカ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0033",
+   "off": "0x079F",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ったく、この学校にはワガママなお子様が多いんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV026/0034",
+   "off": "0x07DB",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どっちがだ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

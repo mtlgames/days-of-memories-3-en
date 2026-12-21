@@ -1,0 +1,316 @@
+{
+ "file": "7/snr/EV031.sbd",
+ "size": 1311,
+ "code_end": "0x0123",
+ "pool_size": 1020,
+ "entries": [
+  {
+   "id": "7/EV031/0000",
+   "off": "0x0123",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ん？　あそこにいるのは、神鷺？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0001",
+   "off": "0x014B",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あっ{surname}君！　なにしてるのー！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0002",
+   "off": "0x0172",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ちょっとブラブラしてただけだけど‥‥神鷺こそ、なにしてるんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0003",
+   "off": "0x01BA",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「オナカ空いちゃったから、ちょっと間食」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0004",
+   "off": "0x01E8",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（間食‥‥丼が３つカラだが‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0005",
+   "off": "0x020E",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あわわわ‥‥っ、や、やっぱり食べ過ぎ、かなぁ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0006",
+   "off": "0x0246",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "そうかもな#いいんじゃない？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0007",
+   "off": "0x0262",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『たしかにそうかもな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0008",
+   "off": "0x027E",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「や、やっぱり女の子は小食のほうがかわいいのかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0009",
+   "off": "0x02BA",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どうだろう。大食いには大食いの可愛さがあるんじゃないか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0010",
+   "off": "0x02FC",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「エヘヘ！　そっか！　ありがとう{surname}君！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0011",
+   "off": "0x0329",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『それに神鷺には、人の言うことを素直に信じる良さがあるし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0012",
+   "off": "0x0369",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「もう、{surname}君ったら！　こうなったらなにかオゴっちゃうよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0013",
+   "off": "0x03A8",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、じゃあ俺はあんみつで』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0014",
+   "off": "0x03CA",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「りょーかいっ！　買ってくるから、ちょっと待っててね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0015",
+   "off": "0x0408",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ダッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0016",
+   "off": "0x0410",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ついさっきまで食ってたのに、よく走れるな‥‥）　{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0017",
+   "off": "0x0448",
+   "ptr": [
+    "0x00F9"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いいんじゃない？　神鷺の自由だろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0018",
+   "off": "0x0472",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あ、うん、そうだよね。{surname}君には関係なかったね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0019",
+   "off": "0x04A7",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え、いや‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0020",
+   "off": "0x04BD",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（そういうつもりじゃなかったんだが‥‥冷たかったのか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV031/0021",
+   "off": "0x04F9",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（他人に興味持つって、難しいな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "file": "9/snr/EV008.sbd",
+ "size": 1699,
+ "code_end": "0x0165",
+ "pool_size": 1342,
+ "entries": [
+  {
+   "id": "9/EV008/0000",
+   "off": "0x0165",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『すみませーん。アゲアゲシューマイくださーい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0001",
+   "off": "0x0199",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥え、売り切れ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0002",
+   "off": "0x01B5",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「すまない、{surname}。私のせいなんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0003",
+   "off": "0x01DA",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「本日のアゲアゲシューマイは、私が買い占めてしまった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0004",
+   "off": "0x0216",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はっ！？　アーデルハイドってそんなに大食いだっけ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0005",
+   "off": "0x0254",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「いや、それが‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0006",
+   "off": "0x026E",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「んまーい♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0007",
+   "off": "0x0282",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『玲奈‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0008",
+   "off": "0x0294",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「彼女の食べっぷりを見ていると、どこまで行けるのか興味が出て、つい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0009",
+   "off": "0x02E2",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ごめんねー。オナカすいててさー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0010",
+   "off": "0x030A",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なに餌付けされてんだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0011",
+   "off": "0x032A",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 29,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "僕にも分けろ#それでも女の子か",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0012",
+   "off": "0x0348",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕もアゲアゲシューマイ食べたかったんだぞ！　ひとつ分けろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0013",
+   "off": "0x038C",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ダメダメ。これはアタシがアデルくんにもらったプレゼントなんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0014",
+   "off": "0x03D6",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「責任もって、アタシが平らげないとね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0015",
+   "off": "0x0404",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『くそー‥‥いいやもう、アイスでも食べて気を紛らわせよう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0016",
+   "off": "0x0444",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「すまない{surname}、それも私が買い占めてしまった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0017",
+   "off": "0x0475",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「悪いねー。デザートまで用意してもらっちゃって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0018",
+   "off": "0x04AB",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おいぃ！　明らかに食べすぎだろ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0019",
+   "off": "0x04D5",
+   "ptr": [
+    "0x0105"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それでも女の子か？　そんなに揚げ物食べたら太るぞ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0020",
+   "off": "0x0513",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「う‥‥だ、大丈夫だよ！　後でいっぱい運動するんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0021",
+   "off": "0x0551",
+   "ptr": [
+    "0x011A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アーデルハイドも、玲奈を使って遊ぶなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0022",
+   "off": "0x0581",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そんなつもりでは‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0023",
+   "off": "0x059F",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「私はそこまで腹に入らないからな。彼女の食べっぷりに少々憧れを抱いてしまうのだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0024",
+   "off": "0x05F5",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「へー。たくさん食べる女の子が好きなの？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0025",
+   "off": "0x0625",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そうだな。元気があって私は好きだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0026",
+   "off": "0x064F",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「えへへー。そっかー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV008/0027",
+   "off": "0x066B",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（玲奈を口説くときは食料を用意すれば十分だな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

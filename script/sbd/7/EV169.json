@@ -1,0 +1,582 @@
+{
+ "file": "7/snr/EV169.sbd",
+ "size": 2361,
+ "code_end": "0x02A3",
+ "pool_size": 1686,
+ "entries": [
+  {
+   "id": "7/EV169/0000",
+   "off": "0x02A3",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『何度も寺に来ると、さすがに飽きるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0001",
+   "off": "0x02CF",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『同じ班のふたりは無口だし‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0002",
+   "off": "0x02F5",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「クーラだって、お寺なんか興味ないもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0003",
+   "off": "0x0323",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ここで騒いだら怒られんじゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0004",
+   "off": "0x0349",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『普段は勝手に騒ぐくせに‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0005",
+   "off": "0x036D",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『このままここにいても気が滅入るし、七重塔の方に行こう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0006",
+   "off": "0x03AB",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「うん！　塔はデートスポットで有名なんだって！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0007",
+   "off": "0x03E1",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「でも、近くで映画の撮影やってるらしーよ？　そっち見たくない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0008",
+   "off": "0x0427",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「デートスポットがいーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0009",
+   "off": "0x0449",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「イイ男が見たい～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0010",
+   "off": "0x0465",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『またケンカか‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0011",
+   "off": "0x047F",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "クーラに従う#アンヘルに従う",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0012",
+   "off": "0x049B",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『塔に行ってみたいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0013",
+   "off": "0x04B7",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ワーイ！　やった、やった」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0014",
+   "off": "0x04D9",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「エェ～？　つまんないなー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0015",
+   "off": "0x04FB",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「そこにはね、男の子と女の子が抱き合ったら、しあわせが訪れるって話があるんだよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0016",
+   "off": "0x0551",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥ふーん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0017",
+   "off": "0x0565",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「そんな話信じて、ガキんちょだな～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0018",
+   "off": "0x058F",
+   "ptr": [
+    "0x0152"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「何よ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0019",
+   "off": "0x05A1",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ドンッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0020",
+   "off": "0x05AD",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「いたっ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0021",
+   "off": "0x05BD",
+   "ptr": [
+    "0x0188"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ヒヤッ！　‥‥ちょっと、急に押さないでよ、{given}ちゃん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0022",
+   "off": "0x05F8",
+   "ptr": [
+    "0x018E"
+   ],
+   "raw_len": 89,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『抱き合ったふたりはしあわせになるんだろ？　ふたりがしあわせになればいいじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0023",
+   "off": "0x0652",
+   "ptr": [
+    "0x01A6"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「そ、そんなの‥‥男の子との話だもん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0024",
+   "off": "0x0680",
+   "ptr": [
+    "0x01AC"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『これで、神様が仲直りさせてくれるかもしれないな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0025",
+   "off": "0x06B8",
+   "ptr": [
+    "0x01B2"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「{given}ちゃん、恥ずかしいことするなー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0026",
+   "off": "0x06E3",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『撮影を見れるチャンスもないし、見学しよう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0027",
+   "off": "0x0715",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ウヒヒ！　イイ男見まくるぞ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0028",
+   "off": "0x073B",
+   "ptr": [
+    "0x01FE"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ブーッ。昔の映画なんて、つまんなーい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0029",
+   "off": "0x0769",
+   "ptr": [
+    "0x020A"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『お‥‥殺陣のシーンか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0030",
+   "off": "0x0787",
+   "ptr": [
+    "0x022B"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0E}{c1B}「おまえまで地獄に堕ちる必要はないんだぜ、右京」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0031",
+   "off": "0x07BD",
+   "ptr": [
+    "0x0231"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0F}{c1B}「俺の邪魔をするなら、殺ス」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0032",
+   "off": "0x07DF",
+   "ptr": [
+    "0x0237"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:33}{c1B}「‥‥かまわ‥‥ぬ‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0033",
+   "off": "0x07FD",
+   "ptr": [
+    "0x023D"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}キンッ！　ガチンッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0034",
+   "off": "0x0815",
+   "ptr": [
+    "0x0264"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「キャ～！　イイ男が増えてる～。なんか儚げ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0035",
+   "off": "0x0849",
+   "ptr": [
+    "0x026A"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『さわぐとまた怒られるぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0036",
+   "off": "0x0869",
+   "ptr": [
+    "0x0288"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「チャンバラなんか、つまんなーい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0037",
+   "off": "0x0891",
+   "ptr": [
+    "0x028E"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「アンタも、男の趣味を改めなさいよ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0038",
+   "off": "0x08BD",
+   "ptr": [
+    "0x0294"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「わかんないもーん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0039",
+   "off": "0x08D7",
+   "ptr": [
+    "0x029A"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ほらほら、あの筋肉とか、スゴイじゃん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV169/0040",
+   "off": "0x0907",
+   "ptr": [
+    "0x02A0"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥なんだよ、仲良く見学してるじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

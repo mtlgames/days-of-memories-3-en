@@ -1,0 +1,428 @@
+{
+ "file": "7/snr/EV194.sbd",
+ "size": 1738,
+ "code_end": "0x01D7",
+ "pool_size": 1267,
+ "entries": [
+  {
+   "id": "7/EV194/0000",
+   "off": "0x01D7",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あああああの！　ナコルルさんっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0001",
+   "off": "0x0201",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「その清楚さの秘訣を教えてくださいっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0002",
+   "off": "0x022F",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「清楚‥‥ですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0003",
+   "off": "0x0249",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「なんだかんだで男性ってナコルルさんみたいな人に弱いと思うんですっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0004",
+   "off": "0x0295",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ぜひ、レクチャーをっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0005",
+   "off": "0x02B5",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なにしてるんだ、神鷺‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0006",
+   "off": "0x02D7",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「なにって、勉強だよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0007",
+   "off": "0x02F5",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あのなぁ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0008",
+   "off": "0x030B",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 49,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "ナコルルさん困ってるだろ#清楚がいいとは限らないぞ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0009",
+   "off": "0x033D",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そのへんにしとけ神鷺。ナコルルさん困ってるだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0010",
+   "off": "0x0375",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うう‥‥でも‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0011",
+   "off": "0x038F",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「ごめんなさい。姉様は今忙しいんです‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0012",
+   "off": "0x03BF",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「申し訳ございません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0013",
+   "off": "0x03DB",
+   "ptr": [
+    "0x00EC"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「そういうわけなので、なにかあったらリムルルに遠慮なく言って下さいね。私はこれで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0014",
+   "off": "0x0433",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「うう、行っちゃった‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0015",
+   "off": "0x0453",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「私で良かったら、お相手しますよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0016",
+   "off": "0x047D",
+   "ptr": [
+    "0x0125"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「そっか‥‥せっかくだから、妹属性を学ばせてもらおうかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0017",
+   "off": "0x04C1",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0D}{c1B}「いもうとぞくせい‥‥？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0018",
+   "off": "0x04E1",
+   "ptr": [
+    "0x0131"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『君は知らなくていい言葉だよ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0019",
+   "off": "0x0509",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『まてまて神鷺。清楚がいいとは限らないぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0020",
+   "off": "0x0539",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0021",
+   "off": "0x0547",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『元気いっぱいの女の子がいいって男も多いぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0022",
+   "off": "0x0579",
+   "ptr": [
+    "0x0180"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ほっほほほほほほほほほんと！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0023",
+   "off": "0x05A1",
+   "ptr": [
+    "0x0186"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0024",
+   "off": "0x05AF",
+   "ptr": [
+    "0x019E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「なんだー！　やったー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0025",
+   "off": "0x05CF",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「なんだかわかりませんが‥‥解決したようで良かったです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0026",
+   "off": "0x060D",
+   "ptr": [
+    "0x01BC"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「それでは、私は急ぎますので」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0027",
+   "off": "0x0631",
+   "ptr": [
+    "0x01C2"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はーい！　ありがとうございます！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0028",
+   "off": "0x065B",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 58,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「今日は{surname}君のおかげでいい夢見れそう！　るるんるん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV194/0029",
+   "off": "0x0696",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（単純な女の子が好きな男も多いと思うぞ、神鷺）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

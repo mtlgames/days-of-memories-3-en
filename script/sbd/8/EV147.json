@@ -1,0 +1,274 @@
+{
+ "file": "8/snr/EV147.sbd",
+ "size": 1191,
+ "code_end": "0x0144",
+ "pool_size": 867,
+ "entries": [
+  {
+   "id": "8/EV147/0000",
+   "off": "0x0144",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「アンディ先生、逃げなくてもいいじゃないですか～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0001",
+   "off": "0x017C",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「やめてくれ、不知火くん。こっちは女湯だろう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0002",
+   "off": "0x01B0",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「平気ですよ～。お背中流すだけですから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0003",
+   "off": "0x01DE",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「そんなことできるわけないだろう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0004",
+   "off": "0x0208",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『舞‥‥あえて聞くが、なにをしてるんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0005",
+   "off": "0x0236",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あら。{given}君も協力して。先生が一緒にお風呂に入ってくれないのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0006",
+   "off": "0x027B",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 17,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "当然だろ#大変だな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0007",
+   "off": "0x028D",
+   "ptr": [
+    "0x008C"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『当然だろ！　どこの教師が、修学旅行で女生徒と風呂に入るかよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0008",
+   "off": "0x02D3",
+   "ptr": [
+    "0x009B"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「なによ、わたしは日ごろの感謝の気持ちを‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0009",
+   "off": "0x0307",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『とっとと、ひとりで入ってこい！　バカ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0010",
+   "off": "0x0337",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ドンッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0011",
+   "off": "0x0341",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥先生も、はっきり態度を示せよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0012",
+   "off": "0x036B",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「示してるつもりなんだけどね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0013",
+   "off": "0x0393",
+   "ptr": [
+    "0x00F0"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『それは‥‥大変だな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0014",
+   "off": "0x03AF",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうなのよ。先生ったら強情で」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0015",
+   "off": "0x03D5",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『アンディ先生の背中なら俺が流しとくから、おまえはひとりで風呂に入ってろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0016",
+   "off": "0x0425",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「ちょっと、{given}くん！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0017",
+   "off": "0x0442",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『アンディ先生‥‥あのまま舞に流されてたら、警察に捕まってますよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV147/0018",
+   "off": "0x048A",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:18}{c1B}「すまない、{surname}くん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

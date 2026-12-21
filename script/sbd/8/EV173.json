@@ -1,0 +1,288 @@
+{
+ "file": "8/snr/EV173.sbd",
+ "size": 1413,
+ "code_end": "0x010B",
+ "pool_size": 1146,
+ "entries": [
+  {
+   "id": "8/EV173/0000",
+   "off": "0x010B",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ふ～。観光ばかりも、疲れちまうな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0001",
+   "off": "0x0135",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「お疲れですか？　なにか飲み物をお持ちしましょうか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0002",
+   "off": "0x016F",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ナコルル！　いやいや、飲み物なら自分で用意するから！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0003",
+   "off": "0x01AD",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「ふふ。遠慮しないで、なんでも言ってくださいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0004",
+   "off": "0x01E3",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、おう！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0005",
+   "off": "0x01F7",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（ナコルルに話しかけられると、なんか緊張すんだよな‥‥なんでだろ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0006",
+   "off": "0x023F",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「{given}さんは、京都を楽しんでいらっしゃいますか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0007",
+   "off": "0x0274",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え？　ええ、もっちろん！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0008",
+   "off": "0x0296",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「よかった。覇天高校の方には、地味で退屈な場所かと心配していました」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0009",
+   "off": "0x02E0",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなことないって！　メチャクチャ楽しんでるぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0010",
+   "off": "0x031A",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「{given}さんは、騒がしい都会より静かな場所が好きなほうなのですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0011",
+   "off": "0x035F",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "都会が好き#静かな場所が好き",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0012",
+   "off": "0x037B",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いや、俺はバリバリの都会ッ子だけどな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0013",
+   "off": "0x03AB",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「では、この旅館はつまらなくありませんか？　山の中ですし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0014",
+   "off": "0x03EB",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなことないよ。ナコルルもリムルルもいるしな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0015",
+   "off": "0x0425",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「ありがとうございます。京都での日々、忘れないでくださいね？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0016",
+   "off": "0x0469",
+   "ptr": [
+    "0x00ED"
+   ],
+   "raw_len": 101,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こうみえても、俺は平穏を愛する男だぜ。人ゴミより、静かな自然の中がいいに決まってるじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0017",
+   "off": "0x04CF",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「ふふ。ムリに言わなくてもいいんですよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0018",
+   "off": "0x04FD",
+   "ptr": [
+    "0x0102"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ムリなんてしてねぇよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV173/0019",
+   "off": "0x051D",
+   "ptr": [
+    "0x0108"
+   ],
+   "raw_len": 103,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「気に入ってくださるだけで、たいへんうれしいです。修学旅行が終わっても、また京都に来てくださいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

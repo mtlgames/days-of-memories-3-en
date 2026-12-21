@@ -1,0 +1,442 @@
+{
+ "file": "9/snr/EV131.sbd",
+ "size": 1868,
+ "code_end": "0x01A4",
+ "pool_size": 1448,
+ "entries": [
+  {
+   "id": "9/EV131/0000",
+   "off": "0x01A4",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そうなのよ。もみじまんじゅうに黒いのが出ててびっくりだったの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0001",
+   "off": "0x01EA",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『へえ。それっておもしろそ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0002",
+   "off": "0x020C",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あれ？　ほたる。どした？　何か僕に用？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0003",
+   "off": "0x023C",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「違うの。ちょっと、ね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0004",
+   "off": "0x025A",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ん？　ちらちら麻宮さんを見てるけど‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0005",
+   "off": "0x028A",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、それって麻宮さんのＣＤじゃない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0006",
+   "off": "0x02B6",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私のＣＤ、買ってくれたの。うれしいな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0007",
+   "off": "0x02E4",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「もしも、迷惑じゃなかったら麻宮さんのサインもらえるかな～って‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0008",
+   "off": "0x032E",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「あ、ごめんなさい。事務所から禁止されてて、サインはお断りしてるの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0009",
+   "off": "0x0378",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0010",
+   "off": "0x0386",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「でも、ほたるちゃんなら、いいかな。ナイショよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0011",
+   "off": "0x03BC",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「ありがとうございます！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0012",
+   "off": "0x03DC",
+   "ptr": [
+    "0x00CD"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『新しいＣＤ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0013",
+   "off": "0x03F2",
+   "ptr": [
+    "0x00D3"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そう。今日、出たの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0014",
+   "off": "0x040E",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『しっかし、忙しいのに、しっかり仕事もしてるんだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0015",
+   "off": "0x0448",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「歌うの好きだからね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0016",
+   "off": "0x0464",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「私、麻宮さんの声が好きです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0017",
+   "off": "0x0488",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ほたるちゃんの声だって、かわいいよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0018",
+   "off": "0x04B4",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ね、{surname}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0019",
+   "off": "0x04C7",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 45,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ほたるの声がかわいい#やっぱりアテナの声がいい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0020",
+   "off": "0x04F5",
+   "ptr": [
+    "0x012B"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ああ。僕もほたるの声は昔から好きかな。癒やし系だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0021",
+   "off": "0x0531",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「そんな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0022",
+   "off": "0x0545",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そうやって照れるところも昔と変わらない）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0023",
+   "off": "0x0575",
+   "ptr": [
+    "0x0146"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（がんばれ、ほたる。おまえのかわいさはアイドルにだって負けてないぞ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0024",
+   "off": "0x05BF",
+   "ptr": [
+    "0x016B"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そりゃあ、ほたるの声もいいけど、やっぱり麻宮さんの声がいいよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0025",
+   "off": "0x0605",
+   "ptr": [
+    "0x0171"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うんうん。私なんて素人だし‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0026",
+   "off": "0x062D",
+   "ptr": [
+    "0x0177"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うーん。プロとか素人とかじゃなくて、声質が好きだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0027",
+   "off": "0x0669",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『もちろん、顔も好きだし、スタイルも好きだし、性格も好きだけどな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0028",
+   "off": "0x06B1",
+   "ptr": [
+    "0x018C"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「そんなに好きの大安売りすると、ありがたみがないんだから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0029",
+   "off": "0x06F1",
+   "ptr": [
+    "0x0192"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そっか。じゃあ、とっておきに今度使おう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV131/0030",
+   "off": "0x0721",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「もう、{surname}くんって本当に調子いいよね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV050.sbd",
+ "size": 197,
+ "code_end": "0x0031",
+ "pool_size": 148,
+ "entries": [
+  {
+   "id": "9/EV050/0000",
+   "off": "0x0031",
+   "ptr": [
+    "0x0022"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥うーん、物欲を刺激される』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV050/0001",
+   "off": "0x0057",
+   "ptr": [
+    "0x0028"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『仕送りがもうちょっとあれば、ここに来るのももっと楽しいのに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV050/0002",
+   "off": "0x009B",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今日も適当に店をひやかして行くか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "file": "9/snr/EV165.sbd",
+ "size": 2329,
+ "code_end": "0x01E6",
+ "pool_size": 1843,
+ "entries": [
+  {
+   "id": "9/EV165/0000",
+   "off": "0x01E6",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あれ。あそこにいるのは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0001",
+   "off": "0x020A",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「だから、こっちはアンタに用なんかないんだって」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0002",
+   "off": "0x0240",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「まあまあ。そう言わずに１枚撮らせてくださいよ、お嬢さんたち」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0003",
+   "off": "0x0284",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「記念撮影？　いいねー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0004",
+   "off": "0x02A4",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「コラコラ、あっさり話に乗るんじゃない！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0005",
+   "off": "0x02D4",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ナンパだ。うわー、絡まれてるのは玲奈とアテナちゃんか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0006",
+   "off": "0x0316",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『うーん‥‥困ってるみたいだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0007",
+   "off": "0x033C",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ここは彼氏のフリでもして追い払ってやるのが人の道ってもんでしょ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0008",
+   "off": "0x0384",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 51,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "玲奈の彼氏のフリをする#初代アテナの彼氏のフリをする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0009",
+   "off": "0x03B8",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（さてと‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0010",
+   "off": "0x03CC",
+   "ptr": [
+    "0x0095"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お、おーい、玲奈。そいつ友達？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0011",
+   "off": "0x03F4",
+   "ptr": [
+    "0x00B6"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0012",
+   "off": "0x0404",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「違うよー。アタシを口説きたいみたいだよ、この人」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0013",
+   "off": "0x043C",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ダーリンとどっちが格好いいかなー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0014",
+   "off": "0x0466",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（おっ、察しがいいな。しかしダーリンって‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0015",
+   "off": "0x049A",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『おい、てめー。なに俺のオンナに手を出してるんだー』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0016",
+   "off": "0x04D4",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「え‥‥？　いえ、そういうつもりでは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0017",
+   "off": "0x0500",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 91,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ダーリンはカポエラとボクシングを足して２で割った格闘技、カポシングの達人なんだよー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0018",
+   "off": "0x055C",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『勝負するか、コラ？　手で勝負するのか足で勝負するのかよくわかんねえけど、いっちょやるか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0019",
+   "off": "0x05BE",
+   "ptr": [
+    "0x00EF"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「あの‥‥し、失礼しました」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0020",
+   "off": "0x05E0",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ピュウッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0021",
+   "off": "0x05EC",
+   "ptr": [
+    "0x0101"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『やれやれ、行ったか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0022",
+   "off": "0x0608",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 46,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「ありがと、{given}。なかなか格好良かったわよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0023",
+   "off": "0x0637",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いやあ、それほどでも』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0024",
+   "off": "0x0655",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「自分のこと、俺って呼んじゃって。実はけっこうワイルドな自分に憧れてる？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0025",
+   "off": "0x06A5",
+   "ptr": [
+    "0x0122"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『えっ。そ、そんなことはないけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0026",
+   "off": "0x06CD",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「またまたー。いっそのことイメチェンでもしてみる？　手伝うよー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0027",
+   "off": "0x0713",
+   "ptr": [
+    "0x012E"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、本当いいから！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0028",
+   "off": "0x0731",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（助けに入ったのにいじめられてる‥‥！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0029",
+   "off": "0x075F",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（さてと‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0030",
+   "off": "0x0773",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『お、おーい、アテナ。そいつ友達？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0031",
+   "off": "0x079D",
+   "ptr": [
+    "0x017D"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ん‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0032",
+   "off": "0x07AD",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}『あっ、ウワサのアイドルに彼氏が！？　こいつは大スクープだ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0033",
+   "off": "0x07F1",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「‥‥ナンパに見せかけての潜入取材ってやつ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0034",
+   "off": "0x0825",
+   "ptr": [
+    "0x01A1"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「失礼しちゃうわ！　私と麻宮ちゃんを勘違いしたなー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0035",
+   "off": "0x0861",
+   "ptr": [
+    "0x01A7"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「おっしおきだぁ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0036",
+   "off": "0x087B",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ドガッ！　ボカッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0037",
+   "off": "0x0891",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「‥‥キュウ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0038",
+   "off": "0x08A5",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「パパラッチといえど、このアテナの剣の前では無力‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0039",
+   "off": "0x08E3",
+   "ptr": [
+    "0x01DD"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『な、なんで僕まで‥‥？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV165/0040",
+   "off": "0x0903",
+   "ptr": [
+    "0x01E3"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「ビクトリー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

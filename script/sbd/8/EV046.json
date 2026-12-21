@@ -1,0 +1,36 @@
+{
+ "file": "8/snr/EV046.sbd",
+ "size": 172,
+ "code_end": "0x002E",
+ "pool_size": 126,
+ "entries": [
+  {
+   "id": "8/EV046/0000",
+   "off": "0x002E",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おっ、今日は人がいねぇぞ！　これはパン買い放題だな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV046/0001",
+   "off": "0x006C",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥って、購買部休みかよ！　なにも買えねぇじゃねぇか！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

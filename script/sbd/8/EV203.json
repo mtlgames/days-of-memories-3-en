@@ -1,0 +1,568 @@
+{
+ "file": "8/snr/EV203.sbd",
+ "size": 2199,
+ "code_end": "0x01B8",
+ "pool_size": 1759,
+ "entries": [
+  {
+   "id": "8/EV203/0000",
+   "off": "0x01B8",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はぁ～、もうすぐ修学旅行かぁ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0001",
+   "off": "0x01DE",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『やっぱ、修学旅行といえば、女子とのスキンシップだよなあ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0002",
+   "off": "0x0220",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺も、告白のひとつぐらいしないとな！　よーし、ピンク色の思い出を作るぞ～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0003",
+   "off": "0x0272",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:55}{c1B}「‥‥この男か？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0004",
+   "off": "0x028A",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:56}{c1B}「ああ、{surname}{given}。こいつに間違いない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0005",
+   "off": "0x02B0",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『な、なんだ？　この黒づくめの男たちは‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0006",
+   "off": "0x02E2",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ガシッ　ズルズルズル‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0007",
+   "off": "0x02FE",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『わー！　俺をつかまえて、どこに行くんだ！　離せよ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0008",
+   "off": "0x033A",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ぎゃー！　助けて～、人さらい～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0009",
+   "off": "0x0362",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「よく来たな。待っていたぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0010",
+   "off": "0x0384",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ここ、校長！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0011",
+   "off": "0x039C",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「喜ぶがいい。貴様をハワード合宿に参加させてやる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0012",
+   "off": "0x03D4",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ハワード合宿？　なんですか、それは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0013",
+   "off": "0x0400",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「最強の男を養成し、わがハワード財閥の一員にする、我が校、恒例の強化合宿だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0014",
+   "off": "0x0452",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『強化合宿ぅぅ！？　そんな、なんで俺が？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0015",
+   "off": "0x0482",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「毎年、校内から才能のある男を選び参加させていたのだが、脱走者やケガ人が多くてな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0016",
+   "off": "0x04DA",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺だってゴメンですよ！　だいたい、修学旅行もあるのに！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0017",
+   "off": "0x051A",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「貴様の旅行はキャンセルにしておいた。安心しろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0018",
+   "off": "0x0550",
+   "ptr": [
+    "0x00BB"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんなムチャクチャな～！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0019",
+   "off": "0x0572",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:57}{c1B}「テメェ、ギース様の命令がきけねぇってのか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0020",
+   "off": "0x05A6",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『地獄だーーーーっ！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0021",
+   "off": "0x05C4",
+   "ptr": [
+    "0x00E5"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}たしかにその男たちは存在した‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0022",
+   "off": "0x05E8",
+   "ptr": [
+    "0x00EB"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}野望にすべてを捧げた男がいた‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0023",
+   "off": "0x060C",
+   "ptr": [
+    "0x00F1"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}それに巻き込まれた学生がいた‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0024",
+   "off": "0x0630",
+   "ptr": [
+    "0x00F7"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}正義など問題ではない{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0025",
+   "off": "0x0648",
+   "ptr": [
+    "0x00FD"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ただ校長が命じ――{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0026",
+   "off": "0x065E",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}学生が犠牲となる――{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0027",
+   "off": "0x0676",
+   "ptr": [
+    "0x0109"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}それだけである{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0028",
+   "off": "0x0688",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}そして時は流れ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0029",
+   "off": "0x069E",
+   "ptr": [
+    "0x0124"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あの‥‥なんで俺、こんなことしてるんでしょう？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0030",
+   "off": "0x06D6",
+   "ptr": [
+    "0x012A"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「フハハハ。なかなか似合っているぞ、{given}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0031",
+   "off": "0x0703",
+   "ptr": [
+    "0x0130"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『え！？　あれ！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0032",
+   "off": "0x071D",
+   "ptr": [
+    "0x0136"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「ゆくぞ。まずはアメリカを支配下に置くことからだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0033",
+   "off": "0x0755",
+   "ptr": [
+    "0x013C"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「{given}。貴様にはサウスタウン攻略を命ずる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0034",
+   "off": "0x0782",
+   "ptr": [
+    "0x0142"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そんな命令いらねーっ！　俺の青春は！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0035",
+   "off": "0x07B2",
+   "ptr": [
+    "0x0148"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1A}{c1B}「貴様は学校などに収まる器ではあるまい。とうに退学届けは出してある」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0036",
+   "off": "0x07FC",
+   "ptr": [
+    "0x014E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『ウ、ウソだろ‥‥俺の青春が‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0037",
+   "off": "0x0824",
+   "ptr": [
+    "0x0154"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『こんなのまかりとおらねーっ！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0038",
+   "off": "0x084C",
+   "ptr": [
+    "0x01A3"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「全部のエンディングを見てくれたんだね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV203/0039",
+   "off": "0x087C",
+   "ptr": [
+    "0x01AF"
+   ],
+   "raw_len": 26,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「Congratulations！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

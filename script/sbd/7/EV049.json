@@ -1,0 +1,36 @@
+{
+ "file": "7/snr/EV049.sbd",
+ "size": 106,
+ "code_end": "0x002E",
+ "pool_size": 60,
+ "entries": [
+  {
+   "id": "7/EV049/0000",
+   "off": "0x002E",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『誰もいないし、ギターの練習でもするかな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV049/0001",
+   "off": "0x005E",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}♪～♪～{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

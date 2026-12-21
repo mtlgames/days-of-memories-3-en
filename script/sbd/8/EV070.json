@@ -1,0 +1,106 @@
+{
+ "file": "8/snr/EV070.sbd",
+ "size": 454,
+ "code_end": "0x007F",
+ "pool_size": 327,
+ "entries": [
+  {
+   "id": "8/EV070/0000",
+   "off": "0x007F",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『京都は見所いっぱいで、足が疲れるな。シャオロンは平気か？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV070/0001",
+   "off": "0x00C1",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「はい。楽しいばかりで、なにも苦痛はございません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV070/0002",
+   "off": "0x00F9",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうだな。疲れてる場合じゃねぇな！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV070/0003",
+   "off": "0x0125",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「ええ。{given}さまもいっしょですし」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV070/0004",
+   "off": "0x014A",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ？　修学旅行だから、当然だろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV070/0005",
+   "off": "0x0172",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:14}{c1B}「でも、うれしいのです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV070/0006",
+   "off": "0x0190",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「おふたりとも、最後まで旅を楽しんでくださいね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "file": "9/snr/EV004.sbd",
+ "size": 2276,
+ "code_end": "0x01DA",
+ "pool_size": 1802,
+ "entries": [
+  {
+   "id": "9/EV004/0000",
+   "off": "0x01DA",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「だからさ、班決めなんて俺たちで勝手にやっちまえばいいじゃねえか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0001",
+   "off": "0x0222",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「そんなわけには‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0002",
+   "off": "0x023E",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『この声は‥‥草薙と、麻宮さん？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0003",
+   "off": "0x0266",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ダメだよ。各生徒の能力や相性、これまでの人間関係‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0004",
+   "off": "0x02A4",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「不公平にならないように組み合わせを決めるには、先生たちの協力も必要不可欠よ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0005",
+   "off": "0x02F8",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「しゃーねーな‥‥俺、麻宮と組みたかったのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0006",
+   "off": "0x032C",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（え‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0007",
+   "off": "0x033E",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「それって‥‥どういう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0008",
+   "off": "0x0360",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 27,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "京を問いつめる#京を応援する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0009",
+   "off": "0x037C",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『草薙、今のはどういう意味だい？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0010",
+   "off": "0x03A4",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 28,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「おう、{surname}。今のって？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0011",
+   "off": "0x03C1",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、だから。麻宮と組みたいってどういう意味なのかなって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0012",
+   "off": "0x0403",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「意味って‥‥ああ！　バカ、カンチガイすんなよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0013",
+   "off": "0x043B",
+   "ptr": [
+    "0x00D7"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「いや、麻宮ってマジメだし、色々と手回しが上手いだろ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0014",
+   "off": "0x0479",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「相方にすれば、楽に課題をクリアできると思ってな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0015",
+   "off": "0x04B3",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0016",
+   "off": "0x04C5",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0017",
+   "off": "0x04D7",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私、草薙くんとは組まないことにしよっと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0018",
+   "off": "0x0507",
+   "ptr": [
+    "0x00FE"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それがいいだろうね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0019",
+   "off": "0x0523",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 74,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「バレちゃ仕方ねえ。でさ、{surname}。お前、なんで俺に突っかかってきたんだ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0020",
+   "off": "0x056E",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0021",
+   "off": "0x057C",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「恋のライバル出現、とか思っちまったか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0022",
+   "off": "0x05AC",
+   "ptr": [
+    "0x011F"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ちょ、ちょっと！　また２人してからかうんだから！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0023",
+   "off": "0x05E6",
+   "ptr": [
+    "0x0134"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}タッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0024",
+   "off": "0x05EE",
+   "ptr": [
+    "0x013A"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「あ、行っちまった。まったく、麻宮もこういうことには意気地がねえな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0025",
+   "off": "0x0638",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『草薙‥‥あんまり僕たちで遊ぶなよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0026",
+   "off": "0x0662",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『草薙、お前‥‥そうだったのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0027",
+   "off": "0x0688",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「おう、{surname}。そうだったって、なにが？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0028",
+   "off": "0x06B3",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『麻宮さん。こう見えて草薙は男らしくて気のいい奴だと思うんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0029",
+   "off": "0x06F7",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『彼の想い、真剣に考えてあげてほしい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0030",
+   "off": "0x0723",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「え‥‥あの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0031",
+   "off": "0x073B",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「‥‥ああ！　バカ、カンチガイすんなよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0032",
+   "off": "0x076B",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「麻宮が相方なら、ほっといても課題をこなしてくれるから楽でいい、ってだけだぞ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0033",
+   "off": "0x07C1",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今さら照れ隠ししなくても‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0034",
+   "off": "0x07E7",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「違う！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0035",
+   "off": "0x07F7",
+   "ptr": [
+    "0x01A4"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「あの、気持ちはうれしいんだけど‥‥ごめんなさい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0036",
+   "off": "0x0831",
+   "ptr": [
+    "0x01B9"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}タッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0037",
+   "off": "0x0839",
+   "ptr": [
+    "0x01BF"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「おい待て麻宮、誤解だ！　ていうか今、もしかして俺フラれた！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0038",
+   "off": "0x087F",
+   "ptr": [
+    "0x01C5"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0A}{c1B}「くそっ！　{surname}、お前のせいだからな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0039",
+   "off": "0x08AA",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 7,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}タッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV004/0040",
+   "off": "0x08B2",
+   "ptr": [
+    "0x01D7"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥逃げる女に追う男。うーん、青春だねえ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

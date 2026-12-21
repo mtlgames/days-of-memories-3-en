@@ -1,0 +1,92 @@
+{
+ "file": "8/snr/EV048.sbd",
+ "size": 393,
+ "code_end": "0x0070",
+ "pool_size": 281,
+ "entries": [
+  {
+   "id": "8/EV048/0000",
+   "off": "0x0070",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「ううっ、ううううっ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV048/0001",
+   "off": "0x008C",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おい、どうしたんだよ、ユリ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV048/0002",
+   "off": "0x00B2",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「旅行なんて‥‥旅行なんて久しぶりすぎて、感激だよぉぉ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV048/0003",
+   "off": "0x00F2",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:17}{c1B}「よかったですね、お嬢さま。楽しんできてくださいね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV048/0004",
+   "off": "0x012E",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『１日目から泣くヤツがいるかよ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV048/0005",
+   "off": "0x0158",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1F}{c1B}「{given}にはサカザキ家の苦労がわからないッチ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

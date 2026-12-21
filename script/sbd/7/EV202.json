@@ -1,0 +1,260 @@
+{
+ "file": "7/snr/EV202.sbd",
+ "size": 1018,
+ "code_end": "0x00FF",
+ "pool_size": 763,
+ "entries": [
+  {
+   "id": "7/EV202/0000",
+   "off": "0x00FF",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}、Ｋ´がどこか知らない？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0001",
+   "off": "0x0122",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『俺がＫ´の行動を監視してると思うか？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0002",
+   "off": "0x0150",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「ちぇっ。役立たず」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0003",
+   "off": "0x016A",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『そんなに気になるなら、ちゃんと付き合えばいいだろ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0004",
+   "off": "0x01A4",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「別に気になるわけじゃないの。いっしょにいるのがラクなだけだもん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0005",
+   "off": "0x01EC",
+   "ptr": [
+    "0x0070"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あんな無愛想な男が、ラクか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0006",
+   "off": "0x0210",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 70,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}はＫ´のこと知らないし。Ｋ´にもカワイイところがあるんだよ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0007",
+   "off": "0x0257",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あまり知りたくないな、そんなところ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0008",
+   "off": "0x0283",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}にはいないの？　カワイイ人」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0009",
+   "off": "0x02A8",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 11,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "いる#いない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0010",
+   "off": "0x02B4",
+   "ptr": [
+    "0x00A1"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥カワイイ子はいるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0011",
+   "off": "0x02D4",
+   "ptr": [
+    "0x00A7"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「Ｋ´よりカワイイ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0012",
+   "off": "0x02F0",
+   "ptr": [
+    "0x00AD"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『くらべものになるか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0013",
+   "off": "0x030C",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 54,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「アハハ！　{given}でもそんなこというんだ。イガーイ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0014",
+   "off": "0x0343",
+   "ptr": [
+    "0x00D8"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『カワイイ子なんか、どこにいるんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0015",
+   "off": "0x036D",
+   "ptr": [
+    "0x00E7"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}は視力が悪いの？　目の前にいるでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0016",
+   "off": "0x039E",
+   "ptr": [
+    "0x00ED"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『‥‥つまらないことをいうな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV202/0017",
+   "off": "0x03C2",
+   "ptr": [
+    "0x00FC"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「カワイイものも見えないなんて、つまんない人生！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

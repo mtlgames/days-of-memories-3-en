@@ -1,0 +1,470 @@
+{
+ "file": "9/snr/EV142.sbd",
+ "size": 1853,
+ "code_end": "0x0192",
+ "pool_size": 1451,
+ "entries": [
+  {
+   "id": "9/EV142/0000",
+   "off": "0x0192",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0001",
+   "off": "0x01A4",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 24,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「あ、{given}。買い物？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0002",
+   "off": "0x01BD",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ちょっと、ぶらぶらってとこかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0003",
+   "off": "0x01E7",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「ここからここまでを全部ちょうだい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0004",
+   "off": "0x0211",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『このどこかで聞いたことがある声は‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0005",
+   "off": "0x023F",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「{given}の学校の」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0006",
+   "off": "0x0252",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズ・バーンシュタイン！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0007",
+   "off": "0x0276",
+   "ptr": [
+    "0x0076"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あら？　偶然ね。やっぱり庶民は庶民な場所で買い物してるのね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0008",
+   "off": "0x02BA",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そういうローズも買い物してるんじゃ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0009",
+   "off": "0x02E6",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「失礼ね。これはお勉強よ。庶民の買い物も体験しなさいってお兄様に言われてるの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0010",
+   "off": "0x033A",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「勉強で買い物なんてすごい。ほたるなんか我慢してばっかりなのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0011",
+   "off": "0x0380",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0012",
+   "off": "0x0394",
+   "ptr": [
+    "0x00A6"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「大変ね。わたくしなんて買うものを無理矢理選ぶのに苦労しているのよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0013",
+   "off": "0x03DE",
+   "ptr": [
+    "0x00AC"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「どうせ、後ですぐ捨てるのに」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0014",
+   "off": "0x0402",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ、なにかおごってよ。下民にやさしくするのも貴族の務めでしょ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0015",
+   "off": "0x044C",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「そうね、よくてよ。なにかおすすめの店はなくて？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0016",
+   "off": "0x0484",
+   "ptr": [
+    "0x00C7"
+   ],
+   "raw_len": 41,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "アイスチョコバナナクレープ#バラの砂糖漬け",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0017",
+   "off": "0x04AE",
+   "ptr": [
+    "0x00E9"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『近くにおいしいアイスチョコバナナクレープを売っている店があるよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0018",
+   "off": "0x04F6",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「それって、ほたるの好物‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0019",
+   "off": "0x051A",
+   "ptr": [
+    "0x0107"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「よくてよ。庶民の味にも興味があるわ。案内して」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0020",
+   "off": "0x0550",
+   "ptr": [
+    "0x010D"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はいはい。お嬢様、こちらです』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0021",
+   "off": "0x0576",
+   "ptr": [
+    "0x0113"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる、行こう』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0022",
+   "off": "0x058E",
+   "ptr": [
+    "0x0119"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん。‥‥{given}、ありがと」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0023",
+   "off": "0x05AD",
+   "ptr": [
+    "0x013E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『バラの砂糖漬けなんてどうかな？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0024",
+   "off": "0x05D5",
+   "ptr": [
+    "0x014D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「まあ、わたくしの好きな食べ物だわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0025",
+   "off": "0x05FF",
+   "ptr": [
+    "0x0153"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『だろう？　そうだと思った』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0026",
+   "off": "0x0621",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『最近、食べさせてくれる店ができたんだ。案内するよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0027",
+   "off": "0x065B",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「ええ。エスコートしてちょうだい」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0028",
+   "off": "0x0683",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「おいしいといいけれど」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0029",
+   "off": "0x06A1",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そりゃあもう、ローズみたいに甘くておいしいと思うよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0030",
+   "off": "0x06DD",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「それ、なんだか下賎な表現だわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0031",
+   "off": "0x0703",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『考えすぎだって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV142/0032",
+   "off": "0x071B",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（意外とウブだったりして？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

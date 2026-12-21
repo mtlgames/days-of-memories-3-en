@@ -1,0 +1,554 @@
+{
+ "file": "7/snr/EV016.sbd",
+ "size": 2229,
+ "code_end": "0x020D",
+ "pool_size": 1704,
+ "entries": [
+  {
+   "id": "7/EV016/0000",
+   "off": "0x020D",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あらためて見ると、うちのグラウンド、広いな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0001",
+   "off": "0x0245",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『世界レベルのアスリートを養成してるんだ。当然といえば当然か』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0002",
+   "off": "0x0289",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ドーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0003",
+   "off": "0x0295",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんだ、今の音は』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0004",
+   "off": "0x02AF",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「へいへいへーい♪」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0005",
+   "off": "0x02C9",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}ドドドドドドド‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0006",
+   "off": "0x02DF",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ひとりでシュートの練習か‥‥案外熱心なんだな。制服のままってのが気になるけど）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0007",
+   "off": "0x0335",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「ひゃああああああっ！！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0008",
+   "off": "0x0353",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}アンヘルちゃん、かっこいいぃぃ！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0009",
+   "off": "0x037D",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（ん？　この声は）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0010",
+   "off": "0x0395",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0011",
+   "off": "0x03A5",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 38,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「あれ、{surname}君？　いつからそこに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0012",
+   "off": "0x03CC",
+   "ptr": [
+    "0x00AF"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺より先にいたけど‥‥見えてなかったみたいだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0013",
+   "off": "0x0406",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ご、ごめんっ！　アンヘルちゃんに見とれちゃって‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0014",
+   "off": "0x0442",
+   "ptr": [
+    "0x00C4"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺にかかれば、なんでも羨望の的だな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0015",
+   "off": "0x0474",
+   "ptr": [
+    "0x00CA"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「はぁああああっ！　私もアンヘルちゃんみたいにボール蹴ってみたいぃぃっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0016",
+   "off": "0x04C4",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あ～いい汗かいたのにゃーっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0017",
+   "off": "0x04EA",
+   "ptr": [
+    "0x0100"
+   ],
+   "raw_len": 56,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「あれっ？　みさとー？　それに{given}も、どうしたのっ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0018",
+   "off": "0x0523",
+   "ptr": [
+    "0x0106"
+   ],
+   "raw_len": 57,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "アンヘルは凄いって話してたんだ#神鷺もシュートしたいってさ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0019",
+   "off": "0x055D",
+   "ptr": [
+    "0x0128"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺と、アンヘルは凄いって話してたんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0020",
+   "off": "0x058D",
+   "ptr": [
+    "0x0140"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「へっへ～！　やっぱりぃ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0021",
+   "off": "0x05AF",
+   "ptr": [
+    "0x0158"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「ホント凄かったよ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0022",
+   "off": "0x05CD",
+   "ptr": [
+    "0x015E"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「いやいや、みさともたいしたもんだよー？　あの大回転、あたしもしたいにゃっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0023",
+   "off": "0x0621",
+   "ptr": [
+    "0x0164"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えーでもアンヘルちゃんくらい運動神経あったら、あれくらいできるよ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0024",
+   "off": "0x066D",
+   "ptr": [
+    "0x016A"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（なんだかスポーツ談義が白熱しているぞ‥‥もう帰るか）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0025",
+   "off": "0x06A9",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「ちょっと{given}、なに帰ろうとしてるのっ！？　{given}も話にまざりなさいっ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0026",
+   "off": "0x06F1",
+   "ptr": [
+    "0x0188"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0027",
+   "off": "0x0701",
+   "ptr": [
+    "0x018E"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「いーから早くッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0028",
+   "off": "0x071B",
+   "ptr": [
+    "0x0194"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（カンベンしてくれ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0029",
+   "off": "0x0739",
+   "ptr": [
+    "0x01B0"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『神鷺もシュートしたいってさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0030",
+   "off": "0x075D",
+   "ptr": [
+    "0x01B6"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「わわわわわっ！　{surname}君、そんな‥‥っ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0031",
+   "off": "0x078A",
+   "ptr": [
+    "0x01CE"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「えっマジでマジで！？　一緒にやるゥ～？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0032",
+   "off": "0x07BA",
+   "ptr": [
+    "0x01D4"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「えっいいのっ！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0033",
+   "off": "0x07D4",
+   "ptr": [
+    "0x01DA"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:06}{c1B}「モッチロ～ン！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0034",
+   "off": "0x07EC",
+   "ptr": [
+    "0x01F2"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「わーいわーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0035",
+   "off": "0x0804",
+   "ptr": [
+    "0x01F8"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『じゃ、俺はこれで‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0036",
+   "off": "0x0822",
+   "ptr": [
+    "0x01FE"
+   ],
+   "raw_len": 62,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:05}{c1B}「じゃ、さっそく始めよう！　行くよアンヘルちゃん、{surname}君！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0037",
+   "off": "0x0861",
+   "ptr": [
+    "0x0204"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『え、俺は‥‥ってもう始めちゃったよ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV016/0038",
+   "off": "0x088F",
+   "ptr": [
+    "0x020A"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}本当に元気だな、あのふたり‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

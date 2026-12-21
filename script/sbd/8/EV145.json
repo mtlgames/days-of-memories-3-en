@@ -1,0 +1,358 @@
+{
+ "file": "8/snr/EV145.sbd",
+ "size": 1342,
+ "code_end": "0x0168",
+ "pool_size": 982,
+ "entries": [
+  {
+   "id": "8/EV145/0000",
+   "off": "0x0168",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、ふたりとも風呂か？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0001",
+   "off": "0x0188",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「う～ん、そのつもりなんだけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0002",
+   "off": "0x01B2",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なにか問題が？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0003",
+   "off": "0x01CA",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はぐう‥‥舞ちゃんとお風呂‥‥恥ずかしい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0004",
+   "off": "0x0200",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「私‥‥貧弱だから‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0005",
+   "off": "0x021E",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「さっきからずっとこの調子なの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0006",
+   "off": "0x0248",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 37,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "せっかくなんだから入ってこい#自信持て",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0007",
+   "off": "0x026E",
+   "ptr": [
+    "0x008F"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『せっかくなんだから入って来い。友だちと風呂なんていいじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0008",
+   "off": "0x02B6",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「そうだよ。裸のお付き合いしよう、はるか！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0009",
+   "off": "0x02E8",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『裸の付き合い‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0010",
+   "off": "0x0302",
+   "ptr": [
+    "0x00B3"
+   ],
+   "raw_len": 48,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「あっ！　今やらしいこと想像したでしょ{given}君」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0011",
+   "off": "0x0333",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「だめよ。わたしはアンディのモ・ノ♪　だから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0012",
+   "off": "0x0367",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥承知しております‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0013",
+   "off": "0x0389",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（って、それを承知しちゃっていいのか、俺‥‥ううむ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0014",
+   "off": "0x03C3",
+   "ptr": [
+    "0x00F3"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『恥ずかしいことなんてあるか！　自信を持て！　肉体はすべて美しいものだ！！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0015",
+   "off": "0x0415",
+   "ptr": [
+    "0x010B"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0016",
+   "off": "0x0421",
+   "ptr": [
+    "0x0111"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『って、あれ？　俺変態っぽかったような‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0017",
+   "off": "0x0453",
+   "ptr": [
+    "0x0120"
+   ],
+   "raw_len": 72,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「ううん、そんなことないよ！　なんか元気でちゃった。ありがとう、{given}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0018",
+   "off": "0x049C",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「行こう、舞！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0019",
+   "off": "0x04B2",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:13}{c1B}「うん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0020",
+   "off": "0x04C0",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『仲良き事は美しきかな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0021",
+   "off": "0x04E2",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ゴソゴソ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0022",
+   "off": "0x04EE",
+   "ptr": [
+    "0x0159"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「って、なに一緒に入ろうとしてるの！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0023",
+   "off": "0x051C",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『バレたか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV145/0024",
+   "off": "0x052E",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「もう！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

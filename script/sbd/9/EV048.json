@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV048.sbd",
+ "size": 177,
+ "code_end": "0x0031",
+ "pool_size": 128,
+ "entries": [
+  {
+   "id": "9/EV048/0000",
+   "off": "0x0031",
+   "ptr": [
+    "0x0022"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『放課後なのにまだ学校に残ってる奴がいるな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV048/0001",
+   "off": "0x0063",
+   "ptr": [
+    "0x0028"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『用が終わったらさっさと帰ればいいのに』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV048/0002",
+   "off": "0x0091",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥って、それは僕もか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

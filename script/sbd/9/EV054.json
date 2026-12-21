@@ -1,0 +1,526 @@
+{
+ "file": "9/snr/EV054.sbd",
+ "size": 2563,
+ "code_end": "0x02C3",
+ "pool_size": 1856,
+ "entries": [
+  {
+   "id": "9/EV054/0000",
+   "off": "0x02C3",
+   "ptr": [
+    "0x0022"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ガタッ‥‥ガタガタ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0001",
+   "off": "0x02DD",
+   "ptr": [
+    "0x0028"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「‥‥震牙ッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0002",
+   "off": "0x02F3",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ドゴォーン！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0003",
+   "off": "0x0303",
+   "ptr": [
+    "0x004F"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「立て付けが悪いッ！　この、クズ扉がッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0004",
+   "off": "0x0333",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（おいおい、扉をぶっ壊して入ってきたよ‥‥おっかないな、牙刀先生）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0005",
+   "off": "0x037B",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「よし、全員いるな。麻宮、入れ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0006",
+   "off": "0x03A1",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 9,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ガラッ{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0007",
+   "off": "0x03AB",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「お待たせしました、課題の班構成を発表します」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0008",
+   "off": "0x03DF",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（そうか、そろそろ発表だったな。さて、僕は誰とですかね）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0009",
+   "off": "0x041D",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 36,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「それでは出席番号1番から‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0010",
+   "off": "0x0442",
+   "ptr": [
+    "0x00B5"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「‥‥では、次に{surname}{given}くん。あなたと同じ班になるのは‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0011",
+   "off": "0x047E",
+   "ptr": [
+    "0x017C"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「私、麻宮アテナになります。よろしくね、{surname}くん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0012",
+   "off": "0x04B3",
+   "ptr": [
+    "0x0182"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『こちらこそよろしく。がんばろうね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0013",
+   "off": "0x04DD",
+   "ptr": [
+    "0x0191"
+   ],
+   "raw_len": 67,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ふふ、企画者がパーティーに出ないってわけにはいかないものね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0014",
+   "off": "0x0521",
+   "ptr": [
+    "0x0197"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ラッキー！　麻宮さんと同じ班か‥‥楽しくなりそうだ！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0015",
+   "off": "0x055F",
+   "ptr": [
+    "0x01AA"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「滝田玲奈さんです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0016",
+   "off": "0x0579",
+   "ptr": [
+    "0x01CB"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「よろしくね、ヘタレスケベ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0017",
+   "off": "0x059B",
+   "ptr": [
+    "0x01D1"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それ、あだ名にしないでほしいな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0018",
+   "off": "0x05C7",
+   "ptr": [
+    "0x01E0"
+   ],
+   "raw_len": 78,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「アタシ、すっごくパーティー楽しみにしてるんだから。足ひっぱるなよ、{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0019",
+   "off": "0x0616",
+   "ptr": [
+    "0x01E6"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『足なんてひっぱらないよ。ちょっと触らせてもらえるだけで満足だよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0020",
+   "off": "0x065E",
+   "ptr": [
+    "0x01F5"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:03}{c1B}「やっぱアンタのあだ名はヘタレスケベ！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0021",
+   "off": "0x068E",
+   "ptr": [
+    "0x0208"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「ローズ・バーンシュタインさんです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0022",
+   "off": "0x06B8",
+   "ptr": [
+    "0x0229"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「まあ、こんな下賎の者と‥‥わたくし、お兄様と一緒がいいですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0023",
+   "off": "0x0700",
+   "ptr": [
+    "0x022F"
+   ],
+   "raw_len": 83,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そう言わずに仲良くしようよ。ルールを守らないとパーティーに行けないんだから』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0024",
+   "off": "0x0754",
+   "ptr": [
+    "0x0235"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『せっかくのパーティーに主役が来ないんじゃ、みんながっかりするんじゃない？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0025",
+   "off": "0x07A6",
+   "ptr": [
+    "0x0244"
+   ],
+   "raw_len": 85,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「仕方ありませんわね。ここはバーンシュタイン家の度量の広さを見せておこうかしら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0026",
+   "off": "0x07FC",
+   "ptr": [
+    "0x024A"
+   ],
+   "raw_len": 66,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「{surname}、あなたにわたくしの補佐役を命じます。光栄に思いなさい？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0027",
+   "off": "0x083F",
+   "ptr": [
+    "0x0250"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『はい、お嬢様』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0028",
+   "off": "0x0855",
+   "ptr": [
+    "0x0256"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（だんだんローズの扱い方がわかってきたような‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0029",
+   "off": "0x088D",
+   "ptr": [
+    "0x0269"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:02}{c1B}「初代アテナさんです」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0030",
+   "off": "0x08A9",
+   "ptr": [
+    "0x028A"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「よっろしくー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0031",
+   "off": "0x08C1",
+   "ptr": [
+    "0x0290"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ハイテンションだねえ、アテナちゃん』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0032",
+   "off": "0x08ED",
+   "ptr": [
+    "0x029F"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「もっともっとテンション上げていかなきゃ、パーティーにはいけないゾ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0033",
+   "off": "0x0939",
+   "ptr": [
+    "0x02AE"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「がんばるぞー！　カモン、セイセイセーイ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0034",
+   "off": "0x096B",
+   "ptr": [
+    "0x02B4"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『が、がんばるぞー』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0035",
+   "off": "0x0985",
+   "ptr": [
+    "0x02BA"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:43}{c1B}「声小さい！　腹式呼吸で！　声に感情込めて！　魂込めて！　人生も込めて！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV054/0036",
+   "off": "0x09D5",
+   "ptr": [
+    "0x02C0"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんでこんなに元気なの？　この子‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

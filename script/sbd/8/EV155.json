@@ -1,0 +1,470 @@
+{
+ "file": "8/snr/EV155.sbd",
+ "size": 1959,
+ "code_end": "0x019E",
+ "pool_size": 1545,
+ "entries": [
+  {
+   "id": "8/EV155/0000",
+   "off": "0x019E",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お土産は、まだ買わなくていいよな～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0001",
+   "off": "0x01CA",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はわ～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0002",
+   "off": "0x01DC",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『はるか？　なにしてるんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0003",
+   "off": "0x0200",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 74,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「{given}！　お土産たくさんあって迷うから、今のうちに選んでおこうと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0004",
+   "off": "0x024B",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『用意周到だな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0005",
+   "off": "0x0265",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「あら」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0006",
+   "off": "0x0273",
+   "ptr": [
+    "0x007C"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あ！　ナコルルさん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0007",
+   "off": "0x0291",
+   "ptr": [
+    "0x0082"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「こんにちは。さきほどもあなたに似た方を見たので、びっくりしてしまいました」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0008",
+   "off": "0x02E3",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あ‥‥お、お姉ちゃんのことかな‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0009",
+   "off": "0x030F",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「ご姉妹がいらっしゃるのですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0010",
+   "off": "0x0337",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はい、双子なんですけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0011",
+   "off": "0x035B",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「ふふ。だから似ておいでだったのですね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0012",
+   "off": "0x0389",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 41,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "ナコルルとリムルルも似てる#俺も見たかった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0013",
+   "off": "0x03B3",
+   "ptr": [
+    "0x00CB"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『でもナコルルとリムルルも似てますよね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0014",
+   "off": "0x03E1",
+   "ptr": [
+    "0x00D1"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「えっ？　本当ですか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0015",
+   "off": "0x03FF",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「言われてみればそうかも～！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0016",
+   "off": "0x0423",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『うん。なにがってわけでもないんだけどさ、こう‥‥雰囲気が』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0017",
+   "off": "0x0465",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「そうですか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0018",
+   "off": "0x0479",
+   "ptr": [
+    "0x00FB"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「あまり言われたことがないのですが、似てると言われるとうれしいものですね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0019",
+   "off": "0x04C9",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「‥‥と、すみません。ちょっと用事があるので私はこれで‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0020",
+   "off": "0x050B",
+   "ptr": [
+    "0x0110"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『忙しいのにすいません』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0021",
+   "off": "0x0529",
+   "ptr": [
+    "0x0116"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「いえいえ。話しかけたのはこちらですから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0022",
+   "off": "0x0559",
+   "ptr": [
+    "0x011C"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0C}{c1B}「楽しい時間をありがとうございます」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0023",
+   "off": "0x0583",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『へ～はるかの双子のお姉さん、ついさっきまでこのあたりにいたんだな～』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0024",
+   "off": "0x05CF",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 29,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『俺も会いたかったぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0025",
+   "off": "0x05ED",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「へっ！？　そ、そそそそそう！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0026",
+   "off": "0x0615",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おう。なんかすごい子だって聞いたし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0027",
+   "off": "0x0641",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「ほ、ほへ！？　そんなことないよ、ないないないないないってばない！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0028",
+   "off": "0x068D",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんではるかが照れるんだ？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0029",
+   "off": "0x06B1",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 97,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「え！？　いや、あの‥‥それ、お姉ちゃんが聞いたら照れると思ったから私がかわりに照れたの！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0030",
+   "off": "0x0713",
+   "ptr": [
+    "0x018F"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『なんじゃそりゃ！？　双子ってそんなことがまかりとおるのか！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0031",
+   "off": "0x0759",
+   "ptr": [
+    "0x0195"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「そうだよ！　双子界の常識だよ！！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV155/0032",
+   "off": "0x0783",
+   "ptr": [
+    "0x019B"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『お、奥が深いな、双子界‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "file": "7/snr/EV199.sbd",
+ "size": 848,
+ "code_end": "0x00C3",
+ "pool_size": 653,
+ "entries": [
+  {
+   "id": "7/EV199/0000",
+   "off": "0x00C3",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『麻宮、そう言えば昼とは違う髪型してるよな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0001",
+   "off": "0x00F5",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「うん。次のコンサートの髪型の研究してたんだけど、これが気に入ったから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0002",
+   "off": "0x0143",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 39,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "制服にも合いそう#仕事のことは忘れたら？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0003",
+   "off": "0x016B",
+   "ptr": [
+    "0x005C"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『その髪型、制服でも合いそうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0004",
+   "off": "0x0193",
+   "ptr": [
+    "0x0062"
+   ],
+   "raw_len": 68,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「{given}くんにそう言われるとうれしいな。あ、もう時間だね。おやすみ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0005",
+   "off": "0x01D8",
+   "ptr": [
+    "0x0068"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0006",
+   "off": "0x01E6",
+   "ptr": [
+    "0x0084"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『仕事のことは忘れたら？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0007",
+   "off": "0x0206",
+   "ptr": [
+    "0x008A"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「え？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0008",
+   "off": "0x0214",
+   "ptr": [
+    "0x0090"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『ウィップ先生も言ってただろ、特別扱いしないって』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0009",
+   "off": "0x024C",
+   "ptr": [
+    "0x0096"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『せっかくだからアイドル業は忘れて、普通の高校生として旅行楽しめば？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0010",
+   "off": "0x0298",
+   "ptr": [
+    "0x00A5"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「‥‥そうだよね‥‥私ってばつい‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0011",
+   "off": "0x02C4",
+   "ptr": [
+    "0x00AB"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いや、悪い意味じゃない。その髪型も可愛いと思うし』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0012",
+   "off": "0x02FE",
+   "ptr": [
+    "0x00B1"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『だから仕事抜きで楽しんだらいいのにって思って』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV199/0013",
+   "off": "0x0334",
+   "ptr": [
+    "0x00C0"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:02}{c1B}「‥‥ありがとう‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

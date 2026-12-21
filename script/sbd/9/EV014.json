@@ -1,0 +1,470 @@
+{
+ "file": "9/snr/EV014.sbd",
+ "size": 1903,
+ "code_end": "0x018C",
+ "pool_size": 1507,
+ "entries": [
+  {
+   "id": "9/EV014/0000",
+   "off": "0x018C",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 24,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「{given}、みーつけた！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0001",
+   "off": "0x01A5",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 13,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『え？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0002",
+   "off": "0x01B3",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたるじゃないか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0003",
+   "off": "0x01CD",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「今日はクリスマスパーティーの打ち合わせだったんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0004",
+   "off": "0x0207",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 82,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「こんなときじゃないと星翔学園に入ったりしないから、{given}にも会えるかなと思って」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0005",
+   "off": "0x025A",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そっか。じゃあせっかくだし、あとで一緒に帰ろうか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0006",
+   "off": "0x0294",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「うん！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0007",
+   "off": "0x02A4",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 24,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:12}{c1B}「誰と話してる、{surname}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0008",
+   "off": "0x02BD",
+   "ptr": [
+    "0x0091"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「その制服は覇天高校の‥‥。なぜスタジオに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0009",
+   "off": "0x02F1",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「あ‥‥あの‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0010",
+   "off": "0x0309",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕の幼馴染なんだよ。久々の再会だから、ちょっとしゃべってたんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0011",
+   "off": "0x0351",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「そういうことか。失礼した」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0012",
+   "off": "0x0373",
+   "ptr": [
+    "0x00A9"
+   ],
+   "raw_len": 45,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "僕たちの邪魔をするな#ほたる、友人を紹介するよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0013",
+   "off": "0x03A1",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『僕たち、話をするのも久しぶりなんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0014",
+   "off": "0x03CD",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『２人でゆっくりさせてくれないかな、アーデルハイド』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0015",
+   "off": "0x0407",
+   "ptr": [
+    "0x00C5"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「ん‥‥ああ、そういうことか。すぐに出て行こう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0016",
+   "off": "0x043D",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「すまなかった。私には幼なじみというものがいなくてね。興味深かったのだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0017",
+   "off": "0x048B",
+   "ptr": [
+    "0x00DA"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「あの。良かったら、私たちと一緒にお茶でもしませんか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0018",
+   "off": "0x04C9",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 24,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「いいでしょ、{given}？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0019",
+   "off": "0x04E2",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0020",
+   "off": "0x04F4",
+   "ptr": [
+    "0x00F5"
+   ],
+   "raw_len": 52,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「優しいお嬢さんだ。幼馴染とはいいものだな、{surname}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0021",
+   "off": "0x0529",
+   "ptr": [
+    "0x0104"
+   ],
+   "raw_len": 32,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「食堂まで案内してよ、{given}！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0022",
+   "off": "0x054A",
+   "ptr": [
+    "0x010A"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ほたるって、悲しそうな人はほっとけないんだろうな‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0023",
+   "off": "0x0588",
+   "ptr": [
+    "0x0126"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ほたる、友人を紹介するよ。アーデルハイドだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0024",
+   "off": "0x05BC",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「へえ、なんだか貴族みたいなお名前ですね！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0025",
+   "off": "0x05EE",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（ん？　なんでそこで赤くなるんだ、アーデルハイド）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0026",
+   "off": "0x0626",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「いや‥‥すまない。私のことを友だちだと言ってくれて、感動した」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0027",
+   "off": "0x066C",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あ、そう。なんだ、僕はてっきり‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0028",
+   "off": "0x0698",
+   "ptr": [
+    "0x015F"
+   ],
+   "raw_len": 22,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「心配するな、{surname}」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0029",
+   "off": "0x06AF",
+   "ptr": [
+    "0x0165"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「たしかにかわいいお嬢さんだが、君たちの関係を壊すような感情は抱かない」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0030",
+   "off": "0x06FD",
+   "ptr": [
+    "0x0174"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:06}{c1B}「ふえっ！？　そ、それ、どういう意味ですか！？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0031",
+   "off": "0x0733",
+   "ptr": [
+    "0x017A"
+   ],
+   "raw_len": 25,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『アーデルハイド！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV014/0032",
+   "off": "0x074D",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「はは、２人とも顔が赤いぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

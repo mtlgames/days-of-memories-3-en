@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV053.sbd",
+ "size": 215,
+ "code_end": "0x0031",
+ "pool_size": 166,
+ "entries": [
+  {
+   "id": "9/EV053/0000",
+   "off": "0x0031",
+   "ptr": [
+    "0x0022"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『今日は誰もいないみたいだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV053/0001",
+   "off": "0x0055",
+   "ptr": [
+    "0x0028"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥せっかくだし、ふだん頼まないものでも注文してみようか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV053/0002",
+   "off": "0x0097",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『すみませーん、トリプルゲイザーパフェ、ひとつくださーい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

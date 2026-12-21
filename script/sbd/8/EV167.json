@@ -1,0 +1,204 @@
+{
+ "file": "8/snr/EV167.sbd",
+ "size": 800,
+ "code_end": "0x00C3",
+ "pool_size": 605,
+ "entries": [
+  {
+   "id": "8/EV167/0000",
+   "off": "0x00C3",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「へへっ！　宿のご飯おいしかったねえ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0001",
+   "off": "0x00F1",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『そうだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0002",
+   "off": "0x0103",
+   "ptr": [
+    "0x0043"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「あれだったら、あと３セットは食べられちゃうよ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0003",
+   "off": "0x013B",
+   "ptr": [
+    "0x0049"
+   ],
+   "raw_len": 41,
+   "op": "choice",
+   "group": "choice_8",
+   "jp": "３セットは多くないか！？#４セットはいける",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0004",
+   "off": "0x0165",
+   "ptr": [
+    "0x0059"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『‥‥３セットは‥‥多くないか‥‥！？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0005",
+   "off": "0x0193",
+   "ptr": [
+    "0x0068"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はわっ！　そ、それもそうだよね‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0006",
+   "off": "0x01BF",
+   "ptr": [
+    "0x006E"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いや、でもまあ、気持ちはわかるぜ、気持ちは』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0007",
+   "off": "0x01F3",
+   "ptr": [
+    "0x008A"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『いや、俺は‥‥４セットはいける』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0008",
+   "off": "0x021B",
+   "ptr": [
+    "0x0090"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「わー！　{given}、大食いだねー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0009",
+   "off": "0x023E",
+   "ptr": [
+    "0x0096"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『まあな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0010",
+   "off": "0x024E",
+   "ptr": [
+    "0x00A5"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「はう‥‥ご飯の話してたら、またオナカ空いてきちゃった‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0011",
+   "off": "0x0290",
+   "ptr": [
+    "0x00AB"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『あっじゃあ、俺がもってきたお菓子食う？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0012",
+   "off": "0x02C0",
+   "ptr": [
+    "0x00B1"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『つまみ系がほとんどだけど‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV167/0013",
+   "off": "0x02E6",
+   "ptr": [
+    "0x00C0"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:15}{c1B}「ほんと！？　おつまみ大好きだよ！　わーいわーい！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

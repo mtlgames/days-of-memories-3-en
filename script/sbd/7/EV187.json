@@ -1,0 +1,316 @@
+{
+ "file": "7/snr/EV187.sbd",
+ "size": 1068,
+ "code_end": "0x014A",
+ "pool_size": 738,
+ "entries": [
+  {
+   "id": "7/EV187/0000",
+   "off": "0x014A",
+   "ptr": [
+    "0x0037"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{c1B}キャー！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0001",
+   "off": "0x0156",
+   "ptr": [
+    "0x003D"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんだ？　さわがしいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0002",
+   "off": "0x0176",
+   "ptr": [
+    "0x0055"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「あ、{given}だ！　{given}も遊ぼうよ、王様ゲーム！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0003",
+   "off": "0x01A4",
+   "ptr": [
+    "0x005B"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『王様ゲーム？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0004",
+   "off": "0x01BA",
+   "ptr": [
+    "0x0061"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「次はナコルルの番だよ～」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0005",
+   "off": "0x01DA",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「わたしはこういう遊びが苦手なんですけど‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0006",
+   "off": "0x020E",
+   "ptr": [
+    "0x0085"
+   ],
+   "raw_len": 42,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「いーから、早く！　{given}もするでしょ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0007",
+   "off": "0x0239",
+   "ptr": [
+    "0x008B"
+   ],
+   "raw_len": 11,
+   "op": "choice",
+   "group": "choice_7",
+   "jp": "する#しない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0008",
+   "off": "0x0245",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『わ、わかった』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0009",
+   "off": "0x025B",
+   "ptr": [
+    "0x00BC"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「はい、くじ！　‥‥あ、{given}が王様だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0010",
+   "off": "0x0284",
+   "ptr": [
+    "0x00C2"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『いきなり？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0011",
+   "off": "0x0298",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「命令は？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0012",
+   "off": "0x02AA",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『えっと、じゃあ‥‥２番と３番が‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0013",
+   "off": "0x02D6",
+   "ptr": [
+    "0x00E0"
+   ],
+   "raw_len": 19,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「こうかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0014",
+   "off": "0x02EA",
+   "ptr": [
+    "0x00E6"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「あの、王様‥‥これでよろしいでしょうか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0015",
+   "off": "0x031C",
+   "ptr": [
+    "0x00F2"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『あ、ああ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0016",
+   "off": "0x032E",
+   "ptr": [
+    "0x00F8"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}（しまった‥‥王様と、にすればよかった）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0017",
+   "off": "0x035C",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『くだらないゲームをする時間はない』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0018",
+   "off": "0x0386",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 30,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「エー！　{given}、ノリ悪い！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0019",
+   "off": "0x03A5",
+   "ptr": [
+    "0x013B"
+   ],
+   "raw_len": 81,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『なんとでも。ナコルルさんも、お仕事があるのに付き合わせてすみませんでした』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0020",
+   "off": "0x03F7",
+   "ptr": [
+    "0x0141"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0C}{c1B}「いえ、楽しかったですから」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV187/0021",
+   "off": "0x0419",
+   "ptr": [
+    "0x0147"
+   ],
+   "raw_len": 18,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:03}{c1B}「{given}のバカ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

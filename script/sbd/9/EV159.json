@@ -1,0 +1,372 @@
+{
+ "file": "9/snr/EV159.sbd",
+ "size": 1701,
+ "code_end": "0x015F",
+ "pool_size": 1350,
+ "entries": [
+  {
+   "id": "9/EV159/0000",
+   "off": "0x015F",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 40,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「{surname}。ちょうどいいときに来てくれた」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0001",
+   "off": "0x0188",
+   "ptr": [
+    "0x003A"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どうしたの？　そんなにせっぱつまった顔して』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0002",
+   "off": "0x01BC",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「いや、映画館に入ってみようと思ったんだが、チケットの買い方がよくわからなくてね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0003",
+   "off": "0x0214",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『は？　今までどうやって映画見てたのさ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0004",
+   "off": "0x0242",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 95,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「今まで自宅のスクリーンで見ていたんだが、一度本物の映画館というものを体験したくなってね」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0005",
+   "off": "0x02A2",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥つくづく、本物のブルジョアだね』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0006",
+   "off": "0x02CE",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「あら、奇遇ね。どうしたの、こんなところで」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0007",
+   "off": "0x0300",
+   "ptr": [
+    "0x007F"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、この男が映画の観方がわからないって言うんだけど』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0008",
+   "off": "0x033E",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「面白い人ねえ。おごってくれるなら案内するけど？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0009",
+   "off": "0x0376",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「助かります。もちろんお支払いさせていただこう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0010",
+   "off": "0x03AC",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 49,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥ブルジョアならではのナンパの仕方だな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0011",
+   "off": "0x03DE",
+   "ptr": [
+    "0x00A0"
+   ],
+   "raw_len": 37,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "僕も案内してあげよう#いってらっしゃい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0012",
+   "off": "0x0404",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『じゃあ僕も案内してあげるよ。どの映画にするの？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0013",
+   "off": "0x043C",
+   "ptr": [
+    "0x00C8"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「いや、案内は１人いれば十分だが」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0014",
+   "off": "0x0464",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 44,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「タダで映画観たいだけでしょ、{given}くんは」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0015",
+   "off": "0x0491",
+   "ptr": [
+    "0x00D4"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いや、僕は舞さんと映画を観たいんだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0016",
+   "off": "0x04BD",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「‥‥バカ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0017",
+   "off": "0x04CF",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 27,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『いってらっしゃーい』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0018",
+   "off": "0x04EB",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「ありがとう。楽しんでくるよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0019",
+   "off": "0x050F",
+   "ptr": [
+    "0x0114"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「また後でねー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0020",
+   "off": "0x0525",
+   "ptr": [
+    "0x012C"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥あ、アーデルハイドと舞さんだ。映画、観終わったみたいだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0021",
+   "off": "0x056B",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『どうだった、貴族兄。楽しめた？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0022",
+   "off": "0x0593",
+   "ptr": [
+    "0x014A"
+   ],
+   "raw_len": 101,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「‥‥＜バトルファイターズ＞が観たかったのに、＜Ａｎｏｔｈｅｒ　Ｄａｙ＞という映画になっていた」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0023",
+   "off": "0x05F9",
+   "ptr": [
+    "0x0150"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0B}{c1B}「自分の観たい映画を観るのも、難しいことなのだな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0024",
+   "off": "0x0631",
+   "ptr": [
+    "0x0156"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:05}{c1B}「ごめんなさーい。私も映画の観方、ちゃんと覚えてなくてー」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV159/0025",
+   "off": "0x0671",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あからさまに自分の観たい映画に変えたな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

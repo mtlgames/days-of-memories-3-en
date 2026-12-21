@@ -1,0 +1,218 @@
+{
+ "file": "7/snr/EV221.sbd",
+ "size": 936,
+ "code_end": "0x00C1",
+ "pool_size": 743,
+ "entries": [
+  {
+   "id": "7/EV221/0000",
+   "off": "0x00C1",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「まったく、なんて汚らしい旅館なんだ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0001",
+   "off": "0x00ED",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『どうかしたのか、アッシュ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0002",
+   "off": "0x010F",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「どうしたもこうしたも、部屋もカビくさいし、浴衣も安っぽいし、最悪だよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0003",
+   "off": "0x015D",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 59,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ボクだけホテルのスイートルームに変更できないかな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0004",
+   "off": "0x0199",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『うん。それは無理だと思う』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0005",
+   "off": "0x01BB",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「フゥ～。こんなところに長居したら、病気になっちゃうよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0006",
+   "off": "0x01F9",
+   "ptr": [
+    "0x0064"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『失礼なやつだな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0007",
+   "off": "0x0211",
+   "ptr": [
+    "0x006A"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:1B}{c1B}「そんなにイヤなら、さっさと出て行け」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0008",
+   "off": "0x023D",
+   "ptr": [
+    "0x0088"
+   ],
+   "raw_len": 23,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『Ｋ´、いたのか』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0009",
+   "off": "0x0255",
+   "ptr": [
+    "0x008E"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「イヤなんだろ、この旅館が。ガマンする必要もねぇ。帰れ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0010",
+   "off": "0x0293",
+   "ptr": [
+    "0x0094"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「ボ、ボクはみんながどうしてもというから、仕方なくこの旅行に参加して‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0011",
+   "off": "0x02E3",
+   "ptr": [
+    "0x009A"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0A}{c1B}「誰も頼んでなんかないぜ。好きに出て行けばいいだろ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0012",
+   "off": "0x031D",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「なんだ、その口の聞き方は！　ボクは高貴な人間なんだぞ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0013",
+   "off": "0x035D",
+   "ptr": [
+    "0x00B8"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:01}{c1B}『高貴というよりは好奇な人間だが』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "7/EV221/0014",
+   "off": "0x0385",
+   "ptr": [
+    "0x00BE"
+   ],
+   "raw_len": 34,
+   "op": "dialogue",
+   "group": "dialogue_7",
+   "jp": "{spk:0B}{c1B}「{surname}クンまで、なんだってぇ？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

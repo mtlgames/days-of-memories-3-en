@@ -1,0 +1,302 @@
+{
+ "file": "8/snr/EV208.sbd",
+ "size": 1388,
+ "code_end": "0x0124",
+ "pool_size": 1096,
+ "entries": [
+  {
+   "id": "8/EV208/0000",
+   "off": "0x0124",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{c1B}ざわざわ‥‥{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0001",
+   "off": "0x0134",
+   "ptr": [
+    "0x0034"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おっ‥‥なんだ、あれ。映画の撮影か？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0002",
+   "off": "0x0162",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:10}{c1B}「君にすすむ、さらにつくせ、一杯の酒」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0003",
+   "off": "0x018E",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「西のかた、陽関を出づれば故人なからん」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0004",
+   "off": "0x01BC",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 61,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}『おおお‥‥！　これがプロの演技か‥‥！　血が騒ぐぜ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0005",
+   "off": "0x01FA",
+   "ptr": [
+    "0x005E"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:1B}{c1B}「カット！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0006",
+   "off": "0x020C",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:11}{c1B}「小次郎、覇王丸はいいとして、幻十郎‥‥。いくら撮影初日とはいえ、動きが固すぎる」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0007",
+   "off": "0x0264",
+   "ptr": [
+    "0x0079"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:11}{c1B}「明日の殺陣シーンはきっちりやってくれよ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0008",
+   "off": "0x0294",
+   "ptr": [
+    "0x0097"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「フン。殺陣なんてバカバカしい真似本気でできるか。阿呆ゥめ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0009",
+   "off": "0x02D6",
+   "ptr": [
+    "0x009D"
+   ],
+   "raw_len": 15,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:11}{c1B}「なに？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0010",
+   "off": "0x02E6",
+   "ptr": [
+    "0x00A3"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「真剣を使った命のやり取りに比べれば‥‥まさに、児戯よ。こんなもの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0011",
+   "off": "0x0330",
+   "ptr": [
+    "0x00B2"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0E}{c1B}「まあまあ。そんなピリピリすんなって。小次郎も困ってるじゃねえか」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0012",
+   "off": "0x0378",
+   "ptr": [
+    "0x00C1"
+   ],
+   "raw_len": 107,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:10}{c1B}「拙者だけではない。そこで見学する学生たちも、スタッフも、困惑している。くだらぬ争いはやめてもらおう」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0013",
+   "off": "0x03E4",
+   "ptr": [
+    "0x00D0"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:0F}{c1B}「ククッ。己を偽る者に説教されるとはなぁ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0014",
+   "off": "0x0414",
+   "ptr": [
+    "0x00E8"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:10}{c1B}「‥‥ッ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0015",
+   "off": "0x0426",
+   "ptr": [
+    "0x00EE"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（ひょえー！　映画の撮影って、死ぬほど空気張りつめてるな！）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0016",
+   "off": "0x0468",
+   "ptr": [
+    "0x0103"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:11}{c1B}「‥‥もういい。次のシーンに行くぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0017",
+   "off": "0x0492",
+   "ptr": [
+    "0x010F"
+   ],
+   "raw_len": 71,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（なんかあの監督が話すたび鳥肌が立つんだけど‥‥痺れというか‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0018",
+   "off": "0x04DA",
+   "ptr": [
+    "0x0115"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:41}{c1B}「キャー！　刹那様ってば素敵！　シビれるー！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0019",
+   "off": "0x050E",
+   "ptr": [
+    "0x011B"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:42}{c1B}「ちょ、ちょっとカオリ、落ち着いて‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "8/EV208/0020",
+   "off": "0x053C",
+   "ptr": [
+    "0x0121"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_8",
+   "jp": "{spk:01}{c1B}（‥‥俺もあの監督にシビれただけなのかな）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

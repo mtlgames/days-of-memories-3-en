@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV022.sbd",
+ "size": 254,
+ "code_end": "0x0034",
+ "pool_size": 202,
+ "entries": [
+  {
+   "id": "9/EV022/0000",
+   "off": "0x0034",
+   "ptr": [
+    "0x0025"
+   ],
+   "raw_len": 79,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『しかしすごい蔵書量だ。ここにある本を読むだけで一生かかっちゃいそうだよ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV022/0001",
+   "off": "0x0084",
+   "ptr": [
+    "0x002B"
+   ],
+   "raw_len": 87,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『‥‥ってことは、ここにある本の大半を開くことなく、僕の人生は終わっちゃうわけだ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV022/0002",
+   "off": "0x00DC",
+   "ptr": [
+    "0x0031"
+   ],
+   "raw_len": 33,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『なんだかもったいないなあ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

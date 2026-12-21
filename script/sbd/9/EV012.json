@@ -1,0 +1,470 @@
+{
+ "file": "9/snr/EV012.sbd",
+ "size": 2044,
+ "code_end": "0x018C",
+ "pool_size": 1648,
+ "entries": [
+  {
+   "id": "9/EV012/0000",
+   "off": "0x018C",
+   "ptr": [
+    "0x0040"
+   ],
+   "raw_len": 47,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「ローズ。貴様、なぜ体育の授業を毎回休む」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0001",
+   "off": "0x01BC",
+   "ptr": [
+    "0x0046"
+   ],
+   "raw_len": 43,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「答えによっては、ただでは済まさんぞ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0002",
+   "off": "0x01E8",
+   "ptr": [
+    "0x004C"
+   ],
+   "raw_len": 45,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「‥‥わたくし、汗を流すのが嫌いですの」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0003",
+   "off": "0x0216",
+   "ptr": [
+    "0x0052"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「運動など、殿方か下民に任せておけばいいのですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0004",
+   "off": "0x024E",
+   "ptr": [
+    "0x0058"
+   ],
+   "raw_len": 53,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（うわー。牙刀先生が怖くないのか、ローズは‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0005",
+   "off": "0x0284",
+   "ptr": [
+    "0x0067"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「それが貴様の答えか‥‥」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0006",
+   "off": "0x02A4",
+   "ptr": [
+    "0x006D"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（まずい、このままじゃ殴られるぞ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0007",
+   "off": "0x02CC",
+   "ptr": [
+    "0x0073"
+   ],
+   "raw_len": 25,
+   "op": "choice",
+   "group": "choice_9",
+   "jp": "ローズを説得#ローズを弁護",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0008",
+   "off": "0x02E6",
+   "ptr": [
+    "0x0083"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『ローズ、牙刀先生の言うとおりだぞ』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0009",
+   "off": "0x0310",
+   "ptr": [
+    "0x0092"
+   ],
+   "raw_len": 63,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「またあなた‥‥？　ああいやだ、下民の無根拠な平等思想は」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0010",
+   "off": "0x0350",
+   "ptr": [
+    "0x0098"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『無根拠？』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0011",
+   "off": "0x0362",
+   "ptr": [
+    "0x009E"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「誰も言わないからわたくしが教えてあげます。人は平等ではありません」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0012",
+   "off": "0x03AC",
+   "ptr": [
+    "0x00A4"
+   ],
+   "raw_len": 101,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「バーンシュタイン家の一族たるわたくしが一般生徒と同じ扱いなのが、そもそもの間違いなのですわ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0013",
+   "off": "0x0412",
+   "ptr": [
+    "0x00AA"
+   ],
+   "raw_len": 31,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（‥‥言い切っちゃったよ）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0014",
+   "off": "0x0432",
+   "ptr": [
+    "0x00B9"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「人は平等ではない、か。たしかにな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0015",
+   "off": "0x045C",
+   "ptr": [
+    "0x00BF"
+   ],
+   "raw_len": 65,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「力の弱い者は強い者にしたがうしかない。それは自然の摂理だ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0016",
+   "off": "0x049E",
+   "ptr": [
+    "0x00CE"
+   ],
+   "raw_len": 69,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「そして今、ここで一番力を持っているのは俺だ。意味はわかるな？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0017",
+   "off": "0x04E4",
+   "ptr": [
+    "0x00DD"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「暴力で解決しようなどと、野蛮人の発想ですわ‥‥！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0018",
+   "off": "0x051E",
+   "ptr": [
+    "0x00E3"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（うーん、たしかにローズは腕ずくじゃないと納得させようがないのかも‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0019",
+   "off": "0x056C",
+   "ptr": [
+    "0x00FF"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『待ってください、牙刀先生。ローズの言い分も聞いてあげてください！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0020",
+   "off": "0x05B6",
+   "ptr": [
+    "0x010E"
+   ],
+   "raw_len": 77,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「あら、またあなた？　わたくしの弁護を買って出るとは殊勝な心がけですわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0021",
+   "off": "0x0604",
+   "ptr": [
+    "0x011D"
+   ],
+   "raw_len": 73,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「ふん。では聞くが、この女が体育に参加しない正当な理由があるのか？」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0022",
+   "off": "0x064E",
+   "ptr": [
+    "0x0123"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『それは‥‥彼女は体があまり強くないから‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0023",
+   "off": "0x0682",
+   "ptr": [
+    "0x0129"
+   ],
+   "raw_len": 51,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「だったらなおさら、体育で体を鍛えるべきだな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0024",
+   "off": "0x06B6",
+   "ptr": [
+    "0x012F"
+   ],
+   "raw_len": 41,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『あの‥‥彼女は体育恐怖症なんです』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0025",
+   "off": "0x06E0",
+   "ptr": [
+    "0x0135"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「ウソをつくな」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0026",
+   "off": "0x06F6",
+   "ptr": [
+    "0x0144"
+   ],
+   "raw_len": 55,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「もういい、これ以上くだらん押し問答をさせるな！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0027",
+   "off": "0x072E",
+   "ptr": [
+    "0x015C"
+   ],
+   "raw_len": 11,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{c1B}ドゴッ！{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0028",
+   "off": "0x073A",
+   "ptr": [
+    "0x0162"
+   ],
+   "raw_len": 17,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『グフッ！』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0029",
+   "off": "0x074C",
+   "ptr": [
+    "0x0168"
+   ],
+   "raw_len": 37,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（なんで僕が殴られるんだ‥‥？）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0030",
+   "off": "0x0772",
+   "ptr": [
+    "0x016E"
+   ],
+   "raw_len": 39,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:0C}{c1B}「話はまた今度だ。覚悟しておけ！」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0031",
+   "off": "0x079A",
+   "ptr": [
+    "0x0183"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:04}{c1B}「体を張ってわたくしを助けようとしたのですわね。誉めてつかわせますわ」{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV012/0032",
+   "off": "0x07E6",
+   "ptr": [
+    "0x0189"
+   ],
+   "raw_len": 21,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}（やれやれ‥‥）{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

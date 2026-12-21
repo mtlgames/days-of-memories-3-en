@@ -1,0 +1,50 @@
+{
+ "file": "9/snr/EV052.sbd",
+ "size": 219,
+ "code_end": "0x0031",
+ "pool_size": 170,
+ "entries": [
+  {
+   "id": "9/EV052/0000",
+   "off": "0x0031",
+   "ptr": [
+    "0x0022"
+   ],
+   "raw_len": 35,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『海を見てると落ち着くな‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV052/0001",
+   "off": "0x0055",
+   "ptr": [
+    "0x0028"
+   ],
+   "raw_len": 75,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『そういえば海外に行ったことないなあ。卒業旅行あたりで行ってみたいな』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "9/EV052/0002",
+   "off": "0x00A1",
+   "ptr": [
+    "0x002E"
+   ],
+   "raw_len": 57,
+   "op": "dialogue",
+   "group": "dialogue_9",
+   "jp": "{spk:01}{c1B}『一緒に行ってくれるかわいい女の子、ほしいなあ‥‥』{page}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}
