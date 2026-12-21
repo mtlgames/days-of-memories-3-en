@@ -14,8 +14,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:0B}{c1B}「{surname}。ちょうどいいときに来てくれた」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{surname}. You have come at just the right time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『どうしたの？　そんなにせっぱつまった顔して』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "What's up? You look pretty desperate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:0B}{c1B}「いや、映画館に入ってみようと思ったんだが、チケットの買い方がよくわからなくてね」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I thought I would try going into a movie theater, but I am not sure how one buys a ticket.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『は？　今までどうやって映画見てたのさ』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? How have you been watching movies until now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:0B}{c1B}「今まで自宅のスクリーンで見ていたんだが、一度本物の映画館というものを体験したくなってね」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "I have always watched them on our screen at home, but I wished to experience a real movie theater for once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『‥‥つくづく、本物のブルジョアだね』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "...You really are the genuine bourgeois article.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:05}{c1B}「あら、奇遇ね。どうしたの、こんなところで」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, what a coincidence. What are you doing in a place like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『いや、この男が映画の観方がわからないって言うんだけど』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, this guy says he doesn't know how to go see a movie.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:05}{c1B}「面白い人ねえ。おごってくれるなら案内するけど？」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "What a funny man. I could show you how it's done, if it's your treat?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:0B}{c1B}「助かります。もちろんお支払いさせていただこう」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "That would be a great help. Of course, please allow me to pay.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}（‥‥ブルジョアならではのナンパの仕方だな）{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "(...So that's how the bourgeois pick up girls.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "op": "choice",
    "group": "choice_9",
    "jp": "僕も案内してあげよう#いってらっしゃい",
-   "en": "",
-   "status": "todo",
+   "en": "I'll show you, too#Have a good time",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『じゃあ僕も案内してあげるよ。どの映画にするの？』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Then I'll show you how, too. Which movie are you going to see?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:0B}{c1B}「いや、案内は１人いれば十分だが」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "No, one guide will be quite enough.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:05}{c1B}「タダで映画観たいだけでしょ、{given}くんは」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "You just want to see a movie for free, don't you, {given}-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『いや、僕は舞さんと映画を観たいんだ』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "No, I want to see a movie with you, Mai-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:05}{c1B}「‥‥バカ」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "...Dummy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『いってらっしゃーい』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Have a good tiiime!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:0B}{c1B}「ありがとう。楽しんでくるよ」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you. We shall enjoy ourselves.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:05}{c1B}「また後でねー」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "See you later!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『‥‥あ、アーデルハイドと舞さんだ。映画、観終わったみたいだな』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "...Oh, there's Adelheid and Mai-san. Looks like the movie's over.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『どうだった、貴族兄。楽しめた？』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "How was it, Noble Bro? Did you have fun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:0B}{c1B}「‥‥＜バトルファイターズ＞が観たかったのに、＜Ａｎｏｔｈｅｒ　Ｄａｙ＞という映画になっていた」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "...I wanted to see 'Battle Fighters', yet somehow it had become a movie called 'Another Day'.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:0B}{c1B}「自分の観たい映画を観るのも、難しいことなのだな」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Even seeing the movie one wants to see is a difficult thing, it would seem.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:05}{c1B}「ごめんなさーい。私も映画の観方、ちゃんと覚えてなくてー」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm so sorryyy. I didn't quite remember how to go see a movie, either...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『あからさまに自分の観たい映画に変えたな‥‥』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "She blatantly switched it to the one she wanted to see...",
+   "status": "done",
    "notes": ""
   }
  ]

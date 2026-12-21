@@ -6,7 +6,8 @@ the same trip with loud delinquent Junpei Suo (Haten High). Game 9: the next win
 assignments and a supernatural plot. Line ids start with the game number.
 Work only on the batches named in your dispatch, one at a time in the order given, each to a passing check before the
 next. Do all translation yourself; do not dispatch subagents.
-Read files over ~4 KB with Read and offset/limit (e.g. limit 400), never whole: a whole read comes back cut.
+Other translators work beside you and share the scratchpad: put your first batch's number in every scratch file name
+(`b021_grep.py`). Read files over ~4 KB with Read and offset/limit (e.g. limit 400), never whole: a whole read comes back cut.
 
 ## Read first
 1. `docs/style-reference.md` - your game's voice table and the example pairs. Match these voices.

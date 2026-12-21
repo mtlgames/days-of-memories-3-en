@@ -28,6 +28,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 from collections import Counter
 from functools import cache
 from pathlib import Path
@@ -66,7 +67,16 @@ def docs():
 
 
 def write_doc(path, doc):
-    path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    for left in range(20, -1, -1):  # Windows refuses while a parallel agent reads the file
+        try:
+            tmp.replace(path)
+            return
+        except OSError:
+            if not left:
+                raise
+            time.sleep(0.25)
 
 
 def src(entry):
@@ -134,6 +144,8 @@ def kind(char):
 
 def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
+    if term not in jp:  # the usual case, and much cheaper than the regex
+        return False
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (
@@ -184,7 +196,7 @@ def problems(entry, en, terms):
         out.append("blank at the start or end")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
-    if entry.get("op") and "  " in plain:
+    if entry.get("op") and "  " in en:  # not `plain`: "a {given} b" is one space on each side
         out.append("double space")
     if entry.get("op") == "dialogue":
         if "{nl}" in en and "{nl}" not in jp:
@@ -214,7 +226,8 @@ def problems(entry, en, terms):
         out += [f"glossary Avoid: {a}" for a in avoid if hit is not None and re.search(rf"\b{re.escape(a)}\b", en)]
     names = [j for jps, _, _ in terms for j in jps if j in PEOPLE]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form not in en.lower():
+        if jp_form in jp_plain and en_form not in en.lower() and any(
+                n + jp_form in jp_plain and n + jp_form not in names for n in names):
             out.append(f"honorific {jp_form} needs {en_form}")
     if not entry.get("op"):
         try:
@@ -549,15 +562,17 @@ def main(argv):
         return check_all(entries, terms_, cmd == "lint")
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
-    failed = 0
+    failed, good = 0, {}
     for batch in names:
         bad, rows = check_batch(batch, entries, terms_)
         failed += bool(bad)
         print(f"{batch}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
-        if cmd == "merge" and not bad:
-            merge(rows, overwrite)
+        if not bad:
+            good |= rows
+    if cmd == "merge" and good:
+        merge(good, overwrite)  # one pass over script/ for all the batches
     return 1 if failed else 0
 
 

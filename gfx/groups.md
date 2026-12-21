@@ -43,3 +43,27 @@ Scenes: `g7_saveload` (save, load, config pages, confirm box), `g7_ev000` `g9_ev
   right only up to the screen edge (x=256), else `small=True`; それから banner -> `Afterward`. Game 7's 月 and 日 between
   the date digits: replace 月 by a `/` (as game 9 already does) and remove 日, in the banner cells and the loose cells.
 - 7_obj_02, 9_obj_02: buttons 早送り -> `Skip`, ログ -> `Log`, コンフィグ -> `Config` (normal + pressed); keep the button letters.
+
+## places
+Scenes: `g7_ev000` `g8_ev000` `g9_ev000` (banner at the top left of both screens), the map screens of each game.
+Banners obj_03_* (white with a dark red outline, drawn at the left end of the date bar): the date starts at x=36 of the right-hand bar, so on the
+top screen a banner may be up to about 120 px wide; check the widest one against the bar. Map tags obj_04_* (64x24, three states):
+text sits right of the white tab; keep the 64 px tag, narrow (track=-1, not bold) before anything else, never abbreviate.
+- 7_obj_03_01: `Schoolyard` `Classroom` `Studio` `Library` `Cafeteria` `Rooftop` `Seisho Academy Bus` `Seisho Academy` `Tour Bus`
+- 7_obj_03_02: `Shinkaku-ji` `Minazuki Film Village` `Gion` `Ura 108 Torii` `Trolley Train` `Hoyo-ji Pagoda` `Hell Gate` `Inside the Pagoda`
+- 7_obj_03_03 (cells 8..15): `Snow Room` `Moon Room` `Flower Room` `Lobby` `Great Hall` `Bathhouse` `Lobby` `Inn`
+- 8_obj_03_01: `Schoolyard` `Classroom` `Staff Room` `Behind School` `School Store` `Rooftop` `Haten High Bus` `Haten High` `Tour Bus`
+- 9_obj_03_01: `Seisho Academy` `Haten High` `NeoGeo Mall` `Apartment` `Aoihana Harbor` `Pao Pao Cafe` `Downtown` `Downtown at Night`
+  `Party Hall` `My Room` `Hell Gate` `Aoihana`
+- 7_obj_04_01: `Schoolyard` `Library` `Rooftop` `Studio` `Classroom` `Cafeteria`; 7_obj_04_02: `Seat 1`..`Seat 6`;
+  7_obj_04_03: `Great Hall` `Snow Room` `Moon Room` `Flower Room` `Bathhouse` `Lobby`
+- 8_obj_04_01: `Schoolyard` `School Store` `Staff Room` `Rooftop` `Classroom` `Behind School`
+- 9_obj_04_01: `Seisho` `Haten High` `NeoGeo Mall` `Apartment` `Harbor` `Pao Pao Cafe`
+
+## names
+Scenes: the attract movie after the title screen (nameplates), `g7_extra` and the album pages (tabs). Full names, given name first.
+- com_a_obj_02 (white-edged pink script): `Athena Asamiya` `Angel` `Kula Diamond` `Whip` `Misato Kamisagi` `Leona` `Rimururu`
+- com_a_obj_03: `Xiao Lon` `Nakoruru` `Haruka Kamisagi` `Mina Majikina` `Mai Shiranui` `Yuri Sakazaki`
+- com_a_obj_04: `Akari Ichijo` `Athena Asamiya` `Nakoruru` `Hibiki Takane` `Hotaru Futaba` `Mai Shiranui` `Rena Takita` `Rose` `Athena Hatsushiro`
+- com_a_obj_06, 07, 08 (album tabs, normal + selected): the first name as in the Japanese; その他 -> `Others`; 初代アテナ -> `Hatsushiro`
+  (tells the two Athenas apart).

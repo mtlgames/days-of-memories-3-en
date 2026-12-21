@@ -80,7 +80,7 @@ def confirm_box():
     img = load("7_subbg_03")
     flat(img, 44, 206, 66, 98, WHITE + (255,))
     k = dict(ink=(0, 0, 0), bold=False)
-    draw(img, 94 - measure("OK to", False), 69, "OK to", **k)
+    draw(img, 93 - measure("OK to", False), 69, "OK to", **k)
     w = measure("replace", False, 1, -1)
     draw(img, 96 + (36 - w) // 2, 69, "replace", track=-1, **k)
     draw(img, 134, 69, "this data?", **k)
@@ -147,7 +147,7 @@ def sprites():
     # Yes / No: 41 dim, 42 selected, 43 dim, 44 selected
     for cell, text, style, y in ((41, "Yes", HDR_DIM, 5), (42, "Yes", HDR_SEL, 4), (43, "No", HDR_DIM, 5), (44, "No", HDR_SEL, 4)):
         img = load(A, cell)
-        flat(img, 4, 43, 3, 16, img.getpixel((40, 2)))
+        flat(img, 4, 43, 3, 17,img.getpixel((40, 2)))
         centred(img, 23.5, y, text, bold=True, **style)
         save(img, A, cell)
 
@@ -182,7 +182,7 @@ def bars(game, spans, text_box, text_cx, slash=None):
             shift_erase(img, a, b)
         clean[cell] = img.copy()
         if slash:
-            paste(img, g, slash[cell] - gw // 2 - 0, 4)
+            paste(img, g, slash[cell] - gw // 2, 1)
             save(img, A, cell)
     for cell, base in ((23, 0), (24, 1)):
         img = load(A, cell)
@@ -221,7 +221,8 @@ def loose_date_cells():
     A = "7_obj_01"
     g, gw = glyph_slash()
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
-    paste(img, g, (16 - gw) // 2, 2)
+    ys = [y for _, y in g]  # the glyph keeps the rows it has in the bar
+    paste(img, g, (16 - gw) // 2, (16 - (max(ys) - min(ys) + 1)) // 2 - min(ys))
     save(img, A, 28)
     save(Image.new("RGBA", (16, 16), (0, 0, 0, 0)), A, 29)
 

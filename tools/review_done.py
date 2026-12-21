@@ -39,21 +39,25 @@ def main(batches):
     if REVIEW.exists():
         rev = {ln.split("\t")[0]: ln for ln in REVIEW.read_text(encoding="utf-8").splitlines() if ln.strip()}
     polish = POLISH.read_text(encoding="utf-8") if POLISH.exists() else "# Polish pass\n\nDeferred Minor findings.\n"
-    for b in batches:
+    ready = [b for b in batches if (ROOT / f"work/review/{b}.report.md").exists()]
+    for b in sorted(set(batches) - set(ready)):
+        print(f"{b}: no report")
+    if not ready:
+        return
+    out = run("merge", *ready, "--overwrite")[1]  # the fixed .out.tsv is newer than script/
+    print(out)
+    if "merged:" not in out:
+        sys.exit("nothing merged")
+    for b in ready:
+        if f"{b}: OK" not in out.splitlines():
+            continue
         report = ROOT / f"work/review/{b}.report.md"
-        if not report.exists():
-            print(f"{b}: no report")
-            continue
-        code, out = run("merge", b)
-        if code:
-            print(f"{b}: merge failed: {out[-300:]}")
-            continue
         f = findings(report.read_text(encoding="utf-8"))
         n = len(f["Critical"]) + len(f["Important"])
         rev[b] = f"{b}\t{'fixed' if n else 'ok'}\t{n} critical/important applied or rejected, {len(f['Minor'])} minor"
         if f"## {b}\n" not in polish:
             polish += f"\n## {b}\n" + "".join(f"- [ ] {m}\n" for m in f["Minor"])
-        print(f"{b}: {rev[b].split(chr(9), 1)[1]} | {out.splitlines()[-1]}")
+        print(f"{b}: {rev[b].split(chr(9), 1)[1]}")
     REVIEW.write_text("".join(rev[k] + "\n" for k in sorted(rev)), encoding="utf-8", newline="\n")
     for _ in range(10):  # qa_gate verdict (story pass) may hold the file for a moment on Windows
         try:

@@ -142,6 +142,7 @@ def import_bg(img: Image.Image, char: Char, pal: list[int], nscr: bytes, where: 
     img = img.convert("RGBA")
     if img.size != (w * 8, h * 8):
         raise ValueError(f"{where}: {img.size}, the screen is {(w * 8, h * 8)}")
+    px_at = img.load()
     want: dict[int, list[tuple[int, list[int]]]] = {}
     for n, e in enumerate(ents[: w * h]):
         t = e & 0x3FF
@@ -150,7 +151,7 @@ def import_bg(img: Image.Image, char: Char, pal: list[int], nscr: bytes, where: 
         fh, fv = bool(e & 0x400), bool(e & 0x800)
         base, size = ((e >> 12) * 16, 16) if char.bpp == 4 else (0, 256)
         old = flip(char.tiles[t], fh, fv)
-        new = [to_index(img.getpixel((n % w * 8 + i % 8, n // w * 8 + i // 8)), old[i], pal, base, size,
+        new = [to_index(px_at[n % w * 8 + i % 8, n // w * 8 + i // 8], old[i], pal, base, size,
                         f"{where} cell {n % w},{n // w}", True) for i in range(64)]
         want.setdefault(t, []).append((n, flip(new, fh, fv)))
     moved = []
@@ -251,17 +252,28 @@ def import_cell(n: int, img: Image.Image, cells: Cells, char: Char, pal: list[in
     img = img.convert("RGBA")
     cell = cells.cells[n]
     x0, y0, x1, y1 = bounds(cell)
-    if at in (None, (x0, y0)) and img.size == (x1 - x0, y1 - y0) and in_place(n, img, cells, char, pal, where):
-        return
+    if at in (None, (x0, y0)) and img.size == (x1 - x0, y1 - y0):
+        try:
+            if in_place(n, img, cells, char, pal, where):
+                return
+        except ValueError:  # a colour from another sprite's palette row: only a new layout can place it
+            if len({o[2] >> 12 for o in cell}) == 1:
+                raise
     relayout(n, img, cells, char, pal, where, at or (x0, y0))
 
 
 def users(cells: Cells, char: Char, skip: int) -> set[int]:
-    return {t for i, c in enumerate(cells.cells) if i != skip for o in c for _, _, t, _ in pixels(o, cells, char)}
+    return {t for i, c in enumerate(cells.cells) if i != skip for o in c for t in tiles_of(o, cells, char)}
+
+
+def tiles_of(o: list[int], cells: Cells, char: Char) -> range:
+    first, (_, _, w, h) = first_tile(o, cells, char), place(o)
+    return range(first, first + w * h // 64)
 
 
 def in_place(n, img, cells, char, pal, where) -> bool:
     x0, y0, _, _ = bounds(cells.cells[n])
+    px_at = img.load()
     new: dict[int, list[int]] = {}
     top = {}  # screen pixel -> sprite that shows it
     for k, o in enumerate(cells.cells[n]):
@@ -277,7 +289,7 @@ def in_place(n, img, cells, char, pal, where) -> bool:
             tile = new.setdefault(t, list(char.tiles[t]))
             if top.get((x, y), k) != k:
                 continue  # covered by another sprite
-            v = to_index(img.getpixel((x - x0, y - y0)), char.tiles[t][i], pal, base, size, f"{where} {x - x0},{y - y0}", False)
+            v = to_index(px_at[x - x0, y - y0], char.tiles[t][i], pal, base, size, f"{where} {x - x0},{y - y0}", False)
             if owner.setdefault((t, i), v) != v:
                 return False  # one tile, two looks
             if v and (x, y) not in top:
@@ -300,33 +312,56 @@ def split(w: int, h: int):
         x = 0
         while x < w:
             size = max((s for s in SIZES.values() if s[1] == row and s[0] <= max(w - x + 7 & ~7, 8)), default=None)
-            if size is None:  # no sprite is this tall and this narrow
+            if size is None and not x:  # no sprite is this tall and this narrow
                 row //= 2
-                if x:
-                    raise AssertionError((w, h, x, y))
                 continue
+            size = size or min(s for s in SIZES.values() if s[1] == row)  # row's last piece: the rest stays transparent
             yield x, y, *size
             x += size[0]
         y += row
 
 
+def pieces(layer: dict, layers: int):
+    """Sprites (x, y, w, h) that cover a layer's pixels: from 0, 0 when it is the only one, else from its own corner."""
+    if not layer:
+        return
+    x0, y0 = (0, 0) if layers == 1 else (min(x for x, _ in layer), min(y for _, y in layer))
+    for x, y, w, h in split(max(x for x, _ in layer) + 1 - x0, max(y for _, y in layer) + 1 - y0):
+        yield x0 + x, y0 + y, w, h
+
+
 def relayout(n, img, cells, char, pal, where, at) -> None:
     old = cells.cells[n]
-    keep0, keep1, keep2 = old[0][0] & 0x3F00 & ~0x0300, 0, old[0][2] & 0xFC00  # mode, colours; priority, palette row
-    base, size = ((keep2 >> 12) * 16, 16) if char.bpp == 4 else (0, 256)
+    keep0, keep1, prio = old[0][0] & 0x3F00 & ~0x0300, 0, old[0][2] & 0x0C00  # mode, colours; priority
     per = max(cells.unit // (char.bpp * 8), 1)  # tiles per tile number
     busy = users(cells, char, n)
-    free = sorted({t for o in old for _, _, t, _ in pixels(o, cells, char)} - busy)
+    free = sorted({t for o in old for t in tiles_of(o, cells, char)} - busy)
+    px_at = img.load()
     mine = set(free)
     out = []
-    w, h = img.size
-    for x, y, sw, sh in split(w, h):
+    # Sprites of a mixed cell (text over a bar) have a palette row each: one layer per row, bottom sprite's row first,
+    # every pixel in the first row that has its colour. The layers share no pixel, so their order doesn't matter.
+    layers = {row: {} for row in dict.fromkeys(o[2] >> 12 for o in reversed(old))}
+    for y in range(img.height):
+        for x in range(img.width):
+            for last, row in enumerate(layers, 1):
+                base, size = (row * 16, 16) if char.bpp == 4 else (0, 256)
+                try:
+                    v = to_index(px_at[x, y], 0, pal, base, size, f"{where} {x},{y}", False)
+                except ValueError:
+                    if last == len(layers):
+                        raise
+                    continue
+                if v:
+                    layers[row][x, y] = v
+                break
+    for x, y, sw, sh, row in [(x, y, sw, sh, row) for row in layers for x, y, sw, sh in pieces(layers[row], len(layers))]:
+        layer, keep2 = layers[row], prio | row << 12
         need = sw * sh // 64
         block = [[0] * 64 for _ in range(need)]
-        for py in range(min(sh, h - y)):
-            for px in range(min(sw, w - x)):
-                block[py // 8 * (sw // 8) + px // 8][py % 8 * 8 + px % 8] = to_index(
-                    img.getpixel((x + px, y + py)), 0, pal, base, size, f"{where} {x + px},{y + py}", False)
+        for py in range(sh):
+            for px in range(sw):
+                block[py // 8 * (sw // 8) + px // 8][py % 8 * 8 + px % 8] = layer.get((x + px, y + py), 0)
         if not any(any(t) for t in block):
             continue
         start = next((t for t in free if t % per == 0 and all(t + k in mine for k in range(need))), None)
@@ -466,7 +501,7 @@ def selftest() -> None:
                 assert in_place(n, img, cells, char, pal, asset), (asset, n)
         assert char.save() == get(ncgr) and cells.save() == get(layout), asset
         for n, img in enumerate(shots):
-            if img and trim(img)[1] and len({o[2] >> 12 for o in cells.cells[n]}) == 1:
+            if img and trim(img)[1]:
                 relayout(n, img, cells, char, pal, asset, bounds(cells.cells[n])[:2])
                 char, cells = Char(char.save()), Cells(cells.save())
                 assert trim(render_cell(cells.cells[n], cells, char, pal)) == trim(img), (asset, n)

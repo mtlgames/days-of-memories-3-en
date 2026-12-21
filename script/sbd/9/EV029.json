@@ -14,8 +14,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「{given}！」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{given}!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『ほたる。お前も来てたのか』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Hotaru. So you're here, too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「うん。買い物帰りに休憩してたんだ」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh. I was taking a break on the way home from shopping.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「ね、ね、{given}。なにかおごってよ！」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, {given}. Treat me to something!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『なんで僕が‥‥』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Why should I...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「いいじゃない！　ほたるのおしゃべりに付き合ってよ！」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, please? Keep Hotaru company for a little chat!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『仕方ないな。じゃあ、なにを買いますかね』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, all right. Now then, what should I get you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "op": "choice",
    "group": "choice_9",
    "jp": "クレープ#パフェ",
-   "en": "",
-   "status": "todo",
+   "en": "A crepe#A parfait",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『バナナチョコクレープでいいか？』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Is a chocolate banana crepe okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「うん！　大好き！」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh! I love those!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}（う‥‥なんか笑顔がまぶしいな）{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "(Ugh... That smile of hers is kind of dazzling.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「{given}、覚えてたの？　ほたるがこのクレープ気に入ってたこと」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "You remembered, {given}? That this crepe was Hotaru's favorite?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『当然だろ。何度おごらされたと思ってるんだよ』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Of course I did. How many times do you think you made me buy you one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「そうだよねえ。覚えてるよねえ」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "That's right, huh? You do remember, don't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『なにニヤニヤしてるんだよ。ヘンな奴だなあ』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "What are you grinning about? You're a strange one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『そこのデンジャラスモンゴリアンパフェください』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "One of those Dangerous Mongolian Parfaits, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「えっ‥‥そんなにたくさん食べられないよぉ」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...? But I can't eat that muuuch...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『おごってもらっておいて贅沢言わない』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "No being picky when somebody's treating you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『ほら、１５分以内に食べきったら記念品贈呈だって。いけいけ！』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Look, it says you get a souvenir if you finish it within 15 minutes. Go, go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「うう‥‥ひどいんだから‥‥」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Uuu... You're so mean...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:06}{c1B}「こうなったら、ほたるがんばっちゃう！」{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Then Hotaru's just going to have to do her best!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『おう！　食べ尽くせー！』{page}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "That's the spirit! Eat it all up!",
+   "status": "done",
    "notes": ""
   }
  ]

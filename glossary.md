@@ -53,7 +53,7 @@ G7 / G8 / G9 = game 7 (Aoi Sendo), 8 (Junpei Suo), 9 (Atsushi Kosaka).
 | アンディ | Andy | | Andy Bogard | |
 | ロバート | Robert | | Robert Garcia | |
 | ギース | Geese | | Geese Howard | |
-| ロック・ハワード / ロック | Rock Howard / Rock | | | |
+| ロック・ハワード / ロック | Rock Howard / Rock / a lock | | "a lock" only for a door lock (8/EV194/0045) | |
 | ビリー | Billy | | Billy Kane | |
 | テリー | Terry | | | |
 | 徳川慶寅 / 慶寅 | Yoshitora Tokugawa / Yoshitora | | | |
@@ -108,6 +108,7 @@ G7 / G8 / G9 = game 7 (Aoi Sendo), 8 (Junpei Suo), 9 (Atsushi Kosaka).
 | サウスタウン | South Town | | | Southtown |
 | ギースタワー | Geese Tower | | | |
 | 地獄門 | Hell Gate | | | Gate of Hell |
+| 雪の間 / 月の間 / 花の間 | Snow Room / Moon Room / Flower Room | | inn rooms, as on the map tags | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -196,4 +197,17 @@ G7 / G8 / G9 = game 7 (Aoi Sendo), 8 (Junpei Suo), 9 (Atsushi Kosaka).
 - Akari's hiragana English: れっつごー "Let's go-go!", のーぷろぶれむ "No prob-lem-o!", しゃらっぷ "Shaddup!", すとーっぷ "Stoooop!", あいむあんですたんど "I am understand!", びゅーてぃほー "Byoo-tiful!", どんとうおぅりぃ "Don't you worry-worry!". Ordinary nouns stay normal English.
 - Sounds: キーンコーンカーンコーン `*Ding-dong-dang-dong*`; ＰＬＬＬＬ / プルルル `*Brrring*`; ビシィッ (whip) `*Crack!*`; プシュー `*Pshhh*`; カリ。 (Leona) `*Scratch.*`; ワオオーン `*Awoooo!*`; ガラッ (door) `*Rattle*`; プイッ / フイッ `*Turns away*`; スッ `*Swish*`; バシッ `*Whap!*`; ガッ `*Thunk!*`; ざわざわ `*Murmur, murmur...*`; シーン `*Silence*`; キョロキョロ `*Glance, glance...*`; チュンチュン `*Chirp chirp*`; ピンポンパンポーン `*Bing-bong-bang-bong*`; ピンポーン `*Ding-dong*`; ダッ `*Dash*`; タッ `*Tap*`; ドサッ `*Thud*`; グイッ `*Grab*`; ドカーン `*Kaboom!*`; キイイイ‥‥ン `*Skreeee...*`; ガーン `*Shock!*`; ズコーッ `*Trip!*`; ガクッ `*Slump*`; トホホ `Boo-hoo`; やれやれ (G9 hero) `Good grief`.
 - Wrong speaker tags in the original (translate for the real speaker, tag stays): G7 EV086/0001 Tsunami, EV182/0005 Athena, EV075/0000 the player; G8 EV044/0042-0043 swapped; G9 EV183/0053 Asamiya, EV113/0071 Hatsushiro.
-- A glossary name in the JP needs the name somewhere in the line; rephrase naturally rather than bolt it on. A lone ♪ line keeps empty English.
+- A glossary name in the JP needs the name somewhere in the line; rephrase naturally rather than bolt it on. A ♪-only line stays `♪♪♪`. An address that breaks a character's habit ({given}君 for {surname}君) stays as in the JP.
+- Wave 1, story: 関わらないで (Nakoruru) -> "Stay out of it."; いつものことだから全然ヘーキ -> "It happens all the time, so I'm totally fine!"; これで私の恋は安泰 -> "Now my love life is safe and sound!"; それ以上入るな。撮影中だ -> "Not one step closer. We are filming."; 殺気？ -> "Bloodlust?"; 仏の顔も三度まで -> "Even Buddha only forgives three times".
+- Wave 1, terms: 古文書 -> old documents; 町のご老人 -> the town's old folks; 町長 -> mayor; ハワード財閥 -> Howard Group; 不知火半蔵 -> Hanzo Shiranui; 無双真伝流 -> Muso Shinden-ryu; 高嶺源蔵 -> Genzo Takane; 楓 -> Kaede; チャイナ服 -> Chinese dress; 恋のお守り -> love charm; 絵馬 -> prayer plaque; 茶屋 -> teahouse; 殺陣 / チャンバラ -> swordfight; 舞妓体験 -> maiko dress-up; 百人一首 -> Hyakunin Isshu; いろはかるた -> iroha proverb cards; お姫様だっこ -> carry like a princess; 留年 -> held back; 工場見学 -> factory tour; 刹那監督 -> Director Setsuna; 先生様 / 先生さま -> Sensei-sama; {surname}はん (Akari) -> {surname}-han; ゴーヤーチャンプルー -> goya chample; ハレンチ -> scandalous; 神閣寺パフェ -> Shinkaku-ji Parfait; 三条城ワッフル -> Sanjo Castle Waffles; タニシ -> mud snail; 天然 -> natural-born airhead.
+- Wave 2, terms: 団子 -> dumplings (だんご屋 dumpling shop), never "dango"; 香り勝負 -> kaori contest (clue to Kojiroh's name); 撮影隊 -> film crew; 殺陣講習 -> swordfight lesson; 恋のおみくじ -> love fortune; ツバメ返し -> Swallow Cut; 奥義 -> secret technique; カット！　もういいぞ -> "Cut! That will do."; maiko and oiran 〜はん -> -han.
+- Wave 2, more: ホーミー -> throat singing (ホーミー作戦 throat-singing plan), never "khoomei"; 仲居さん -> Miss Landlady (to Nakoruru); 王様ゲーム -> King Game; ハワード財団 / 財閥 -> Howard Group; 果たし状 -> letter of challenge; コダマ -> Kodama; スラッシュキック -> Slash Kick; 地獄の門 (Genjuro's joke) -> the gate of Hell; 相合傘 -> love umbrella; くの一 -> kunoichi; タッ is `*Dash*` when somebody runs off.
+- More wrong speaker tags: G7 EV022/0020 is Ash, EV161/0052 the player's thought.
+- Wave 3, terms: 災い (Xiao Lon) -> calamity, 災難 -> disaster; 影 (on Xiao Lon) -> shadow; 恋のサイン -> love sign; 禊 -> purification rite; 浄化 -> purify; 虎徹の地 -> the land of Kotetsu; 学生さん (Haohmaru) -> lad; ダボー (Yuri) -> "Double whammy!"; 妹属性 -> the little-sister type; ミリメシ -> mil-chow; 反省文 -> letter of apology; 髪留め -> hair clip; ゴスロリ -> Gothic Lolita; デートシミュレーション -> date simulation; 模擬訓練 -> mock drill; 任務 / ミッション -> mission; サヨナラ (Misato's sister) -> farewell; 人力車 -> rickshaw; 絵ハガキ -> postcard; スノーグローブ -> snow globe; みたらし団子 -> mitarashi dumplings; お汁粉 -> sweet red bean soup; ネオポケ -> NeoGeo Pocket; バラの砂糖漬け -> candied rose petals; プリンセスオブお嬢様 -> Princess of Highborn Ladies.
+- Wave 3, Akari: 姉ちゃん / 姉さん (to Rena) -> Nee-chan; ローズ姉さん -> Rose-neesan; アーデルハイド兄さん -> Adelheid-niisan; さんきゅうべりまっちょ -> "Thank ya very macho!"; えねるぎぃだうん -> "energy down-down"; すいーつのきんぐ -> "King o' Sweets"; ほな、さいなら -> "Welp, see ya!"; ろりこん -> "some kinda creep".
+- Wave 3, tone (D8): no line comments on a girl's chest, thighs or underwear, and nothing of the kind near Akari, Hotaru or Rimururu: replace it with a harmless tease (height, sweet tooth, messy sleeper) that the reply still fits, and report it as TONE.
+- "gonna" / "wanna" / "gotta", Misato: the real Misato (G7 before EV247) does not use them; from EV247 on she is Haruka and may.
+- K': never "K's" (it loses his name's apostrophe) and never "K''s": rephrase ("that is just how K' looks", "K' is here"). 俺様 (G8 hero) -> yours truly. スタスタ -> `*Tap, tap, tap*`.
+- Wave 3, sounds: なでなで / ぽんぽん `*Pat, pat*`; バサッ `*Flump!*`; パタン `*Click*`; じっ `*Stare...*`; ドン `*Bump!*`; ドカッ `*Wham!*`; ドシン `*Thud!*`; グッ `*Clench*`; ガシッ `*Grab!*`; ヨロッ `*Stagger...*`; ガクーッ `*Sluuump!*`; ふきふき `*Wipe, wipe*`; ごしごし `*Scrub, scrub*`; コンコン `*Knock knock*`; ピピピ (alarm) `*Beep beep beep...*`; カーン (swords) `*Claaang!*`; ガガッ `*Ka-crack!*`; シュウウウ `*Hissss...*`; バリンッ `*Smash!*`; すー `Zzz...`.
+- Wave 1, moves: 弧月斬 -> Kogetsu Zan; 猪鹿蝶 -> Ino-Shika-Cho; 燕翼 -> En'yoku; ちょうアッパー -> Chou Upper; 百鬼夜行 -> Night Parade of a Hundred Demons; 劾鬼・清姫 -> Gakki: Kiyohime; カント シキテ -> Kanto Shikite; しゃぼん飛ばし -> Shabon Tobashi.
+- Wave 1, sounds: バキッ `*Pow!*`; ビシイッ as a slap `*Smack!*`; てくてく `*Step, step, step*`; タタッ `*Tap tap tap...*`; ダダダッ `*Thud-thud-thud!*`; ビュッ `*Whoosh!*`; カランコロン `*Jingle-jangle*`; ピポパポピ `*Beep boop beep*`; バッシャーン `*Splaaash!*`; ドッボーン `*Kersplash!*`; ガクンッ `*Lurch!*`; ぶ～ん `*Bzzzz*`; ごくごく `*Gulp, gulp...*`; ギュッ (hug) `*Squeeze*`; ギイン `*Clang!*`.
