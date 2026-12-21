@@ -152,12 +152,15 @@ def wrap(text: str, widths: dict[str, int], limit: int) -> list[str]:
     for para in text.split("\n"):
         words = para.split(" ")
         row = words[0]
+        px, space = width(row, widths), width(" ", widths)
         for w in words[1:]:
-            if width(row + " " + w, widths) > limit + 1:  # the last glyph's blank column may stick out
+            wpx = width(w, widths)
+            if px + space + wpx > limit + 1:  # the last glyph's blank column may stick out
                 rows.append(row)
-                row = w
+                row, px = w, wpx
             else:
                 row += " " + w
+                px += space + wpx
         rows.append(row)
     return rows
 

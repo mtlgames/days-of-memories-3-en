@@ -51,14 +51,8 @@ def marker(entry: dict, widths: dict[str, int]) -> str:
     if entry.get("op") == "dialogue":
         # Three rows to the edge: words picked so the engine's own wrap gives the rows wrap() predicts.
         # Odd lines take one row: 527 full boxes would push a file past its 16-bit size field.
-        text, words = tag, (FILLER * 4).split()
         most = 1 if int(eid[-1]) % 2 else insert.DIALOGUE_ROWS
-        for w in words:
-            rows = font_en.wrap(text + " " + w, widths, insert.DIALOGUE_W)
-            if len(rows) > most:
-                break
-            text += " " + w
-        return text
+        return " ".join(font_en.wrap(f"{tag} {FILLER * 2}".rstrip(), widths, insert.DIALOGUE_W)[:most])
     if entry.get("op") == "choice":
         n = entry["jp"].count("#") + 1
         # four full rows would pass the 256-byte parser buffer

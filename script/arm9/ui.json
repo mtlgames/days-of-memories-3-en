@@ -9,8 +9,8 @@
    "raw_len": 12,
    "group": "ui_popup",
    "jp": "コンプリート",
-   "en": "",
-   "status": "todo",
+   "en": "100% Complete!",
+   "status": "done",
    "notes": "100% Complete popup line 1"
   },
   {
@@ -22,8 +22,8 @@
    "raw_len": 22,
    "group": "ui_popup",
    "jp": "おめでとうございます！",
-   "en": "",
-   "status": "todo",
+   "en": "Congratulations!",
+   "status": "done",
    "notes": "100% Complete popup line 2"
   },
   {
@@ -35,8 +35,8 @@
    "raw_len": 22,
    "group": "ui_popup",
    "jp": "「スペシャルシナリオ」",
-   "en": "",
-   "status": "todo",
+   "en": "The \"Special Scenario\"",
+   "status": "done",
    "notes": "100% Complete popup line 3"
   },
   {
@@ -48,8 +48,8 @@
    "raw_len": 18,
    "group": "ui_popup",
    "jp": "が追加されました！",
-   "en": "",
-   "status": "todo",
+   "en": "has been added!",
+   "status": "done",
    "notes": "100% Complete popup line 4"
   },
   {
@@ -61,8 +61,8 @@
    "raw_len": 59,
    "group": "ui_system",
    "jp": "バックアップデータが破損しています。{nl}データを初期化します。",
-   "en": "",
-   "status": "todo",
+   "en": "The backup data is corrupted.{nl}It will now be initialized.",
+   "status": "done",
    "notes": "Backup corrupt; ptr slot 0x0203BC64"
   },
   {
@@ -74,8 +74,8 @@
    "raw_len": 65,
    "group": "ui_system",
    "jp": "バックアップデータを初期化しています。{nl}電源を切らないでください。",
-   "en": "",
-   "status": "todo",
+   "en": "Initializing the backup data.{nl}Do not turn off the power.",
+   "status": "done",
    "notes": "Initializing backup; ptr slot 0x0203BC60"
   },
   {
@@ -87,8 +87,8 @@
    "raw_len": 74,
    "group": "ui_system",
    "jp": "データを読めませんでした。{nl}電源を切って、{nl}カードを差し込み直してください。",
-   "en": "",
-   "status": "todo",
+   "en": "The data could not be read.{nl}Turn off the power,{nl}then reinsert the card.",
+   "status": "done",
    "notes": "Read error; ptr slot 0x0203BC5C"
   },
   {
@@ -100,8 +100,8 @@
    "raw_len": 74,
    "group": "ui_system",
    "jp": "データを書けませんでした。{nl}電源を切って、{nl}カードを差し込み直してください。",
-   "en": "",
-   "status": "todo",
+   "en": "The data could not be written.{nl}Turn off the power,{nl}then reinsert the card.",
+   "status": "done",
    "notes": "Write error; ptr slot 0x0203BC58"
   },
   {
@@ -113,8 +113,8 @@
    "raw_len": 6,
    "group": "ui_button",
    "jp": "初期化",
-   "en": "",
-   "status": "todo",
+   "en": "erase",
+   "status": "done",
    "notes": "Initialize confirm button on 7/sys/subbg_03"
   },
   {
@@ -126,8 +126,8 @@
    "raw_len": 16,
    "group": "ui_album",
    "jp": "？？？？？？？？",
-   "en": "",
-   "status": "todo",
+   "en": "????????",
+   "status": "done",
    "notes": "Locked ending title placeholder"
   },
   {
@@ -139,8 +139,8 @@
    "raw_len": 36,
    "group": "ui_album",
    "jp": "見たいエンディングを選んでください。",
-   "en": "",
-   "status": "todo",
+   "en": "Choose an ending to watch.",
+   "status": "done",
    "notes": "Ending select bottom prompt"
   },
   {
@@ -152,8 +152,8 @@
    "raw_len": 16,
    "group": "ui_album",
    "jp": "？？？？？？？？",
-   "en": "",
-   "status": "todo",
+   "en": "????????",
+   "status": "done",
    "notes": "Locked sound track placeholder"
   },
   {
@@ -165,8 +165,8 @@
    "raw_len": 34,
    "group": "ui_album",
    "jp": "聴きたいサウンドを選んでください。",
-   "en": "",
-   "status": "todo",
+   "en": "Choose a sound to listen to.",
+   "status": "done",
    "notes": "Sound select bottom prompt"
   },
   {
@@ -178,8 +178,8 @@
    "raw_len": 24,
    "group": "ui_map",
    "jp": "移動先を選んでください。",
-   "en": "",
-   "status": "todo",
+   "en": "Choose where to go.",
+   "status": "done",
    "notes": "Map destination prompt"
   },
   {
@@ -191,8 +191,8 @@
    "raw_len": 24,
    "group": "ui_popup",
    "jp": "メニューからエキストラが",
-   "en": "",
-   "status": "todo",
+   "en": "You can now select",
+   "status": "done",
    "notes": "Extra unlocked popup line 1"
   },
   {
@@ -204,8 +204,8 @@
    "raw_len": 28,
    "group": "ui_popup",
    "jp": "選択できるようになりました。",
-   "en": "",
-   "status": "todo",
+   "en": "Extra from the menu.",
+   "status": "done",
    "notes": "Extra unlocked popup line 2"
   },
   {
@@ -217,8 +217,8 @@
    "raw_len": 4,
    "group": "ui_name",
    "jp": "名字",
-   "en": "",
-   "status": "todo",
+   "en": "Enter your surname.",
+   "status": "done",
    "notes": "Name entry surname tab/label"
   },
   {
@@ -230,8 +230,8 @@
    "raw_len": 4,
    "group": "ui_name",
    "jp": "名前",
-   "en": "",
-   "status": "todo",
+   "en": "Enter your given name.",
+   "status": "done",
    "notes": "Name entry given-name tab/label"
   },
   {
@@ -243,8 +243,8 @@
    "raw_len": 4,
    "group": "ui_name",
    "jp": "名字",
-   "en": "",
-   "status": "todo",
+   "en": "Enter your surname.",
+   "status": "done",
    "notes": "Name entry prompt prefix A (original says 名字)"
   },
   {
@@ -256,8 +256,8 @@
    "raw_len": 4,
    "group": "ui_name",
    "jp": "名字",
-   "en": "",
-   "status": "todo",
+   "en": "Enter your given name.",
+   "status": "done",
    "notes": "Name entry prompt prefix B (original says 名字)"
   },
   {
@@ -269,8 +269,8 @@
    "raw_len": 20,
    "group": "ui_name",
    "jp": "を入力してください。",
-   "en": "",
-   "status": "todo",
+   "en": " ",
+   "status": "done",
    "notes": "Name entry prompt suffix"
   },
   {
@@ -282,8 +282,8 @@
    "raw_len": 16,
    "group": "ui_name",
    "jp": "最大３文字です。",
-   "en": "",
-   "status": "todo",
+   "en": "Up to 7 letters.",
+   "status": "done",
    "notes": "Max length notice (update if widened in Phase 5)"
   },
   {
@@ -295,8 +295,8 @@
    "raw_len": 37,
    "group": "ui_menu",
    "jp": "最初からはじめる#%d月%d日からはじめる",
-   "en": "",
-   "status": "todo",
+   "en": "Start from the beginning#Start from %d/%d",
+   "status": "done",
    "notes": "New game / continue date choice ('#' separator, %d月%d日)"
   },
   {
@@ -308,8 +308,8 @@
    "raw_len": 12,
    "group": "ui_credits",
    "jp": "& Thanks for",
-   "en": "",
-   "status": "todo",
+   "en": "& Thanks for",
+   "status": "done",
    "notes": "Credits closing line 1 (EN in original)"
   },
   {
@@ -321,8 +321,8 @@
    "raw_len": 18,
    "group": "ui_credits",
    "jp": "      playing you!",
-   "en": "",
-   "status": "todo",
+   "en": "      playing!",
+   "status": "done",
    "notes": "Credits closing line 2 (EN in original; typo 'playing you!')"
   },
   {
@@ -334,8 +334,8 @@
    "raw_len": 14,
    "group": "dialogue",
    "jp": "シャオロンくん",
-   "en": "",
-   "status": "todo",
+   "en": "Xiao Lon-kun",
+   "status": "done",
    "notes": "Game 8 {nick} name: Xiaolong-kun"
   },
   {
@@ -347,8 +347,8 @@
    "raw_len": 8,
    "group": "dialogue",
    "jp": "神鷺くん",
-   "en": "",
-   "status": "todo",
+   "en": "Kamisagi-kun",
+   "status": "done",
    "notes": "Game 8 {nick} name: Kamisagi-kun"
   },
   {
@@ -360,8 +360,8 @@
    "raw_len": 10,
    "group": "dialogue",
    "jp": "真鏡名くん",
-   "en": "",
-   "status": "todo",
+   "en": "Majikina-kun",
+   "status": "done",
    "notes": "Game 8 {nick} name: Makina-kun"
   },
   {
@@ -373,8 +373,8 @@
    "raw_len": 12,
    "group": "dialogue",
    "jp": "サカザキくん",
-   "en": "",
-   "status": "todo",
+   "en": "Sakazaki-kun",
+   "status": "done",
    "notes": "Game 8 {nick} name: Sakazaki-kun"
   },
   {
@@ -386,8 +386,8 @@
    "raw_len": 10,
    "group": "dialogue",
    "jp": "不知火くん",
-   "en": "",
-   "status": "todo",
+   "en": "Shiranui-kun",
+   "status": "done",
    "notes": "Game 8 {nick} name: Shiranui-kun"
   },
   {
@@ -399,8 +399,8 @@
    "raw_len": 10,
    "group": "dialogue",
    "jp": "麻宮アテナ",
-   "en": "",
-   "status": "todo",
+   "en": "Athena Asamiya",
+   "status": "done",
    "notes": "Game 7 {nick} name: Asamiya Athena"
   },
   {
@@ -412,8 +412,8 @@
    "raw_len": 6,
    "group": "dialogue",
    "jp": "クーラ",
-   "en": "",
-   "status": "todo",
+   "en": "Kula",
+   "status": "done",
    "notes": "Game 7 {nick} name: Kula"
   },
   {
@@ -425,8 +425,8 @@
    "raw_len": 6,
    "group": "dialogue",
    "jp": "レオナ",
-   "en": "",
-   "status": "todo",
+   "en": "Leona",
+   "status": "done",
    "notes": "Game 7 {nick} name: Leona"
   },
   {
@@ -438,8 +438,8 @@
    "raw_len": 10,
    "group": "dialogue",
    "jp": "神鷺みさと",
-   "en": "",
-   "status": "todo",
+   "en": "Misato Kamisagi",
+   "status": "done",
    "notes": "Game 7 {nick} name: Kamisagi Misato"
   },
   {
@@ -451,8 +451,8 @@
    "raw_len": 8,
    "group": "dialogue",
    "jp": "アンヘル",
-   "en": "",
-   "status": "todo",
+   "en": "Angel",
+   "status": "done",
    "notes": "Game 7 {nick} name: Angel"
   },
   {
@@ -464,8 +464,8 @@
    "raw_len": 2,
    "group": "dialogue",
    "jp": "私",
-   "en": "",
-   "status": "todo",
+   "en": "me",
+   "status": "done",
    "notes": "Game 7 {nick} name: I / me"
   },
   {
@@ -477,8 +477,8 @@
    "raw_len": 6,
    "group": "ui_saveload",
    "jp": "ロード",
-   "en": "",
-   "status": "todo",
+   "en": "load",
+   "status": "done",
    "notes": "Load title/label"
   },
   {
@@ -490,8 +490,8 @@
    "raw_len": 24,
    "group": "ui_saveload",
    "jp": "※データが破損しています",
-   "en": "",
-   "status": "todo",
+   "en": "* This data is corrupted.",
+   "status": "done",
    "notes": "Corrupt slot warning"
   },
   {
@@ -503,8 +503,8 @@
    "raw_len": 2,
    "group": "ui_saveload",
    "jp": "／",
-   "en": "",
-   "status": "todo",
+   "en": "/",
+   "status": "done",
    "notes": "Fullwidth slash separator"
   },
   {
@@ -516,8 +516,8 @@
    "raw_len": 8,
    "group": "ui_saveload",
    "jp": "それから",
-   "en": "",
-   "status": "todo",
+   "en": "Afterward",
+   "status": "done",
    "notes": "Slot subtitle: Sorekara (Game 8 / epilogue)"
   },
   {
@@ -529,8 +529,8 @@
    "raw_len": 6,
    "group": "ui_saveload",
    "jp": "地獄門",
-   "en": "",
-   "status": "todo",
+   "en": "Hell Gate",
+   "status": "done",
    "notes": "Slot subtitle: Hell's Gate (Special Scenario)"
   },
   {
@@ -542,8 +542,8 @@
    "raw_len": 2,
    "group": "ui_saveload",
    "jp": "篇",
-   "en": "",
-   "status": "todo",
+   "en": " Arc",
+   "status": "done",
    "notes": "Slot subtitle arc suffix (hen)"
   },
   {
@@ -555,8 +555,8 @@
    "raw_len": 6,
    "group": "ui_saveload",
    "jp": "ロード",
-   "en": "",
-   "status": "todo",
+   "en": "Load",
+   "status": "done",
    "notes": "Save/Load prompt verb: Load"
   },
   {
@@ -568,8 +568,8 @@
    "raw_len": 6,
    "group": "ui_saveload",
    "jp": "セーブ",
-   "en": "",
-   "status": "todo",
+   "en": "Save",
+   "status": "done",
    "notes": "Save/Load prompt verb: Save"
   },
   {
@@ -581,8 +581,8 @@
    "raw_len": 30,
    "group": "ui_saveload",
    "jp": "するファイルを選んでください。",
-   "en": "",
-   "status": "todo",
+   "en": ": Choose a file.",
+   "status": "done",
    "notes": "Save/Load bottom prompt suffix"
   },
   {

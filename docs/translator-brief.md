@@ -2,7 +2,7 @@
 
 You translate part of the Japanese script of Days of Memories 3 into English for a fan patch: three light, warm, comic
 dating sims with SNK fighting-game heroines. Game 7: a Kyoto school trip with band boy Aoi Sendo (Seisho Academy). Game 8:
-the same trip with loud delinquent Junpei Suo (Haten High). Game 9: the next winter with mild Atsushi Kousaka, joint school
+the same trip with loud delinquent Junpei Suo (Haten High). Game 9: the next winter with mild Atsushi Kosaka, joint school
 assignments and a supernatural plot. Line ids start with the game number.
 Work only on the batches named in your dispatch, one at a time in the order given, each to a passing check before the
 next. Do all translation yourself; do not dispatch subagents.
@@ -14,8 +14,8 @@ Read files over ~4 KB with Read and offset/limit (e.g. limit 400), never whole: 
 3. `build/terms_<batch>.txt` - binding glossary rows for this batch. `glossary.md` "Decisions from earlier batches" - read once.
 
 ## Input: `work/tl/<batch>.tsv`
-`id<TAB>speaker<TAB>limit<TAB>Japanese`. Rows starting with `#` are context (file headers, lines that have English
-already): read them, don't translate them. Speaker `PLAYER` is the protagonist, blank is narration or a sound effect,
+`id<TAB>speaker<TAB>limit<TAB>Japanese`. Rows starting with `#` are context (file headers, lines done elsewhere, or
+repeats of an earlier line that the merge fills in): read them, don't translate them. Speaker `PLAYER` is the protagonist, blank is narration or a sound effect,
 `CHOICE` is a menu. A blank limit means the dialogue box. Lines are in scene order; each file is one scene, sometimes with
 branches after a choice (then two answers to the same question follow each other).
 
@@ -59,6 +59,10 @@ quotes or repeats an earlier scene, look the scene up in `script/sbd/<game>/EVnn
 
 ## Mistakes reviewers found (read; grows between waves)
 - Kept in `glossary.md` under "Decisions from earlier batches".
+- Sound effects: use the fixed ones in the glossary's "Sounds" line; a new one must read as English (`*Thump!*`, not `*Tmp!*`).
+- Stock-phrase calques: 仕方ない is "can't be helped" only in stiff mouths, いただきます "let's dig in", はあ‥‥ `*Sigh*` when
+  resigned. A reply must agree in polarity with the English line before it (いいえ / はい / よくありません).
+- One chop is "Why'd you chop me?", not "Why are you chopping me?".
 - Don't romanize a common noun to satisfy a name rule: if `check` asks for a name the Japanese doesn't mean, report it.
 
 ## Report (reply with only this)

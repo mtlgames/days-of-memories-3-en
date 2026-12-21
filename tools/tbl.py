@@ -73,7 +73,7 @@ class Table:
     def encode(self, text: str) -> bytes:
         out, i = bytearray(), 0
         while i < len(text):
-            m = TOKEN.match(text, i)
+            m = text[i] in "{[" and TOKEN.match(text, i)
             if m:
                 if m[3]:
                     out.append(int(m[3], 16))

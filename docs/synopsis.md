@@ -7,13 +7,13 @@ Read your game's part only. `REVEAL:` marks what must not be given away before t
 ### Setting
 
 - Modern Japan, May. Seisho Academy (星翔学園) trains stars: idols, models, racers, athletes, designers. The class goes to Kyoto May 19-25, "6 nights, 7 days" (６泊７日).
-- Protagonist: male student, singer and lyricist of a band with Iori Yagami. Cool, few words, "not interested in others". Ms. Whip put him on the school trip committee (修学旅行委員) with Athena to change that. This is his arc: he slowly learns to care and says so.
+- Protagonist: male student, singer and lyricist of a band with Iori Yagami. Cool, few words, "not interested in others". Whip-sensei put him on the school trip committee (修学旅行委員) with Athena to change that. This is his arc: he slowly learns to care and says so.
 - The game: school days (one week, pick a place, meet one or two people), then Whip announces the groups: he is in a group of three with two girls (or a girl and Whip). Each trip day = bus ride, a sight, evening at the inn. The last day is free: he asks one person out and gets that route, then an ending.
 - Sights in order: Shinkaku-ji temple, Minazuki Film Village, Gion, the Ura 108 Torii shrine, the trolley train and Hozu River, Hoyo-ji temple with its seven-story pagoda.
 - Seisho: Athena, Kula, Leona, Misato, Angel, Kyo, K', Iori, Ash, teacher Whip, bus guide Tsunami.
 - Haten High (覇天高校), the rough rival school of game 8, is in Kyoto the same week, partly in the same inn: Yuri, Mai, Mina, Xiao Lon, Haruka; bus guide Iroha.
 - The inn is run by Nakoruru (landlady) and her sister Rimururu. In secret both are shrine maidens who guard the town.
-- A samurai film crew (director Setsuna; actors Haohmaru, Genjuro, Kojiro) turns up at every sight. Running gag for most routes; the real danger only in Rimururu's route (and in game 8).
+- A samurai film crew (director Setsuna; actors Haohmaru, Genjuro, Kojiroh) turns up at every sight. Running gag for most routes; the real danger only in Rimururu's route (and in game 8).
 
 ### Characters
 
@@ -370,7 +370,7 @@ Speaker-tag errors in the source (translate for the real speaker, report the lin
 ### Routes
 
 #### EV000 Prologue
-- He wakes from the nightmare of the doctor telling him his arm will not go back to what it was. Mai catches him in the morning (rubbish day), then he crashes into Rena on her bike and leaves her to Gato's anger.
+- He wakes from the nightmare of the doctor telling him his arm will not go back to what it was. Mai catches him in the morning (rubbish day), then he and Rena, riding double on his bike, crash; at the gate he leaves her to Gato's anger.
 - Class: Rose against Rena; Gato introduces the transfer student, whom he has to call three times because she fell asleep in the corridor.
 - Kyo and Asamiya announce the party and the assignment rule. The hero jokes that he will ask Asamiya.
 - He carries files to Haten with Kyo: meets Hotaru again after six years; Hibiki recognises him, then says 人違い; Kyo and Iori fight; he takes the files to Mai's committee.

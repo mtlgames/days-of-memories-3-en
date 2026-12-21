@@ -66,6 +66,7 @@ G7 / G8 / G9 = game 7 (Aoi Sendo), 8 (Junpei Suo), 9 (Atsushi Kosaka).
 | 滝田玲奈 / 玲奈 | Rena Takita / Rena | | | Reina |
 | ローズ・バーンシュタイン / ローズ | Rose Bernstein / Rose | | | |
 | アーデルハイド・バーンシュタイン / アーデルハイド | Adelheid Bernstein / Adelheid | | | |
+| バーンシュタイン | Bernstein | | | |
 | アデル | Adel | | | Adele |
 | 双葉ほたる / ほたる / 双葉 | Hotaru Futaba / Hotaru / Futaba | | | |
 | 高嶺響 / 高嶺 | Hibiki Takane / Takane | | plain 響 = Hibiki | |
@@ -183,13 +184,16 @@ G7 / G8 / G9 = game 7 (Aoi Sendo), 8 (Junpei Suo), 9 (Atsushi Kosaka).
 - Junpei's まかりとおる tic always uses "fly": まかりとおらねえ "That ain't gonna fly!", まかりとおさねえ "I won't let that fly!", まかりとおる "That'll fly!".
 - Tics: Yuri ～ッチ -> ", chi!" only where the JP has it. Angel ～にゃ -> ", nya!" / ", nya~", にゃはは "Nyahaha!". ～でヤンス -> ", yessiree!". Tsunami's bolted-on ですわ -> ", if you please!".
 - Misato / Haruka (both twins, all games): はわ "Hawah!", はわわ "Hawawa!", はう "Hauh!", ほえ/ほへ "Hoeh?".
-- "Mooo!" is Hotaru's alone; other girls' もう -> "Geez". おしおき (Nakoruru) -> punishment / be punished; 大自然 -> Mother Nature.
+- "gonna" / "wanna" / "gotta": casual speakers (Angel, Kula, Kyo, Yuri, Haruka, Junpei, Rena, Joe, Akari, Robert, Rimururu); not the G7 and G9 heroes, Athena, Mai, Leona, Whip, Hibiki, Rose, Adelheid, Gato, Iori.
+- 班 announcements, homeroom ＨＲ -> homeroom; 補習 -> make-up lessons; 部活 -> practice / club; 体操部 -> gymnastics club; 水泳部 -> swim club; 体育 -> PE; 男女ペア -> boy-girl pair; 貴族兄 / 貴族妹 -> Noble Bro / Noble Sis; 学園のマドンナ -> the school's darling; ギース校長 -> Principal Geese; デコッパチ -> giant forehead.
+- Rena's bike gag in G9 EV000 is "that great big hug": later callbacks say hug.
+- "Mooo!" is Hotaru's alone; other girls' もう -> "Geez", Mai's "Honestly,". おしおき (Nakoruru) -> punishment / be punished; 大自然 -> Mother Nature.
 - Dropped g's and "ya" spellings: Akari only for dropped g's; Robert, Rena and Joe may say "ya". "ain't": Junpei, Joe, Akari. Everyone else full -ing.
 - 殺ス (Genjuro) -> "You die!"; 阿呆ゥ -> "Fool!"; Iori: くだらん "Pointless.", フン "Hmph.", 京ォォ "KYOOO!".
 - Iori's 暴走 -> Riot of the Blood; for others "lost control". あやかし / 妖 -> spirit (G9), demon (G8).
 - 人違い: Gato "You have the wrong man." every time. 決闘 / 結婚 pun (G9 EV179): "A duel." / "A-An 'I do'?!". 死ね / シネマ pun (G9 EV209): "Die!" / "Die... Hard? Right, we even had a movie star along!".
 - Mizuki: ごらん、～を -> "Behold ..."; ラキラキ -> "Raki raki...", same count. Joe: ッシャー "YEAH!", オラオラオラ "ORA ORA ORA!". オレ様 / 俺様 (Joe) -> the great Joe.
 - Akari's hiragana English: れっつごー "Let's go-go!", のーぷろぶれむ "No prob-lem-o!", しゃらっぷ "Shaddup!", すとーっぷ "Stoooop!", あいむあんですたんど "I am understand!", びゅーてぃほー "Byoo-tiful!", どんとうおぅりぃ "Don't you worry-worry!". Ordinary nouns stay normal English.
-- Sounds: キーンコーンカーンコーン `*Ding-dong-dang-dong*`; ＰＬＬＬＬ / プルルル `*Brrring*`; ビシィッ (whip) `*Crack!*`; プシュー `*Pshhh*`; カリ。 (Leona) `*Scratch.*`; ワオオーン `*Awoooo!*`; キイイイ‥‥ン `*Skreeee...*`; ガーン `*Shock!*`; ズコーッ `*Trip!*`; ガクッ `*Slump*`; トホホ `Boo-hoo`; やれやれ (G9 hero) `Good grief`.
+- Sounds: キーンコーンカーンコーン `*Ding-dong-dang-dong*`; ＰＬＬＬＬ / プルルル `*Brrring*`; ビシィッ (whip) `*Crack!*`; プシュー `*Pshhh*`; カリ。 (Leona) `*Scratch.*`; ワオオーン `*Awoooo!*`; ガラッ (door) `*Rattle*`; プイッ / フイッ `*Turns away*`; スッ `*Swish*`; バシッ `*Whap!*`; ガッ `*Thunk!*`; ざわざわ `*Murmur, murmur...*`; シーン `*Silence*`; キョロキョロ `*Glance, glance...*`; チュンチュン `*Chirp chirp*`; ピンポンパンポーン `*Bing-bong-bang-bong*`; ピンポーン `*Ding-dong*`; ダッ `*Dash*`; タッ `*Tap*`; ドサッ `*Thud*`; グイッ `*Grab*`; ドカーン `*Kaboom!*`; キイイイ‥‥ン `*Skreeee...*`; ガーン `*Shock!*`; ズコーッ `*Trip!*`; ガクッ `*Slump*`; トホホ `Boo-hoo`; やれやれ (G9 hero) `Good grief`.
 - Wrong speaker tags in the original (translate for the real speaker, tag stays): G7 EV086/0001 Tsunami, EV182/0005 Athena, EV075/0000 the player; G8 EV044/0042-0043 swapped; G9 EV183/0053 Asamiya, EV113/0071 Hatsushiro.
 - A glossary name in the JP needs the name somewhere in the line; rephrase naturally rather than bolt it on. A lone ♪ line keeps empty English.

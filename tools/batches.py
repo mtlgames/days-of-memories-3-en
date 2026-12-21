@@ -50,12 +50,13 @@ VARIABLE = r"\{(?:surname|given|nick:..)\}"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")
 HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan", "さま": "-sama", "様": "-sama",
               "先輩": "-senpai"}
+AFTER_NAME = ("さん", "くん", "ちゃん", "さま", "先生", "先輩", "君", "様", "達", "家")  # a name still ends before these
 ASCII_ONLY = set("…–‘’“”")  # in the font, but the script writes ... - ' " so that it stays consistent
 GLYPHS = {ch for ch, _, _ in font_en.EXTRA} - ASCII_ONLY
 MARKS = str.maketrans("！？　（）", "!? ()")
 limits, load_widths = cache(boxes.limits), cache(font_en.load_widths)
 arm9_table = cache(lambda: insert.Table.load(ROOT / "tbl/en_arm9.tbl"))
-PLACES = set()
+PEOPLE = set()
 
 
 def docs():
@@ -135,7 +136,8 @@ def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
-        if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):
+        if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (
+                b == len(jp) or kind(jp[b]) != kind(term[-1]) or jp.startswith(AFTER_NAME, b)):
             return True
     return False
 
@@ -143,11 +145,11 @@ def has_term(jp, term):
 def glossary():
     """[(JP forms, EN forms, avoid forms)] from glossary.md's | JP | EN | max | notes | Avoid | tables."""
     rows = []
-    phrasing = places = False
+    phrasing = people = False
     for line in GLOSSARY.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             phrasing = line.strip() == "## Phrasing (from play)"
-            places = line.strip() == "## Places"
+            people = line.strip() == "## Characters"
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if phrasing:
             if line.startswith("|") and cells[0] not in ("Avoid", "") and not set(cells[0]) <= set("-: "):
@@ -158,14 +160,16 @@ def glossary():
             avoid = [x.strip() for x in re.split(r"[/,]", cells[4]) if x.strip()] if len(cells) > 4 else []
             jps = [x.strip() for x in cells[0].split("/")]
             rows.append((jps, [x.strip() for x in cells[1].split("/")], avoid))
-            if places:  # places take no honorific in English (glossary ruling)
-                PLACES.update(jps)
+            if people:  # only people need their honorific in English: 舞妓さん is "a maiko"
+                PEOPLE.update(jps)
     return rows
 
 
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = src(entry)
+    if en == " " and not entry.get("op"):
+        return []  # a UI piece blanked on purpose (ui/name/prompt_suffix: the label holds the whole sentence)
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []
     out = []
@@ -204,11 +208,11 @@ def problems(entry, en, terms):
             out += [f"phrasing Avoid: {a}" + (f" (prefer {ens[0]})" if ens else "") for a in avoid
                     if re.search(rf"(?<!\w){re.escape(a)}(?!\w)", en, re.I)]
             continue
-        hit = any(has_term(jp_plain, j) for j in jps)
-        if hit and not any(e.lower() in en_terms for e in ens):
-            out.append(f"glossary: {jps[0]} -> {ens[0]}")
-        out += [f"glossary Avoid: {a}" for a in avoid if hit and re.search(rf"\b{re.escape(a)}\b", en)]
-    names = [j for jps, _, _ in terms for j in jps if j not in PLACES]
+        hit = next((k for k, j in enumerate(jps) if has_term(jp_plain, j)), None)
+        if hit is not None and not any(e.lower() in en_terms for e in ens):
+            out.append(f"glossary: {jps[hit]} -> {ens[hit] if len(ens) == len(jps) else ' / '.join(ens)}")
+        out += [f"glossary Avoid: {a}" for a in avoid if hit is not None and re.search(rf"\b{re.escape(a)}\b", en)]
+    names = [j for jps, _, _ in terms for j in jps if j in PEOPLE]
     for jp_form, en_form in HONORIFICS.items():
         if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")

@@ -1,4 +1,7 @@
-# Translation reviewer brief - Days of Memories (NDS)
+# Translation reviewer brief - Days of Memories 3 (NDS)
+
+Rulings that are not mistakes: no quote marks around speech (the engine draws none); body gags toned down (D8, a
+softened line is right as long as the scene still makes sense); `{surname}` / `{given}` / `{nick:xx}` are names.
 
 You review one batch of a JP->English fan translation. Read-only: no edits, no git, no subagents.
 The check tool already enforced ids, control codes, encoding, width, glossary spellings and stub lines: judge

@@ -120,7 +120,7 @@ Read your game's part only: the voice table, then the example pairs. Terms and f
 | Adelheid | 私; キミ; ～だろう, ～かい | Formal and gentle, few contractions, full sentences, "my friend"-type courtesy without that phrase. Understated humour about his sister |
 | Athena Hatsushiro | アテナちゃん; ☆♪; カタカナ emphasis; ～よ♪, ワーイ | Refers to herself as "Athena-chan" where the Japanese does. "Yay!", "Tee-hee", stretched "Sooo". ☆ becomes "!", ♪ stays. Cheerfully ruthless |
 | Kyo | 俺; ～ぜ, ～だろ; よっ | "Yo", "Heh", "my bad". Easy jock banter, drops subjects |
-| Gato | 俺; 貴様; ～だ, ～か; 雑魚, クズ, タワケ, 潰す, 砕く | Clipped commands, no contractions in threats, "scum", "small fry", "fool", "I will crush you". 人違いだ = "You have the wrong man." every time |
+| Gato | 俺; 貴様; ～だ, ～か; 雑魚, クズ, タワケ, 潰す, 砕く | Clipped commands, no contractions, "scum", "small fry", "fool", "I will crush you". 人違いだ = "You have the wrong man." every time |
 | Mai | 私; ～わ, ～のよ, ～かしら; ふふっ; もう | Playful big-sister tone: "Oh my", "I wonder", "isn't it?", "Hey now". Cheerful threats to Joe. Dreamy "Andy-sensei..." When hurt: plain, short, sharp |
 | Hotaru | 私 / ほたる; ～の, ～もん, ～かな; ふえっ | Small, soft sentences, "um", "you know". Refers to herself as "Hotaru" only where the Japanese says ほたる. もう = "Mooo!" (hers alone). お兄ちゃん = "Onii-chan" |
 | Hibiki | 私; です / ます; 殿方; 惰弱; 立ち合い | No contractions, formal and level, no exclamation marks except in fight cries. 殿方 = "gentlemen". Deadpan literalness. "Yes, once is enough." for はい、は一度で |
@@ -139,7 +139,7 @@ Read your game's part only: the voice table, then the example pairs. Terms and f
 
 | id | speaker | JP | EN |
 |---|---|---|---|
-| 9/EV000/0101 | Rena | このヘタレスケベ！　アタシの胸の感触を楽しんでおきながらー！ | You Wimpy Perv! And after you got a good feel of my chest, too! |
+| 9/EV000/0101 | Rena | このヘタレスケベ！　アタシの胸の感触を楽しんでおきながらー！ | You Wimpy Perv! And after you got to enjoy that great big hug of mine, too! |
 | 9/EV000/0203 | PLAYER | （やれやれ。妙な気に入られ方をされちゃったな‥‥） | (Good grief. That's a weird way to get on someone's good side...) |
 | 9/EV086/0098 | PLAYER | 麻宮さんがいないと始まらないからさ | Nothing gets started without you, Asamiya-san. |
 | 9/EV095/0024 | Athena Asamiya | 違わないよ。目を見たらわかるよ、{surname}くん。そんな感情を人にぶつけちゃダメよ | Yes, it is. I can tell from your eyes, {surname}-kun. You can't go taking feelings like that out on people. |
