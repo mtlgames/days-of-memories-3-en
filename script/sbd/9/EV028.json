@@ -70,7 +70,7 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:05}{c1B}「あっ‥‥気にせず読書を続けてちょうだい。私のことはいいから」{page}{nl}",
-   "en": "Oh...! Don't mind me, just go on with your book. I'm fine.",
+   "en": "Oh... Please, just go on with your book. Never mind me.",
    "status": "done",
    "notes": ""
   },
@@ -84,7 +84,7 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『いいからって、２人でカフェに来たのにそれはないでしょ』{page}{nl}",
-   "en": "You're fine? We came to a cafe together. You can't just leave it at that.",
+   "en": "Never mind you? We came to a cafe together. You can't just say that.",
    "status": "done",
    "notes": ""
   },
@@ -98,7 +98,7 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:05}{c1B}「本当、気にしないでいいから」{page}{nl}",
-   "en": "Really, you don't have to mind me.",
+   "en": "Really, just ignore me.",
    "status": "done",
    "notes": ""
   },
@@ -112,7 +112,7 @@
    "op": "choice",
    "group": "choice_9",
    "jp": "気にする#気にしない",
-   "en": "I do mind#I don't mind",
+   "en": "Ask anyway#Leave her be",
    "status": "done",
    "notes": ""
   },
@@ -224,7 +224,7 @@
    "op": "dialogue",
    "group": "dialogue_9",
    "jp": "{spk:01}{c1B}『じゃあ、気にしないでおくよ』{page}{nl}",
-   "en": "Okay, then I won't mind you.",
+   "en": "Okay, then I'll leave you to it.",
    "status": "done",
    "notes": ""
   },
