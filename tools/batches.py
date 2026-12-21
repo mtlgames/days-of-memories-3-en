@@ -105,7 +105,8 @@ def speaker(entry):
 def needs_english(entry):
     if entry.get("status") == "data" or entry["group"] == "ui_digits" or entry.get("en"):
         return False
-    return bool(TOKEN.sub("", src(entry)).strip(BLANK))
+    text = src(entry)
+    return bool(re.search(VARIABLE, text) or TOKEN.sub("", text).strip(BLANK))
 
 
 def repeat_key(entry):

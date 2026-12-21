@@ -10,7 +10,7 @@ profile	px	57	docs/boxes/profile.png	1 row each (birthday, age, blood type, heig
 title_list	px	168	docs/boxes/sound_list.png	1 row; the sound frame is the narrow one (ending rows have 180 px)
 album_prompt	px	218	docs/boxes/ending_list.png	1 row; bottom line, the back button starts at x=232
 file_prompt	px	190	docs/boxes/save_slot.png	1 row; drawn after the 6-letter verb on a 218 px line
-save_slot	px	90	docs/boxes/save_slot.png	date column x=136; the arc label (heroine name + suffix) has 92 px before the clock
+save_slot	px	90	docs/boxes/save_slot.png	date column x=136; the arc label (heroine name + suffix) starts at x=20 and has 116 px before the date at x=140
 save_corrupt	px	200	docs/boxes/save_corrupt.png	1 row across the slot
 map_prompt	px	220	docs/boxes/map_prompt.png	1 centred row
 popup	px	170	docs/boxes/popup.png	2 centred rows (100% complete, Extra unlocked)

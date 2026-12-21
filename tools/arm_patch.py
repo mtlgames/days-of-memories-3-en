@@ -279,10 +279,11 @@ SITES: list[tuple[int, list[int], list]] = [
     (0x02028EC0, [0xE3A07000, 0xE3A08068], [("hook_name_caret", True), NOP]),
     (0x0202579C, [0xE3A00032], [0xE3A00040]),  # clear 64 px, not 50, behind the two names
     (0x02025930, [0xE3A00018], [0xE3A000C0]),  # clear the whole prompt line, not a 24 px label
-    # Save slot row: date x 116 -> 136, past two 7-letter names
+    # Save slot row: date x 116 -> 136, past two 7-letter names; arc label x 44 -> 20 to clear date column for long arcs
     (0x0202DFE4, [0xE3A05074], [0xE3A05088]),
     (0x0202E0F4, [0xE3A01074], [0xE3A01088]),
     (0x0202E38C, [0xE3A01074], [0xE3A01088]),
+    (0x0202E74C, [0xE3A0102C], [0xE3A01014]),
     # Backlog ring: name stride 17 -> 32, text stride 128 -> 256
     (0x0202F020, [0xE0840204], [0xE1A00284]),
     (0x0202F028, [0xE0815384], [0xE0815404]),
@@ -379,7 +380,20 @@ class Patcher:
             MODULE_PARAMS, [lst + len(self.data), lst + len(self.data) + len(table)], [lst, lst_end], "module params"
         )
         self.end = end
-        return bytes(self.buf[: lst - BASE]) + bytes(self.data) + table
+        self.lst_off = lst - BASE
+        self.tail = bytes(self.data) + table
+        return bytes(self.buf[: self.lst_off]) + self.tail
+
+    def write_log(self) -> str:
+        """Every ARM9 write in romdiff.py --writes format (file offsets relative to arm9.bin)."""
+        lines = []
+        for addr, new, why in self.writes:
+            off = addr - BASE
+            orig = self.orig[off : off + len(new)]
+            lines.append(f"{off:X} {orig.hex()} {new.hex()} {why.replace(' ', '_')}")
+        tail_orig = self.orig[self.lst_off :].ljust(len(self.tail), b"\xff")
+        lines.append(f"{self.lst_off:X} {tail_orig.hex()} {self.tail.hex()} resident_block_and_autoload")
+        return "\n".join(lines) + "\n"
 
 
 def swallowed_targets(orig: bytes) -> list[str]:

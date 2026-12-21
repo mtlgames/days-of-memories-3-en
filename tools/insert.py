@@ -95,12 +95,16 @@ def insert_all(rom, docs: dict[str, dict], arm9: dict[str, dict], text_of) -> ar
 
     p = arm_patch.Patcher(bytes(rom.arm9), advances)
     p.apply_hooks()
+    written = 0
     for eid, e in arm9.items():
         en = text_of(e)
         if en and e["status"] != "data":
             raw = t_arm9.encode(en)
             check_arm9(e, raw)
             p.repoint(e["ptr"], int(e["off"], 16), raw, eid)
+            written += 1
+    expected = sum(1 for e in arm9.values() if e["status"] != "data" and text_of(e))
+    assert written == expected, f"arm9 write count mismatch: {written} != {expected}"
     rom.arm9 = p.finish()
     return p
 

@@ -72,7 +72,7 @@ def problems(entries, text_of, widths, limit) -> list[str]:
     return out
 
 
-ARC_W = 92  # save slot, second row: from x=44 to the clock
+ARC_W = 116  # save slot, second row: from x=20 (moved left from 44 in arm_patch.py) to date x=140 minus 4 px gap
 ARC_NAMES = {7: (2, 3, 4, 5, 6, 7, 13), 8: (31, 19, 20, 21, 22, 12), 9: (2, 3, 4, 5, 6, 7, 8, 9, 67)}  # ROM 0x0203A534/4BC/5C0
 
 
