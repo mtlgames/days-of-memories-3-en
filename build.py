@@ -36,6 +36,7 @@ def build_bytes(orig: bytes, identity: bool = False, marker: bool = False, qa: d
     rom.files = [bytes(f) for f in rom.files]
     if not identity:
         import font_en
+        import gfx
         import insert
         import marker as marker_mod
 
@@ -52,6 +53,7 @@ def build_bytes(orig: bytes, identity: bool = False, marker: bool = False, qa: d
             return marker_mod.marker(entry, widths) if marker else entry["en"]
 
         insert.insert_all(rom, docs, arm9, text_of)
+        gfx.import_all(rom)
     return ndsrom.save(rom, orig)
 
 
