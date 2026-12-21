@@ -26,7 +26,7 @@ Scenes: `g7_title`, `g7_extra` (album top page), `g7_name_entry`.
 - com_namebg_01 (student ID card): プレイヤー名入力 -> `Enter Your Name`; 名字 -> `Surname`; 名前 -> `Name` (drawn left of the ruled lines, values start at
   x=135); 上記の者は本校生徒であることを証明する -> `This certifies that the bearer is a student`; ○○△△年□月○日 発行 -> `Issued: 00/00/00`;
   red seal stamp: decorative kanji, keep as it is.
-- com_nameobj_02: tabs かな・漢字 -> `Kana/Kanji`, 英数字・記号 -> `Letters & Symbols` (use `Letters` if that is too long); buttons 決定 -> `OK`,
+- com_nameobj_02: tabs かな・漢字 -> `ABC`, 英数字・記号 -> `abc` (the English engine's two pages are capitals and small letters); buttons 決定 -> `OK`,
   デフォルト -> `Default`, 消す -> `Erase`; every state.
 - com_a_bg_01 (album profile): アルバム -> `Album`; 誕生日 -> `Birthday`; 年齢 -> `Age`; 血液型 -> `Blood Type`; 身長 -> `Height` (values start at x=183 of the
   screen, labels end before it); イベントCG閲覧率 -> `Event CGs Seen`

@@ -140,7 +140,7 @@ G7 / G8 / G9 = game 7 (Aoi Sendo), 8 (Junpei Suo), 9 (Atsushi Kosaka).
 | 惰弱 | weak-willed / weakling | | Hibiki weak-willed; Geese weakling | |
 | 人斬り | man-slayer | | | |
 | ヘタレスケベ / ヘタレ | Wimpy Perv / wimp | | Rena's nickname for him | loser |
-| ロリスケベ | Wimpy Creep | | G9 EV190, D8 | |
+| ロリスケベ | Wimpy Big Bro | | G9 EV190, D8 | |
 | 下民 / 下僕 | commoner / servant | | Rose | peasant, slave |
 | 八神語 | Yagami-speak | | | |
 | 五輪書 | The Book of Five Rings / Book of Five Rings | | | |
@@ -205,6 +205,8 @@ G7 / G8 / G9 = game 7 (Aoi Sendo), 8 (Junpei Suo), 9 (Atsushi Kosaka).
 - More wrong speaker tags: G7 EV022/0020 is Ash, EV161/0052 the player's thought.
 - Wave 3, terms: 災い (Xiao Lon) -> calamity, 災難 -> disaster; 影 (on Xiao Lon) -> shadow; 恋のサイン -> love sign; 禊 -> purification rite; 浄化 -> purify; 虎徹の地 -> the land of Kotetsu; 学生さん (Haohmaru) -> lad; ダボー (Yuri) -> "Double whammy!"; 妹属性 -> the little-sister type; ミリメシ -> mil-chow; 反省文 -> letter of apology; 髪留め -> hair clip; ゴスロリ -> Gothic Lolita; デートシミュレーション -> date simulation; 模擬訓練 -> mock drill; 任務 / ミッション -> mission; サヨナラ (Misato's sister) -> farewell; 人力車 -> rickshaw; 絵ハガキ -> postcard; スノーグローブ -> snow globe; みたらし団子 -> mitarashi dumplings; お汁粉 -> sweet red bean soup; ネオポケ -> NeoGeo Pocket; バラの砂糖漬け -> candied rose petals; プリンセスオブお嬢様 -> Princess of Highborn Ladies.
 - Wave 3, Akari: 姉ちゃん / 姉さん (to Rena) -> Nee-chan; ローズ姉さん -> Rose-neesan; アーデルハイド兄さん -> Adelheid-niisan; さんきゅうべりまっちょ -> "Thank ya very macho!"; えねるぎぃだうん -> "energy down-down"; すいーつのきんぐ -> "King o' Sweets"; ほな、さいなら -> "Welp, see ya!"; ろりこん -> "some kinda creep".
+- Wave 3, late: 超能力 -> psychic powers; 生贄 -> sacrifice; 傀儡 -> puppet; 魔物 -> monster; 光の巫女 / 闇の巫女 -> shrine maiden of light / darkness; 陣 (Mizuki) -> magic circle; 暗黒神 -> Dark God; 狂魔王 -> Mad Demon King; 護符 / お札 -> talisman; メル シキテ -> Meru Shikite; ヌベキ カムイ シキテ -> Nubeki Kamui Shikite; 常世 -> netherworld; 神気、発勝 -> Shinki Hassho; 三種の神器 -> Three Sacred Treasures; 斬！ -> "Slash!"; 〜どの (Kojiroh) -> -dono; 退学届け -> withdrawal papers; ピー (Mamahaha) -> "Skree!" / "Skreee!"; マゾ -> glutton for punishment; みね打ち -> the back of the blade; サーブル -> saber; {given}おにーさん -> {given} Onii-san; せくしー -> glamorous.
+- The Rena and Mai scene in G9 EV177 is tickling, never groping: later callbacks say tickling. Akari's G9 ending is about friendship / becoming her assistant.
 - Wave 3, tone (D8): no line comments on a girl's chest, thighs or underwear, and nothing of the kind near Akari, Hotaru or Rimururu: replace it with a harmless tease (height, sweet tooth, messy sleeper) that the reply still fits, and report it as TONE.
 - "gonna" / "wanna" / "gotta", Misato: the real Misato (G7 before EV247) does not use them; from EV247 on she is Haruka and may.
 - K': never "K's" (it loses his name's apostrophe) and never "K''s": rephrase ("that is just how K' looks", "K' is here"). 俺様 (G8 hero) -> yours truly. スタスタ -> `*Tap, tap, tap*`.

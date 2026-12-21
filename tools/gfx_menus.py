@@ -146,12 +146,9 @@ def pushbuttons():
 
 
 def nameobj():
-    tab(2, "Kana/Kanji", "tan")
-    tab(3, "Kana/Kanji", "pink")
-    tab(4, "Kana/Kanji", "cream")
-    tab(5, "Letters & Symbols", "tan", 100)
-    tab(6, "Letters & Symbols", "pink")
-    tab(7, "Letters & Symbols", "cream", 100)
+    for cell, ink in ((2, "tan"), (3, "pink"), (4, "cream")):  # the English pages hold capitals and small letters
+        tab(cell, "ABC", ink)
+        tab(cell + 3, "abc", ink)
     pushbuttons()
 
 
