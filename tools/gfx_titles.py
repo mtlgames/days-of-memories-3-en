@@ -104,7 +104,7 @@ def cards():
     out["com_bg_02"] = im
     im = load("com_bg_03.png")
     fill(im, (77, 111, 175, 127), WHITE)
-    subtitle(im, SUB[8], 125, 115, (156, 189, 231), (0, 57, 181), bold=False, glow=WHITE, rad=(4, 3), ymin=111)
+    subtitle(im, SUB[8], 125, 115, (231, 247, 255), (0, 57, 181), bold=False, glow=WHITE, rad=(4, 3), track=1, ymin=111)
     out["com_bg_03"] = im
     im = load("com_bg_04.png")
     fill(im, (64, 111, 198, 131), WHITE)
@@ -150,6 +150,29 @@ def tile(img, rect, src):
             img.putpixel((x, y), base.getpixel((s0 + (x - x0) % (s1 - s0 + 1), y)))
 
 
+def erase_header(img, rect):
+    """Replace only dark header glyph pixels in rect with random clean neighbours (no rectangle seam)."""
+    import random
+    x0, y0, x1, y1 = rect
+    px = img.load()
+    W, H = img.size
+    m = {(x + dx, y + dy) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)
+         if min(px[x, y][:3]) < 215 for dy in (-1, 0, 1) for dx in (-1, 0, 1)
+         if x0 <= x + dx <= x1 and y0 <= y + dy <= y1}
+    rnd = random.Random(1)
+    src = img.copy().load()
+    for (x, y) in sorted(m):
+        r = 3
+        while True:
+            c = [src[a, b] for a in range(max(0, x - r), min(W - 1, x + r) + 1)
+                 for b in range(max(0, y - r), min(H - 1, y + r) + 1)
+                 if (a, b) not in m and src[a, b][3] and min(src[a, b][:3]) >= 215]
+            if c:
+                break
+            r += 1
+        px[x, y] = rnd.choice(c)
+
+
 def paper():
     """Endings / Sound pages: ticket on speckled paper, grey header, faded-colour logo."""
     out = {}
@@ -161,7 +184,7 @@ def paper():
         for g in (1, 2, 3):
             name = f"com_{kind}_bg_0{g}"
             im = load(name + ".png")
-            tile(im, (21, 12, 114, 30), (120, 159))
+            erase_header(im, (21, 12, 114, 30))
             draw(im, 24, 16, head, ink=snap(im, GREY), outline=None, shadow=None, bold=True)
             outl, ink, rect, cx, y, bold = logo[g]
             tile(im, rect, (22, 49))

@@ -39,8 +39,8 @@ Findings below are **verified** by ARM9 disassembly, `.rodata` dumps, live DeSmu
 ## String Viewer (in `tools/debug/warp.lua`)
 
 - Hooks the 3 text-preparation routines right before `ldr rX, [obj, #0x1bc]` and restores `[obj + 0x1bc]` at the epilogue (pass `--debugger`):
-  - Game 7: entry `0x0202A65C` (`r9`), exit `0x0202AB3C`
-  - Game 8: entry `0x0202AEA4` (`r9`), exit `0x0202B390`
+  - Game 8: entry `0x0202A65C` (`r9`), exit `0x0202AB3C`
+  - Game 7: entry `0x0202AEA4` (`r9`), exit `0x0202B390`
   - Game 9: entry `0x0202B6FC` (`r10`), exit `0x0202BB80`
 - Pass `--var "VIEW_HEX='<hex>'" --var "VIEW_ID='<label>'"` to inject any raw Shift-JIS/ASCII string into the game's real dialogue box (scratch buffer `0x023DF800`). Verified live with `smoke_ascii`.
 

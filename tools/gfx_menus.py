@@ -167,6 +167,9 @@ def cards():
     card_label(img, (22, 11, 153, 31), "Enter Your Name", 24, 15, (165, 156, 156), True)
     card_label(img, (102, 46, 132, 61), "Surname", 91, 50, (49, 49, 49))
     card_label(img, (102, 77, 132, 92), "Name", 91, 81, (49, 49, 49))
+    # Clear the JP underline segment (x=100..134) that now runs beneath "Surname" and "Name"
+    for uy in (62, 63, 64, 93, 94, 95):
+        erase(img, (99, uy - 1, 134, uy + 1), lambda c: sum(c) < 350, seed=uy, grow=0)
     card_label(img, (22, 105, 185, 118), "This certifies that the bearer is a student", 24, 106, (165, 156, 156))
     card_label(img, (24, 120, 124, 131), "Issued: 00/00/00", 26, 121, (156, 148, 148))
     save(img, "com_namebg_01.png")
@@ -174,10 +177,7 @@ def cards():
     img = load("com_a_bg_01.png")
     card_label(img, (20, 9, 84, 30), "Album", 24, 15, (156, 148, 148), True)
     for line, text in ((79, "Birthday"), (99, "Age"), (119, "Blood"), (139, "Height")):
-        card_label(img, (137, line - 14, 181, line - 2), text, 137, line - 12, (99, 90, 90), False,
-                   track=-1 if text == "Blood" else 0)
-    # 44 px only before the values at x=183: "Blood Type" needs track -1 and a 3 px gap
-    draw(img, 162, 107, "Type", (99, 90, 90), None, None, False, track=-1)
+        card_label(img, (137, line - 14, 181, line - 2), text, 137, line - 12, (99, 90, 90), False)
     card_label(img, (129, 148, 196, 159), "Event CGs Seen", 131, 149, (123, 115, 90), within=True,
                pred=lambda c: sum(c) < 600)  # tan box: text is darker than the box (sum 651)
     save(img, "com_a_bg_01.png")

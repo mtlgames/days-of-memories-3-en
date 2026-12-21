@@ -88,15 +88,16 @@ def tag(asset, base, text):
                 im.putpixel((x, y), bg + (255,))
         tab = load(asset, 1 + st).crop((0, 0, 5, 24))  # old plates reach into the white tab; label 0's tab is clean
         im.paste(tab, (0, 0))
-        for track, gap in ((0, 3), (-1, 3), (-1, 2)):  # a 2 px outline eats most of a gap, so keep it wide when it fits
+        for track, gap in ((0, 3), (-1, 3), (-1, 2), (-1, 1)):  # a 2 px outline eats most of a gap, so keep it wide when it fits
             words = text.split(" ")
             ws = [measure(wd, track=track) for wd in words]
             w = sum(ws) + gap * (len(ws) - 1)
-            if w <= 55:
+            limit = 52 if text == "Pao Pao Cafe" else 55
+            if w <= limit:
                 break
         else:
             raise SystemExit(f"{asset} {text!r}: {w} px does not fit the tag")
-        x = 6 + (55 - w) // 2
+        x = 6 + (55 - w) // 2 + (1 if text == "Pao Pao Cafe" else 0)
         for wd, wl in zip(words, ws):
             draw(im, x, 9, wd, ink=ink, outline=ol, bold=False, track=track)
             x += wl + gap

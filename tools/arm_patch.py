@@ -279,11 +279,14 @@ SITES: list[tuple[int, list[int], list]] = [
     (0x02028EC0, [0xE3A07000, 0xE3A08068], [("hook_name_caret", True), NOP]),
     (0x0202579C, [0xE3A00032], [0xE3A00040]),  # clear 64 px, not 50, behind the two names
     (0x02025930, [0xE3A00018], [0xE3A000C0]),  # clear the whole prompt line, not a 24 px label
-    # Save slot row: date x 116 -> 136, past two 7-letter names; arc label x 44 -> 20 to clear date column for long arcs
-    (0x0202DFE4, [0xE3A05074], [0xE3A05088]),
-    (0x0202E0F4, [0xE3A01074], [0xE3A01088]),
-    (0x0202E38C, [0xE3A01074], [0xE3A01088]),
+    # Save slot row: date x 116 -> 142, past two 7-letter names (WWWWW...WWWWW ends at 133); arc label x 44 -> 20
+    (0x0202DFE4, [0xE3A05074], [0xE3A0508E]),
+    (0x0202E0F4, [0xE3A01074], [0xE3A0108E]),
+    (0x0202E38C, [0xE3A01074], [0xE3A0108E]),
     (0x0202E74C, [0xE3A0102C], [0xE3A01014]),
+    # Confirm dialog verbs centered inside the 93..129 gap of 7_subbg_03: erase (28 px) x=98, load (20 px) x=102
+    (0x020186C0, [0xE3A01060], [0xE3A01062]),
+    (0x0202D4B4, [0xE3A01060], [0xE3A01066]),
     # Backlog ring: name stride 17 -> 32, text stride 128 -> 256
     (0x0202F020, [0xE0840204], [0xE1A00284]),
     (0x0202F028, [0xE0815384], [0xE0815404]),

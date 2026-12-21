@@ -81,9 +81,8 @@ def confirm_box():
     flat(img, 44, 206, 66, 98, WHITE + (255,))
     k = dict(ink=(0, 0, 0), bold=False)
     draw(img, 93 - measure("OK to", False), 69, "OK to", **k)
-    w = measure("replace", False, 1, -1)
-    draw(img, 96 + (36 - w) // 2, 69, "replace", track=-1, **k)
-    draw(img, 134, 69, "this data?", **k)
+    draw(img, 96, 69, "replace", track=-1, **k)
+    draw(img, 133, 69, "this data?", **k)
     save(img, "7_subbg_03")
 
 
@@ -206,14 +205,14 @@ def weekdays(game):
         cell = 12 + i
         badge = load(A, cell).getpixel((0, 9))
         ink = (255, 173, 198) if i == 0 else WHITE
-        w = measure(n, False)
+        w = measure(n, False, track=-1)
         bw = max(w + 2, 16)
         img = Image.new("RGBA", (24, 16), (0, 0, 0, 0))
         for y in range(BADGE_Y[0], BADGE_Y[1] + 1):
             inset = {4: 2, 5: 1, 14: 1, 15: 2}.get(y, 0)
             for x in range(inset, bw - inset):
                 img.putpixel((x, y), badge)
-        draw(img, (bw - w) // 2, 5, n, ink=ink, bold=False)
+        draw(img, (bw - w) // 2, 5, n, ink=ink, bold=False, track=-1)
         save(img, A, cell)
 
 
