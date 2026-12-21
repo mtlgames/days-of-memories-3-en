@@ -260,7 +260,7 @@ def buttons(game):
 if __name__ == "__main__":
     confirm_box()
     sprites()
-    if "--bars" in sys.argv:  # blocked: gfx.py cannot import the date bar / Afterward cells (mixed palette rows), see the report
+    if "--bars" in sys.argv:  # opt-in: redraws the finished date bar / Afterward cells in gfx/out
         hud_bars()
     else:
         weekdays(7)

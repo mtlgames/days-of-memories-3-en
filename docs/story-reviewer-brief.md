@@ -23,6 +23,7 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 #### Critical (continuity break, reveal given away, wrong speaker)
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 #### Minor (deferred to the polish pass)
-Each: `id - JP gist - problem - suggested EN`.
+Each: `id - JP gist - problem - suggested EN`. An empty section is the one word `None`: any other text under Critical
+or Important counts as a finding.
 ### Assessment
 `ok` (no Critical/Important) | `issue` - one sentence why.

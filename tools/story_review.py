@@ -32,6 +32,8 @@ def review(chapter, spec):
               f"- Chapter file: {path.as_posix()}\n- Synopsis: {(ROOT / 'docs/synopsis.md').as_posix()}\n"
               f"- Style reference: {(ROOT / 'docs/style-reference.md').as_posix()}\n"
               f"- Glossary: {(ROOT / 'glossary.md').as_posix()}\n"
+              f"- Tone ruling D8: {(ROOT / 'docs/decisions.md').as_posix()}\n"
+              f"- Findings already declined, do not report again: {(ROOT / 'docs/story-rulings.md').as_posix()}\n"
               "Read every file yourself with your file-view and search tools only: never run a shell command or "
               "script (headless mode denies them and the review is lost). Do not edit anything. Your final message "
               "is the report in the format above, ending with the Assessment line (`ok` or `issue`).")

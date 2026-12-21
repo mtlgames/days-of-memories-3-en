@@ -20,7 +20,9 @@ Read files over ~4 KB in parts (Read with offset/limit).
    (width, codes, glossary), then run it without `--dry`. It writes script/.
    It also copies a changed line to every same-JP line of the game that had the old English: when "merged: N" is
    more than your rows, find the extra ids (`git diff -U0 script/`) and restore any that no longer fit their scene.
-4. Ignore Minor findings. Do not edit tools/, glossary.md, the report or verdicts.
+4. A rejected Critical or Important finding needs its reason in the final message; the controller records it in
+   `docs/story-rulings.md`. Verdicts come only from a re-review of the changed chapter, never written by hand.
+5. Ignore Minor findings. Do not edit tools/, glossary.md, the report or verdicts.
 
 ## Final message
 Per chapter: `<chapter>: fixed N, rejected M`, each `REJECT id - why`, and any glossary ruling to make.
