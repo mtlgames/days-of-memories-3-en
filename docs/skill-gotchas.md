@@ -7,3 +7,6 @@ One line each: the reference file it belongs in, then the fact.
 - `emulator-qa.md` §Debug tool: `scene_states.py` does not pass `--debugger`, so keep `scenes.tsv` entries JIT-safe and document `--debugger` for one-shot loader / string-viewer hooks.
 - `emulator-qa.md` §Debug tool: on DoM3, warping straight to `g7_saveload` without `SCEN_MODE` and pressing Load > Yes crashes with `0xC0000005` on both EN and JP ROMs; drive Load Game routes from cold boot > Title > Load Game.
 - `docs/re/debug.md` §String Viewer: `0x0202AEA4` is Game 7 and `0x0202A65C` is Game 8 (swapped in earlier notes); `textcover.lua` reads `GAME_ID` (`0x0204533C`) directly to avoid swaps.
+- `pipeline.md` §Release: `release.py` xdelta recipe (`-B` + `-C 8,...`) still ADDed a moved 710 KB `.sdat` plus font/graphics blocks on NDS when earlier NitroFS files grew (patchaudit: 1.7 MB "carried verbatim"); adding `-W <built size>` (one target window, default 8 MiB) and `-C 16,1,4,65536,8192,1024,1024` cut it to 0.
+- `emulator-qa.md` §Text coverage: `textcover.py` reads the nearest `strings.tsv` above a log, so a stale `work/qa/cover/strings.tsv` from an older build silently hides hits; copy `build/strings.tsv` over it before each count.
+- `emulator-qa.md` §Text coverage: a Windows command line overflows (WinError 206) on a long `--route-str`; write the route to a file and pass `--route`.

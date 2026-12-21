@@ -1,6 +1,6 @@
 # Days of Memories 3 English translation
 
-Unofficial English fan translation of **Days of Memories 3** (Nintendo DS, SNK Playmore, <year>): the source text and tools
+Unofficial English fan translation of **Days of Memories 3** (Nintendo DS, SNK Playmore): the source text and tools
 that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
@@ -13,13 +13,13 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue / story (Games 7, 8, 9) | Translated |
+| Menus, save/load, config, backlog, system messages | Translated |
+| Title screens, place banners, date bar, map tags (45 redrawn graphics) | Translated |
+| Name entry | Translated (7 English letters) |
+| Credits roll, profiles, ending and sound titles | Translated |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: none known, see [Issues](../../issues). Tested in DeSmuME.
 
 ## What's here
 
