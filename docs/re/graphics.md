@@ -27,7 +27,7 @@ Policy per `docs/decisions.md` **D5**: *Translate all (titles, menus, banners, c
 
 | Asset(s) | Format | Japanese Text | Scope / Notes |
 |---|---|---|---|
-| `/7/sys/subbg_03.{NCGR,NCLR,NSCR}` | BG 8bpp | `データを上書きします。よろしいですか？` | Translate overwrite confirmation (shared by all 3 games) |
+| `/7/sys/subbg_03.{NCGR,NCLR,NSCR}` | BG 8bpp | `データを上書きします。よろしいですか？` | Translate confirm dialog (shared by all 3 games; also load and erase-all: the ARM9 draws the verb over a 36x12 gap at (96,69), see `engine_en.md`) |
 | `/7/sys/subobj_01.{NCGR,NCLR,NCER}` | OBJ | `セーブ`, `ロード`, `メッセージ速度`, `普通`, `速い`, `ページ`, `1ページ`, `2ページ`, `3ページ`, `タイトルに戻る`, `はい`, `いいえ` (normal + selected) | Translate all save/load/config sprites |
 | `/7/sys/obj_01.{NCGR,NCLR,NCER}` | OBJ | Date HUD: `月`, `日`, weekdays `(日)`..`(土)`, `それから` | Translate weekday labels & epilogue banner |
 | `/9/sys/obj_01.{NCGR,NCLR,NCER}` | OBJ | Date HUD: weekdays `(日)`..`(土)`, `それから` | Translate weekday labels & epilogue banner |

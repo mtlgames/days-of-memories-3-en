@@ -148,18 +148,18 @@ ARM9_UI_STRINGS: list[tuple[str, int, str, str, str]] = [
     ("ui/thanks/000", 0x0203FDAC, "ui_credits", "todo", "Credits closing line 1 (EN in original)"),
     ("ui/thanks/001", 0x0203FDBC, "ui_credits", "todo", "Credits closing line 2 (EN in original; typo 'playing you!')"),
     # Control code 0x11 nickname suffixes
-    ("ui/nick/000", 0x020400AC, "dialogue", "todo", "0x11 nickname suffix: Xiaolong-kun"),
-    ("ui/nick/001", 0x020400BC, "dialogue", "todo", "0x11 nickname suffix: Kamisagi-kun"),
-    ("ui/nick/002", 0x020400C8, "dialogue", "todo", "0x11 nickname suffix: Makina-kun"),
-    ("ui/nick/003", 0x020400D4, "dialogue", "todo", "0x11 nickname suffix: Sakazaki-kun"),
-    ("ui/nick/004", 0x020400E4, "dialogue", "todo", "0x11 nickname suffix: Shiranui-kun"),
-    # Game 8 extra speaker/protagonist labels (literal pool 0x0202B3A8..0x0202B3BC)
-    ("ui/g8_extra_label/000", 0x02040310, "speaker", "todo", "Game 8 extra label: Asamiya Athena"),
-    ("ui/g8_extra_label/001", 0x0204031C, "speaker", "todo", "Game 8 extra label: Kula"),
-    ("ui/g8_extra_label/002", 0x02040324, "speaker", "todo", "Game 8 extra label: Leona"),
-    ("ui/g8_extra_label/003", 0x0204032C, "speaker", "todo", "Game 8 extra label: Kamisagi Misato"),
-    ("ui/g8_extra_label/004", 0x02040338, "speaker", "todo", "Game 8 extra label: Angel"),
-    ("ui/g8_extra_label/005", 0x02040344, "speaker", "todo", "Game 8 extra label: I / Me"),
+    # Game 8 parser 0x0202A63C ({nick:xx} in EV044), then game 7 parser 0x0202AE84 (EV046)
+    ("ui/nick8/000", 0x020400AC, "dialogue", "todo", "Game 8 {nick} name: Xiaolong-kun"),
+    ("ui/nick8/001", 0x020400BC, "dialogue", "todo", "Game 8 {nick} name: Kamisagi-kun"),
+    ("ui/nick8/002", 0x020400C8, "dialogue", "todo", "Game 8 {nick} name: Makina-kun"),
+    ("ui/nick8/003", 0x020400D4, "dialogue", "todo", "Game 8 {nick} name: Sakazaki-kun"),
+    ("ui/nick8/004", 0x020400E4, "dialogue", "todo", "Game 8 {nick} name: Shiranui-kun"),
+    ("ui/nick7/000", 0x02040310, "dialogue", "todo", "Game 7 {nick} name: Asamiya Athena"),
+    ("ui/nick7/001", 0x0204031C, "dialogue", "todo", "Game 7 {nick} name: Kula"),
+    ("ui/nick7/002", 0x02040324, "dialogue", "todo", "Game 7 {nick} name: Leona"),
+    ("ui/nick7/003", 0x0204032C, "dialogue", "todo", "Game 7 {nick} name: Kamisagi Misato"),
+    ("ui/nick7/004", 0x02040338, "dialogue", "todo", "Game 7 {nick} name: Angel"),
+    ("ui/nick7/005", 0x02040344, "dialogue", "todo", "Game 7 {nick} name: I / me"),
     # Save / load screen strings
     ("ui/saveload/load_title", 0x0204198C, "ui_saveload", "todo", "Load title/label"),
     ("ui/saveload/corrupt", 0x02041994, "ui_saveload", "todo", "Corrupt slot warning"),
@@ -185,18 +185,19 @@ ARM9_DEBUG_STANDALONE: list[tuple[str, int, str]] = [
 
 # Table definitions: (filename, id_prefix, tbl_addr, count, group, notes)
 ARM9_PTR_TABLES: list[tuple[str, str, int, int, str, str]] = [
-    ("speakers_7.json", "spk7", 0x0203CEA4, 89, "speaker", "Game 7 speaker names (0..87 + empty slot 88)"),
-    ("speakers_8.json", "spk8", 0x0203D1FC, 55, "speaker", "Game 8 speaker names (0..53 + empty slot 54)"),
+    # Games 7 and 8 sit in the reverse order in ARM9 (loaders 0x02016794 / 0x020168B0, Extra and credits vtables).
+    ("speakers_7.json", "spk7", 0x0203D1FC, 55, "speaker", "Game 7 speaker names (0..53 + empty slot 54)"),
+    ("speakers_8.json", "spk8", 0x0203CEA4, 89, "speaker", "Game 8 speaker names (0..87 + empty slot 88)"),
     ("speakers_9.json", "spk9", 0x0204113C, 78, "speaker", "Game 9 speaker names (0..76 + empty slot 77)"),
-    ("profiles_7.json", "prof7", 0x0203D5A8, 8, "profile", "Game 7 heroine profiles (0..5 + empty slots 6..7)"),
-    ("profiles_8.json", "prof8", 0x0203D8D0, 8, "profile", "Game 8 heroine profiles (0..6 + empty slot 7)"),
+    ("profiles_7.json", "prof7", 0x0203D8D0, 8, "profile", "Game 7 heroine profiles (0..6 + empty slot 7)"),
+    ("profiles_8.json", "prof8", 0x0203D5A8, 8, "profile", "Game 8 heroine profiles (0..5 + empty slots 6..7)"),
     ("profiles_9.json", "prof9", 0x020408A8, 10, "profile", "Game 9 heroine profiles (0..8 + empty slot 9)"),
-    ("titles_7.json", "tit7", 0x0203D5C8, 25, "title_list", "Game 7 ending + sound track titles"),
-    ("titles_8.json", "tit8", 0x0203D8F0, 25, "title_list", "Game 8 ending + sound track titles"),
+    ("titles_7.json", "tit7", 0x0203D8F0, 25, "title_list", "Game 7 ending + sound track titles"),
+    ("titles_8.json", "tit8", 0x0203D5C8, 25, "title_list", "Game 8 ending + sound track titles"),
     ("titles_9.json", "tit9", 0x020408D0, 27, "title_list", "Game 9 ending + sound track titles"),
     ("credits_nds.json", "cred_nds", 0x0203DEA0, 7, "credits", "Nintendo DS staff credits"),
-    ("credits_7.json", "cred7", 0x0203FE10, 9, "credits", "Game 7 original staff credits"),
-    ("credits_8.json", "cred8", 0x0204010C, 9, "credits", "Game 8 original staff credits"),
+    ("credits_7.json", "cred7", 0x0204010C, 9, "credits", "Game 7 original staff credits"),
+    ("credits_8.json", "cred8", 0x0203FE10, 9, "credits", "Game 8 original staff credits"),
     ("credits_9.json", "cred9", 0x02040348, 9, "credits", "Game 9 original staff credits"),
 ]
 

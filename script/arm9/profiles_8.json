@@ -1,15 +1,15 @@
 {
- "table": "0x0203D8D0",
+ "table": "0x0203D5A8",
  "entries": [
   {
    "id": "prof8/000",
    "ptr": [
-    "0x0203D8D0"
+    "0x0203D5A8"
    ],
-   "off": "0x0203D848",
+   "off": "0x0203D524",
    "raw_len": 23,
    "group": "profile",
-   "jp": "3月14日{nl}17歳{nl}B型{nl}163cm{nl}",
+   "jp": "12月7日{nl}17歳{nl}A型{nl}168cm{nl}",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -17,12 +17,12 @@
   {
    "id": "prof8/001",
    "ptr": [
-    "0x0203D8D4"
+    "0x0203D5AC"
    ],
-   "off": "0x0203D878",
-   "raw_len": 24,
+   "off": "0x0203D50C",
+   "raw_len": 22,
    "group": "profile",
-   "jp": "5月29日{nl}18歳{nl}不明{nl}169cm{nl}",
+   "jp": "1月1日{nl}17歳{nl}B型{nl}165cm{nl}",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -30,9 +30,22 @@
   {
    "id": "prof8/002",
    "ptr": [
-    "0x0203D8D8"
+    "0x0203D5B0"
    ],
-   "off": "0x0203D894",
+   "off": "0x0203D570",
+   "raw_len": 25,
+   "group": "profile",
+   "jp": "11月20日{nl}17歳{nl}猛毒{nl}171cm{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "prof8/003",
+   "ptr": [
+    "0x0203D5B4"
+   ],
+   "off": "0x0203D554",
    "raw_len": 24,
    "group": "profile",
    "jp": "6月26日{nl}17歳{nl}AB型{nl}147cm{nl}",
@@ -41,27 +54,14 @@
    "notes": ""
   },
   {
-   "id": "prof8/003",
-   "ptr": [
-    "0x0203D8DC"
-   ],
-   "off": "0x0203D860",
-   "raw_len": 23,
-   "group": "profile",
-   "jp": "1月10日{nl}17歳{nl}B型{nl}176cm{nl}",
-   "en": "",
-   "status": "todo",
-   "notes": ""
-  },
-  {
    "id": "prof8/004",
    "ptr": [
-    "0x0203D8E0"
+    "0x0203D5B8"
    ],
-   "off": "0x0203D830",
-   "raw_len": 22,
+   "off": "0x0203D53C",
+   "raw_len": 23,
    "group": "profile",
-   "jp": "3月9日{nl}18歳{nl}O型{nl}168cm{nl}",
+   "jp": "3月6日{nl}17歳{nl}AB型{nl}157cm{nl}",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -69,12 +69,12 @@
   {
    "id": "prof8/005",
    "ptr": [
-    "0x0203D8E4"
+    "0x0203D5BC"
    ],
-   "off": "0x0203D8B0",
-   "raw_len": 28,
+   "off": "0x0203D58C",
+   "raw_len": 25,
    "group": "profile",
-   "jp": "10月12日{nl}自称16歳{nl}O型{nl}173cm{nl}",
+   "jp": "10月11日{nl}18歳{nl}AB型{nl}154cm{nl}",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -82,28 +82,28 @@
   {
    "id": "prof8/006",
    "ptr": [
-    "0x0203D8E8"
+    "0x0203D5C0"
    ],
-   "off": "0x0203D744",
-   "raw_len": 13,
-   "group": "profile",
-   "jp": "7月6日{nl}{nl}B型{nl}{nl}",
-   "en": "",
-   "status": "todo",
-   "notes": ""
-  },
-  {
-   "id": "prof8/007",
-   "ptr": [
-    "0x0203D8EC"
-   ],
-   "off": "0x0203D68C",
+   "off": "0x0203D370",
    "raw_len": 0,
    "group": "profile",
    "jp": "",
    "en": "",
    "status": "data",
-   "notes": "Game 8 heroine profiles (0..6 + empty slot 7)"
+   "notes": "Game 8 heroine profiles (0..5 + empty slots 6..7)"
+  },
+  {
+   "id": "prof8/007",
+   "ptr": [
+    "0x0203D5C4"
+   ],
+   "off": "0x0203D374",
+   "raw_len": 0,
+   "group": "profile",
+   "jp": "",
+   "en": "",
+   "status": "data",
+   "notes": "Game 8 heroine profiles (0..5 + empty slots 6..7)"
   }
  ]
 }

@@ -126,6 +126,11 @@ local SCENES = {
   g9_ev000      = { app = 3, game = 2, special = 0, child = 1, mode = 0, ev = 0, skip_name = true },
   g9_ev001      = { app = 3, game = 2, special = 0, child = 1, mode = 0, ev = 1, force_ev = true, skip_name = true },
 
+  -- staff roll, "Thanks for playing", then the first-clear Extra popup: poked from the EV000 dialogue
+  g7_credits    = { app = 3, game = 0, special = 0, child = 1, mode = 0, ev = 0, skip_name = true, credits = true },
+  g8_credits    = { app = 3, game = 1, special = 0, child = 1, mode = 0, ev = 0, skip_name = true, credits = true },
+  g9_credits    = { app = 3, game = 2, special = 0, child = 1, mode = 0, ev = 0, skip_name = true, credits = true },
+
   omake_special = { app = 3, game = 2, special = 1, child = 1, mode = 3, unlock = true },
 }
 
@@ -148,6 +153,7 @@ local child_switched = (sc_def == nil) or (sc_def.app ~= 3) or (sc_def.child == 
 local ev_forced = false
 local name_skip_queued = false
 local game_entered_frame = nil
+local credits_started = false
 
 -- Switch GameSceneMgr child via BaseMgr::update (0x02013230: cmp r6, #0x64).
 -- Setting [cur+0x0C] = child and r6 = 0x64 cleanly calls cur->exit() then child->enter().
@@ -279,6 +285,19 @@ L.on_frame(function(n)
     L.press("-", 80)
     L.press("t38,180", 6)
     L.log(string.format("SKIP_NAME %s frame %d", SCENE, n))
+  end
+
+  -- [player+0x1CC] = 0x5A is what the ending opcode writes (state machine at 0x02024460)
+  if sc_def and sc_def.credits and not credits_started and game_entered_frame and n > game_entered_frame + 800 then
+    credits_started = true
+    local player = peek32(peek32(MGR_PTR) + 0x20)
+    poke32(player + 0x1C4, 3)     -- a VM sub is pending
+    poke32(player + 0x1C8, 0x17)  -- the ending sub
+    poke32(player + 0x1CC, 0x5A)
+    poke32(player + 0x250, 0)
+    memory.writeword(0x0500001C, 0x7FE0)  -- heading colour, set by the same sub (0x020243CC)
+    memory.writeword(0x0500041C, 0x7FE0)
+    L.log(string.format("CREDITS %s frame %d", SCENE, n))
   end
 
   if SCENE_FLAG then

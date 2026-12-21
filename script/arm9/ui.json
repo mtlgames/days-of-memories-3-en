@@ -326,7 +326,7 @@
    "notes": "Credits closing line 2 (EN in original; typo 'playing you!')"
   },
   {
-   "id": "ui/nick/000",
+   "id": "ui/nick8/000",
    "ptr": [
     "0x0202AB54"
    ],
@@ -336,10 +336,10 @@
    "jp": "シャオロンくん",
    "en": "",
    "status": "todo",
-   "notes": "0x11 nickname suffix: Xiaolong-kun"
+   "notes": "Game 8 {nick} name: Xiaolong-kun"
   },
   {
-   "id": "ui/nick/001",
+   "id": "ui/nick8/001",
    "ptr": [
     "0x0202AB58"
    ],
@@ -349,10 +349,10 @@
    "jp": "神鷺くん",
    "en": "",
    "status": "todo",
-   "notes": "0x11 nickname suffix: Kamisagi-kun"
+   "notes": "Game 8 {nick} name: Kamisagi-kun"
   },
   {
-   "id": "ui/nick/002",
+   "id": "ui/nick8/002",
    "ptr": [
     "0x0202AB5C"
    ],
@@ -362,10 +362,10 @@
    "jp": "真鏡名くん",
    "en": "",
    "status": "todo",
-   "notes": "0x11 nickname suffix: Makina-kun"
+   "notes": "Game 8 {nick} name: Makina-kun"
   },
   {
-   "id": "ui/nick/003",
+   "id": "ui/nick8/003",
    "ptr": [
     "0x0202AB60"
    ],
@@ -375,10 +375,10 @@
    "jp": "サカザキくん",
    "en": "",
    "status": "todo",
-   "notes": "0x11 nickname suffix: Sakazaki-kun"
+   "notes": "Game 8 {nick} name: Sakazaki-kun"
   },
   {
-   "id": "ui/nick/004",
+   "id": "ui/nick8/004",
    "ptr": [
     "0x0202AB64"
    ],
@@ -388,85 +388,85 @@
    "jp": "不知火くん",
    "en": "",
    "status": "todo",
-   "notes": "0x11 nickname suffix: Shiranui-kun"
+   "notes": "Game 8 {nick} name: Shiranui-kun"
   },
   {
-   "id": "ui/g8_extra_label/000",
+   "id": "ui/nick7/000",
    "ptr": [
     "0x0202B3A8"
    ],
    "off": "0x02040310",
    "raw_len": 10,
-   "group": "speaker",
+   "group": "dialogue",
    "jp": "麻宮アテナ",
    "en": "",
    "status": "todo",
-   "notes": "Game 8 extra label: Asamiya Athena"
+   "notes": "Game 7 {nick} name: Asamiya Athena"
   },
   {
-   "id": "ui/g8_extra_label/001",
+   "id": "ui/nick7/001",
    "ptr": [
     "0x0202B3AC"
    ],
    "off": "0x0204031C",
    "raw_len": 6,
-   "group": "speaker",
+   "group": "dialogue",
    "jp": "クーラ",
    "en": "",
    "status": "todo",
-   "notes": "Game 8 extra label: Kula"
+   "notes": "Game 7 {nick} name: Kula"
   },
   {
-   "id": "ui/g8_extra_label/002",
+   "id": "ui/nick7/002",
    "ptr": [
     "0x0202B3B0"
    ],
    "off": "0x02040324",
    "raw_len": 6,
-   "group": "speaker",
+   "group": "dialogue",
    "jp": "レオナ",
    "en": "",
    "status": "todo",
-   "notes": "Game 8 extra label: Leona"
+   "notes": "Game 7 {nick} name: Leona"
   },
   {
-   "id": "ui/g8_extra_label/003",
+   "id": "ui/nick7/003",
    "ptr": [
     "0x0202B3B4"
    ],
    "off": "0x0204032C",
    "raw_len": 10,
-   "group": "speaker",
+   "group": "dialogue",
    "jp": "神鷺みさと",
    "en": "",
    "status": "todo",
-   "notes": "Game 8 extra label: Kamisagi Misato"
+   "notes": "Game 7 {nick} name: Kamisagi Misato"
   },
   {
-   "id": "ui/g8_extra_label/004",
+   "id": "ui/nick7/004",
    "ptr": [
     "0x0202B3B8"
    ],
    "off": "0x02040338",
    "raw_len": 8,
-   "group": "speaker",
+   "group": "dialogue",
    "jp": "アンヘル",
    "en": "",
    "status": "todo",
-   "notes": "Game 8 extra label: Angel"
+   "notes": "Game 7 {nick} name: Angel"
   },
   {
-   "id": "ui/g8_extra_label/005",
+   "id": "ui/nick7/005",
    "ptr": [
     "0x0202B3BC"
    ],
    "off": "0x02040344",
    "raw_len": 2,
-   "group": "speaker",
+   "group": "dialogue",
    "jp": "私",
    "en": "",
    "status": "todo",
-   "notes": "Game 8 extra label: I / Me"
+   "notes": "Game 7 {nick} name: I / me"
   },
   {
    "id": "ui/saveload/load_title",

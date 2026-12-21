@@ -1,15 +1,15 @@
 {
- "table": "0x0204010C",
+ "table": "0x0203FE10",
  "entries": [
   {
    "id": "cred8/000",
    "ptr": [
-    "0x0204010C"
+    "0x0203FE10"
    ],
-   "off": "0x02040130",
-   "raw_len": 36,
+   "off": "0x0203FE60",
+   "raw_len": 45,
    "group": "credits",
-   "jp": "{nl}{nl}{nl}{color_hi}ExecutiveProducer{nl}{color_norm}  沢 昌彦",
+   "jp": "{nl}{nl}{color_hi}ExecutiveProducer{nl}{color_norm}  沢 昌彦{nl}  竹松 力",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -17,9 +17,9 @@
   {
    "id": "cred8/001",
    "ptr": [
-    "0x02040110"
+    "0x0203FE14"
    ],
-   "off": "0x02040158",
+   "off": "0x0203FE34",
    "raw_len": 43,
    "group": "credits",
    "jp": "{nl}{nl}{color_hi}Illustration{nl}Graphic Design{nl}{color_norm}  TONKO",
@@ -30,12 +30,12 @@
   {
    "id": "cred8/002",
    "ptr": [
-    "0x02040114"
+    "0x0203FE18"
    ],
-   "off": "0x02040184",
-   "raw_len": 44,
+   "off": "0x0203FEC0",
+   "raw_len": 47,
    "group": "credits",
-   "jp": "{nl}{nl}{color_hi}Background{nl}{color_norm}  後藤 久美子{nl}  高田 麻衣",
+   "jp": "{nl}{nl}{color_hi}Graphic Assistant{nl}{color_norm}  kahiriman{nl}  kenichi",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -43,12 +43,12 @@
   {
    "id": "cred8/003",
    "ptr": [
-    "0x02040118"
+    "0x0203FE1C"
    ],
-   "off": "0x020401E4",
-   "raw_len": 47,
+   "off": "0x0203FFEC",
+   "raw_len": 88,
    "group": "credits",
-   "jp": "{nl}{nl}{color_hi}Graphic Assistant{nl}{color_norm}  kahiriman{nl}  Nakasan",
+   "jp": "{color_hi}Planner{nl}{color_norm}  北岡雄一朗{nl}{nl}{color_hi}Scenario{nl}{color_norm}  真弓創{nl}  竹下加奈子{nl}  めめうたこ{nl}  原田光里",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -56,12 +56,12 @@
   {
    "id": "cred8/004",
    "ptr": [
-    "0x0204011C"
+    "0x0203FE20"
    ],
-   "off": "0x020400F0",
-   "raw_len": 27,
+   "off": "0x0203FF5C",
+   "raw_len": 67,
    "group": "credits",
-   "jp": "{nl}{nl}{nl}{color_hi}Sound{nl}{color_norm}  田垣内孝治",
+   "jp": "{color_hi}Background{nl}{color_norm}  波多野裕典{nl}  東 利親{nl}{nl}{color_hi}MAP Design{nl}{color_norm}  東 利親",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -69,12 +69,12 @@
   {
    "id": "cred8/005",
    "ptr": [
-    "0x02040120"
+    "0x0203FE24"
    ],
-   "off": "0x02040248",
-   "raw_len": 53,
+   "off": "0x0203FF24",
+   "raw_len": 54,
    "group": "credits",
-   "jp": "{nl}{color_hi}Producer{nl}{color_norm}  北見 徹{nl}{nl}{color_hi}Director{nl}{color_norm}  安立 大騎",
+   "jp": "{color_hi}Interface Design{nl}{color_norm}  有賀紀子{nl}  永田新治{nl}  村瀬 緑",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -82,12 +82,12 @@
   {
    "id": "cred8/006",
    "ptr": [
-    "0x02040124"
+    "0x0203FE28"
    ],
-   "off": "0x02040214",
-   "raw_len": 50,
+   "off": "0x02040048",
+   "raw_len": 92,
    "group": "credits",
-   "jp": "{nl}{color_hi}Scenario{nl}{color_norm}  真弓創{nl}  北岡雄一朗{nl}  めめうたこ",
+   "jp": "{color_hi}Sound{nl}{color_norm}  野間亮平{nl}  早坂 匠{nl}{nl}{color_hi}Web Program{nl}{color_norm}  林 真司{nl}{nl}{color_hi}Main Program{nl}{color_norm}  大音和俊",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -95,12 +95,12 @@
   {
    "id": "cred8/007",
    "ptr": [
-    "0x02040128"
+    "0x0203FE2C"
    ],
-   "off": "0x02040280",
-   "raw_len": 60,
+   "off": "0x0203FEF0",
+   "raw_len": 51,
    "group": "credits",
-   "jp": "{nl}{color_hi}Web Program{nl}{color_norm}  林 真司{nl}{nl}{color_hi}Main Program{nl}{color_norm}  大音 和俊",
+   "jp": "{color_hi}Director{nl}{color_norm}  安立大騎{nl}{nl}{color_hi}Producer{nl}{color_norm}  北見 徹",
    "en": "",
    "status": "todo",
    "notes": ""
@@ -108,9 +108,9 @@
   {
    "id": "cred8/008",
    "ptr": [
-    "0x0204012C"
+    "0x0203FE30"
    ],
-   "off": "0x020401B4",
+   "off": "0x0203FE90",
    "raw_len": 46,
    "group": "credits",
    "jp": "{nl}{nl}{nl}{color_hi}Debug{nl}{color_norm}  SNK PLAYMORE{nl}           Staff",
