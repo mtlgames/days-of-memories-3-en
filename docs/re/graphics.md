@@ -67,4 +67,4 @@ Policy per `docs/decisions.md` **D5**: *Translate all (titles, menus, banners, c
 - **Already English:** `/com/snk.*`, `/com/snklogo.*`, `/com/obj_02_2.*` (`Special Scenario`), `/com/a_bg_02.*` (`TOTAL %`), `/com/a_obj_01.*` & `/com/a_obj_05.*` (digits `0-9`), `TOUCH SCREEN` in `obj_02`.
 - **Art / frames / maps / icons only:** `/7/sys/map_01..04`, `/8/sys/map_01..03`, `/9/sys/map_01`, `win_01..04`, `obj_05*`, `obj_06`, `com/bg_07..09`, `com/wipe`, `com/a_bg_03..04`, `com/e_bg_04`, `com/s_bg_04`, `com/namebg_02..04`, `com/nameobj_01`, `com/e_obj_*`, `com/s_obj_*`, `com/obj_03..05`, `omake/sys/obj_06`, `/com/a_07..09_*` (CG thumbnails), `/7,8,9/bg/*`, `/7,9/chr/*`, `/7,8,9/ev/*`.
 - **Boot-time save-init message:** drawn from ARM9 text strings (`0x0203BC68..0x0203BD80`), not graphics.
-- **Attract-movie name banners:** verify in Phase 2/8 cold-boot tour whether any dynamic name banners use graphics vs ARM9/character portrait sprites.
+- **Attract-movie name banners (verified live 2026-12-21):** confirmed to use `/com/a_obj_02..04` (§5); no additional graphics-text assets found (`work/qa/attract/sheet*.png`).

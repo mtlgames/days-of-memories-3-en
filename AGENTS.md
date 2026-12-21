@@ -8,7 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dom3_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/phase0_check.py` (doctor.py + smoke, no shell substitution)
-- Warp:     not built yet (phase 2: `tools/debug/warp.lua`, `tools/debug/scenes.tsv`); never ask the user to play to a scene
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom build/dom3_en.nds --warp tools/debug/warp.lua --out work/states --jobs 4` (single scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='g7_debug'"`; arbitrary EV or `VIEW_HEX` string viewer: add `--debugger`); never ask the user to play to a scene
 - Release:  not built yet (phase 9: `tools/release.py`); never publish without the user
 
 ## Paths

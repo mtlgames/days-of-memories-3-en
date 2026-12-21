@@ -1,0 +1,38 @@
+# Days of Memories 3 scene list for scene_states.py regen (runs without --debugger / under JIT).
+# Columns: scene<TAB>addr=val[<TAB>frames]
+# addr=val is a verified static RAM byte; warp.lua ALSO verifies app_state, game_id, special,
+# GameSceneMgr child index, and loaded scenario EV number before logging SCENE_OK.
+# For arbitrary EV warps (g7_ev/g8_ev/g9_ev + EV=<n>) and the string viewer (VIEW_HEX), pass --debugger.
+
+attract	0x02045338=0x01	600
+game_select	0x02045338=0x02	600
+
+g7_title	0x0204533C=0x00	600
+g8_title	0x0204533C=0x01	600
+g9_title	0x0204533C=0x02	600
+
+g7_debug	0x0204533C=0x00	600
+g8_debug	0x0204533C=0x01	600
+g9_debug	0x0204533C=0x02	600
+
+g7_saveload	0x0204533C=0x00	600
+g8_saveload	0x0204533C=0x01	600
+g9_saveload	0x0204533C=0x02	600
+
+g7_backlog	0x0204533C=0x00	600
+g8_backlog	0x0204533C=0x01	600
+g9_backlog	0x0204533C=0x02	600
+
+g7_extra	0x0204533C=0x00	600
+g8_extra	0x0204533C=0x01	600
+g9_extra	0x0204533C=0x02	600
+
+g7_name_entry	0x0204533C=0x00	700
+g8_name_entry	0x0204533C=0x01	700
+g9_name_entry	0x0204533C=0x02	700
+
+g7_ev000	0x0204533C=0x00	900
+g8_ev000	0x0204533C=0x01	900
+g9_ev000	0x0204533C=0x02	900
+
+omake_special	0x02045348=0x01	700
